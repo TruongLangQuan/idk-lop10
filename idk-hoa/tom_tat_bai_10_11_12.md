@@ -1,4 +1,4 @@
-# TÓM TẮT NGẮN GỌN HÓA HỌC 10 — BÀI 10, 11, 12
+# TÓM TẮT NGẮN GỌN HÓA HỌC 10 — BÀI 10, 11, 12, 13
 **(Chương 3: Liên kết hoá học — Theo đúng đề mục SGK Hóa học 10, Kết nối tri thức với cuộc sống)**
 
 ---
@@ -71,3 +71,26 @@
 ### V. Năng lượng liên kết cộng hoá trị ($E_b$)
 - **Khái niệm:** Là năng lượng cần thiết để phá vỡ 1 mol liên kết ở thể khí thành các nguyên tử ở thể khí (đơn vị: $\text{kJ/mol}$).
 - **Ý nghĩa:** **$E_b$ càng lớn → liên kết càng bền vững.**
+
+---
+
+## BÀI 13: LIÊN KẾT HYDROGEN VÀ TƯƠNG TÁC VAN DER WAALS *(SGK tr. 63–66)*
+
+### I. Liên kết hydrogen
+1. **Bản chất của liên kết hydrogen:**
+   - Là một loại **liên kết yếu** được hình thành giữa nguyên tử **$\text{H}$** (đã liên kết với một nguyên tử có độ âm điện lớn như $\text{F}, \text{O}, \text{N}$) với một nguyên tử khác (có độ âm điện lớn, còn **cặp electron hoá trị chưa liên kết**, thường là $\text{F}, \text{O}, \text{N}$).
+   - Kí hiệu bằng dấu ba chấm (`···`), VD: $\text{H}-\text{O}-\text{H}\cdots\text{OH}_2$, $\text{H}-\text{F}\cdots\text{H}-\text{F}$.
+2. **Vai trò và ảnh hưởng của liên kết hydrogen tới tính chất vật lí của nước:**
+   - Làm **tăng nhiệt độ nóng chảy, nhiệt độ sôi** của nước (và các chất như $\text{HF}, \text{NH}_3, \text{C}_2\text{H}_5\text{OH}$) cao hơn hẳn các chất có phân tử khối tương đương.
+   - Giải thích vì sao **nước đá nổi trên nước lỏng** (tinh thể nước đá có cấu trúc tứ diện rỗng → thể tích lớn hơn, khối lượng riêng nhỏ hơn nước lỏng).
+   - Giúp các chất tạo được liên kết hydrogen với nước **tan tốt trong nước** (VD: $\text{NH}_3$, ethanol).
+
+### II. Tương tác van der Waals
+1. **Khái niệm tương tác van der Waals:**
+   - Là lực **tương tác yếu** giữa các phân tử, hình thành do sự xuất hiện của các **lưỡng cực tạm thời** và **lưỡng cực cảm ứng**.
+   - Độ lớn tăng khi **khối lượng phân tử ($M$)** tăng và **số lượng electron** trong phân tử tăng.
+2. **Ảnh hưởng đến nhiệt độ nóng chảy, nhiệt độ sôi:**
+   - Làm **tăng nhiệt độ nóng chảy và nhiệt độ sôi** của các chất (mức độ ảnh hưởng yếu hơn liên kết hydrogen, liên kết cộng hoá trị và liên kết ion).
+   - Ví dụ: Trong nhóm halogen ($\text{F}_2 \to \text{Cl}_2 \to \text{Br}_2 \to \text{I}_2$) và khí hiếm ($\text{He} \to \text{Xe}$), số e và $M$ tăng → tương tác van der Waals tăng → nhiệt độ nóng chảy, nhiệt độ sôi tăng dần.
+
+> **So sánh độ bền liên kết:** Liên kết ion, cộng hoá trị $>$ Liên kết hydrogen $>$ Tương tác van der Waals.
