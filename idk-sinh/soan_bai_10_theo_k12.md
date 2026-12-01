@@ -18,12 +18,12 @@ Gồm **3 kiểu chính**:
 
 | Tiêu chí | Vận chuyển thụ động | Vận chuyển chủ động | Thực bào / Xuất bào |
 | :--- | :--- | :--- | :--- |
-| **Khái niệm** | Sự vận chuyển các chất qua màng theo chiều gradient nồng độ, không tiêu tốn năng lượng. | Sự vận chuyển các chất qua màng ngược chiều gradient nồng độ, tiêu tốn năng lượng ATP. | Sự vận chuyển các chất có kích thước lớn vào (thực bào) hoặc ra (xuất bào) khỏi tế bào nhờ sự biến dạng của màng sinh chất. |
-| **Thành phần tham gia vận chuyển** | Lớp kép phospholipid hoặc kênh protein / protein mang. | Protein vận chuyển đặc hiệu (bơm ion, protein mang). | Màng sinh chất (lõm vào tạo túi vận chuyển hoặc hòa nhập túi với màng). |
-| **Đặc điểm chất được vận chuyển** | Chất kích thước nhỏ, không phân cực (O₂, CO₂), nước, hoặc chất phân cực/ion nhỏ qua kênh protein. | Các ion, chất tan cần thiết có kích thước nhỏ nhưng ngược chiều nồng độ (Na⁺, K⁺, H⁺, glucose...). | Đại phân tử (protein, polysaccharide), vi khuẩn, mảnh vỡ tế bào, giọt dịch lớn. |
-| **Chiều nồng độ** | Từ nơi có nồng độ **cao** → nơi có nồng độ **thấp** (cùng chiều gradient nồng độ). | Từ nơi có nồng độ **thấp** → nơi có nồng độ **cao** (ngược chiều gradient nồng độ). | Không phụ thuộc vào chiều gradient nồng độ. |
-| **Năng lượng** | **Không** tiêu tốn năng lượng ATP. | **Có** tiêu tốn năng lượng ATP. | **Có** tiêu tốn năng lượng ATP. |
-| **Các yếu tố ảnh hưởng đến tốc độ vận chuyển** | Sự chênh lệch nồng độ, kích thước & bản chất chất tan, nhiệt độ, số lượng kênh protein. | Nhu cầu tế bào, lượng ATP cung cấp, số lượng protein mang (bơm). | Lượng ATP, tính linh hoạt của màng sinh chất, thụ thể trên màng. |
+| **Khái niệm** | Vận chuyển cùng chiều nồng độ, không tốn ATP. | Vận chuyển ngược chiều nồng độ, tốn ATP. | Đưa chất kích thước lớn vào/ra nhờ biến dạng màng. |
+| **Thành phần tham gia** | Lớp kép phospholipid hoặc kênh protein. | Protein vận chuyển đặc hiệu (bơm ion). | Màng sinh chất (tạo túi vận chuyển). |
+| **Đặc điểm chất** | Kích thước nhỏ, không phân cực, nước, ion nhỏ. | Ion, chất tan cần thiết ngược chiều nồng độ. | Đại phân tử, vi khuẩn, giọt dịch lớn. |
+| **Chiều nồng độ** | Cao → thấp (cùng chiều). | Thấp → cao (ngược chiều). | Không phụ thuộc chiều nồng độ. |
+| **Năng lượng** | Không tốn ATP. | Tốn ATP. | Tốn ATP. |
+| **Yếu tố ảnh hưởng** | Chênh lệch nồng độ, kích thước chất, nhiệt độ, số kênh. | Nhu cầu tế bào, lượng ATP, số bơm protein. | Lượng ATP, tính linh hoạt của màng. |
 
 ---
 
@@ -31,11 +31,11 @@ Gồm **3 kiểu chính**:
 
 | Đặc điểm so sánh | Khuếch tán đơn giản | Khuếch tán tăng cường |
 | :--- | :--- | :--- |
-| **Thành phần tham gia** | Trực tiếp qua **lớp kép phospholipid**. | Qua **protein xuyên màng** (kênh protein hoặc protein mang). |
-| **Đặc điểm chất vận chuyển** | Chất kích thước nhỏ, không phân cực, tan trong lipid (O₂, CO₂, vitamin A, D, E, K...). | Chất phân cực, không tan trong lipid, kích thước lớn hơn hoặc mang điện tích (glucose, amino acid, ion Na⁺, K⁺, Ca²⁺, nước qua kênh aquaporin). |
-| **Chiều vận chuyển** | Từ nơi nồng độ cao → nơi nồng độ thấp. | Từ nơi nồng độ cao → nơi nồng độ thấp. |
-| **Năng lượng (ATP)** | Không tiêu tốn ATP. | Không tiêu tốn ATP. |
-| **Các yếu tố ảnh hưởng** | Bản chất chất khuếch tán, sự chênh lệch nồng độ, thành phần lipid của màng, nhiệt độ. | Chênh lệch nồng độ, **số lượng kênh protein / protein mang** trên màng (có hiện tượng bão hòa khi các kênh đã hoạt động hết công suất). |
+| **Thành phần tham gia** | Trực tiếp qua lớp kép phospholipid. | Qua kênh protein / protein mang. |
+| **Đặc điểm chất vận chuyển** | Nhỏ, không phân cực, tan trong lipid (O₂, CO₂...). | Phân cực, tích điện, kích thước lớn hơn (glucose, ion, nước). |
+| **Chiều vận chuyển** | Cao → thấp. | Cao → thấp. |
+| **Năng lượng (ATP)** | Không tốn ATP. | Không tốn ATP. |
+| **Các yếu tố ảnh hưởng** | Chênh lệch nồng độ, bản chất chất, nhiệt độ. | Chênh lệch nồng độ, số lượng kênh protein. |
 
 ---
 
@@ -43,10 +43,10 @@ Gồm **3 kiểu chính**:
 
 | Tiêu chí | Thực bào | Ẩm bào | Xuất bào |
 | :--- | :--- | :--- | :--- |
-| **Khái niệm** | Quá trình tế bào “ăn” (đưa vào trong) các phần tử rắn có kích thước lớn. | Quá trình tế bào “uống” (đưa vào trong) các giọt dịch nhỏ chứa chất tan. | Quá trình tế bào đưa các chất có kích thước lớn ra ngoài tế bào. |
-| **Hướng vận chuyển** | Từ **ngoài vào trong** tế bào. | Từ **ngoài vào trong** tế bào. | Từ **trong ra ngoài** tế bào. |
-| **Bản chất của chất vận chuyển** | Chất rắn kích thước lớn (vi khuẩn, mảnh vỡ tế bào, đại phân tử rắn). | Chất lỏng (các giọt dịch chứa chất tan). | Chất thải, enzyme, hormone, protein tiết có kích thước lớn. |
-| **Cơ chế hoạt động** | Màng sinh chất biến dạng, lõm vào bao lấy đối tượng tạo thành túi thực bào đưa vào tế bào chất (sau đó kết hợp lysosome tiêu hóa). | Màng sinh chất lõm vào bao lấy giọt dịch tạo thành túi ẩm bào nhỏ đưa vào trong tế bào. | Các túi tiết chứa chất cần xuất di chuyển tới màng sinh chất, hòa nhập với màng và giải phóng chất ra ngoài. |
+| **Khái niệm** | Tế bào "ăn" chất rắn kích thước lớn. | Tế bào "uống" giọt dịch chứa chất tan. | Tế bào đẩy chất kích thước lớn ra ngoài. |
+| **Hướng vận chuyển** | Ngoài → trong. | Ngoài → trong. | Trong → ngoài. |
+| **Bản chất chất** | Chất rắn (vi khuẩn, mảnh vỡ tế bào). | Chất lỏng (giọt dịch). | Enzyme, hormone, chất thải lớn. |
+| **Cơ chế hoạt động** | Màng lõm bao lấy vật rắn → túi thực bào. | Màng lõm bao lấy giọt dịch → túi ẩm bào. | Túi tiết hòa nhập với màng → giải phóng ra ngoài. |
 
 ---
 
@@ -54,9 +54,9 @@ Gồm **3 kiểu chính**:
 
 | Đặc điểm | Dung dịch đẳng trương | Dung dịch ưu trương | Dung dịch nhược trương |
 | :--- | :--- | :--- | :--- |
-| **Nồng độ chất tan** | Nồng độ chất tan bên ngoài **bằng** bên trong tế bào. | Nồng độ chất tan bên ngoài **cao hơn** bên trong tế bào. | Nồng độ chất tan bên ngoài **thấp hơn** bên trong tế bào. |
-| **Chiều di chuyển của nước** | Nước di chuyển vào và ra **cân bằng nhau**. | Nước đi từ **trong tế bào ra ngoài** môi trường. | Nước đi từ **ngoài môi trường vào trong** tế bào. |
-| **Tác động lên tế bào động vật** | Tế bào giữ nguyên hình dạng bình thường. | Tế bào mất nước, bị **teo lại** (nhăn nheo). | Tế bào hút nước, trương phồng lên và có thể **bị vỡ** (do không có thành tế bào). |
+| **Nồng độ chất tan** | Ngoài = trong tế bào. | Ngoài > trong tế bào. | Ngoài < trong tế bào. |
+| **Chiều di chuyển của nước** | Vào = ra (cân bằng). | Trong tế bào → ngoài. | Ngoài → trong tế bào. |
+| **Tác động lên TB động vật** | Bình thường. | Mất nước, teo lại. | Trương phồng, dễ bị vỡ. |
 
 ---
 
@@ -81,26 +81,20 @@ Gồm **3 kiểu chính**:
   - **Tế bào động vật:** Trương phồng lên và **bị vỡ** vì không có thành tế bào bảo vệ.
   - **Tế bào thực vật:** Trương nước căng lên (**trương nước**) nhưng **không bị vỡ** vì có **thành tế bào bằng cellulose** cứng cáp bao bọc bên ngoài giữ cố định hình dạng.
 
-### Câu 11. Mô tả cách tế bào lấy thuốc được bao gói trong các túi vận chuyển
-- Các túi vận chuyển chứa thuốc (liposome) có lớp màng phospholipid tương tự màng sinh chất và trên bề mặt gắn các phân tử nhận diện đặc hiệu với thụ thể trên màng tế bào đích (như tế bào ung thư).
-- Khi tiếp xúc đúng tế bào đích, túi vận chuyển đi vào bên trong tế bào theo 1 trong 2 cách:
-  1. **Dung hợp màng:** Màng phospholipid của túi hòa nhập trực tiếp với màng sinh chất của tế bào đích và giải phóng thuốc vào tế bào chất.
-  2. **Nhập bào qua trung gian thụ thể:** Thụ thể trên màng tế bào đích liên kết với túi thuốc → màng sinh chất lõm vào bao lấy túi tạo thành túi nhập bào đưa thuốc vào trong tế bào.
+### Câu 11. Cách tế bào lấy thuốc bao gói trong túi vận chuyển
+- Túi thuốc (màng phospholipid có gắn phân tử nhận diện) tiếp xúc đúng thụ thể trên màng tế bào đích → đi vào tế bào bằng cách **dung hợp màng** (hòa nhập trực tiếp vào màng sinh chất để giải phóng thuốc) hoặc **nhập bào** (màng lõm vào tạo túi đưa thuốc vào trong).
 
-### Câu 12. Giải thích tại sao người ta sử dụng việc ướp muối để bảo quản thực phẩm?
-- Ướp muối tạo ra **môi trường ưu trương** (nồng độ muối bên ngoài rất cao) bao quanh thực phẩm.
-- Khi vi khuẩn, nấm mốc bám vào thực phẩm, nước từ bên trong tế bào vi sinh vật bị rút ra ngoài theo cơ chế **thẩm thấu**, làm chúng bị **mất nước, co nguyên sinh**, không thể sinh trưởng, phân chia hoặc bị chết → thực phẩm lâu bị ôi thiu, hỏng.
+### Câu 12. Tại sao ướp muối giúp bảo quản thực phẩm?
+- Ướp muối tạo **môi trường ưu trương** → nước trong tế bào vi khuẩn, nấm mốc bị rút ra ngoài (gây **co nguyên sinh**, mất nước) khiến chúng không sinh trưởng được hoặc chết → thực phẩm lâu hỏng.
 
-### Câu 13. Tại sao khi chẻ cuống rau muống ngâm vào nước thì các sợi rau lại cuộn tròn lại?
-- Nước là **môi trường nhược trương** so với dịch tế bào rau muống, nên các tế bào đều hút nước và trương lên.
-- **Lớp tế bào biểu bì phía ngoài** có lớp cutin dày, thành tế bào dày nên khó thấm nước và giãn nở ít.
-- **Lớp tế bào mô mềm phía trong** có thành mỏng, dễ thấm nước nên hút nước mạnh và giãn nở nhiều hơn → tạo lực đẩy làm sợi rau **cong cuộn tròn ra phía ngoài** (về phía mặt có vỏ xanh).
+### Câu 13. Tại sao chẻ cuống rau muống ngâm nước lại cuộn tròn?
+- Nước là **môi trường nhược trương** nên tế bào hút nước và trương lên.
+- Lớp **vỏ ngoài (biểu bì)** dày, khó thấm nước nên giãn ít; lớp **mô mềm phía trong** thành mỏng, hút nước nhiều và giãn mạnh hơn → đẩy sợi rau **cong cuộn ra phía ngoài**.
 
-### Câu 14. Giải thích hậu quả của hiện tượng xâm nhập mặn đối với cây trồng
-- Khi nước biển xâm nhập vào đất liền, nồng độ muối trong đất tăng rất cao, biến dung dịch đất thành **môi trường ưu trương** so với dịch tế bào rễ cây.
-- Cây trồng không những **không hút được nước** mà còn bị **mất nước ngược từ rễ ra đất** (gây hạn sinh lí), tế bào bị co nguyên sinh và cây nhanh chóng héo chết.
-- Đồng thời, lượng muối tích tụ lâu dài trong đất làm đất bị nhiễm mặn, thay đổi cấu trúc đất nên các giống cây trồng ngọt không thể tiếp tục sinh sống và gieo trồng trên vùng đất đó nữa.
+### Câu 14. Giải thích hậu quả của hiện tượng xâm nhập mặn
+- Đất nhiễm mặn có nồng độ muối cao (**môi trường ưu trương**) → rễ cây không hút được nước mà còn bị **mất nước ngược ra đất** (hạn sinh lí), tế bào co nguyên sinh làm cây héo chết.
+- Muối tích tụ lâu dài làm hỏng đất nên không thể tiếp tục trồng các giống cây ngọt ở vùng đó.
 
-### Câu 15. Tại sao động vật và người dự trữ năng lượng dưới dạng glycogen mà không dự trữ trực tiếp dưới dạng glucose?
-- **Glucose** là đường đơn, dễ tan trong nước. Nếu dự trữ lượng lớn glucose tự do trong tế bào sẽ làm **tăng mạnh áp suất thẩm thấu** của tế bào → nước từ ngoài ồ ạt thẩm thấu vào làm tế bào trương phồng, thậm chí **vỡ tế bào** (rối loạn cân bằng thẩm thấu).
-- **Glycogen** là đại phân tử polysaccharide (gồm hàng nghìn đơn phân glucose liên kết lại), **không tan trong nước**, nên **không làm thay đổi áp suất thẩm thấu** của tế bào, đồng thời gọn nhẹ, dễ tích trữ trong gan, cơ và dễ dàng phân giải thành glucose khi cơ thể cần năng lượng.
+### Câu 15. Tại sao dự trữ glycogen mà không dự trữ trực tiếp glucose?
+- **Glucose** dễ tan trong nước → tích trữ nhiều sẽ làm **tăng áp suất thẩm thấu**, kéo nước vào gây **trương vỡ tế bào**.
+- **Glycogen** là đại phân tử **không tan trong nước** → không làm thay đổi áp suất thẩm thấu, gọn nhẹ và dễ phân giải thành glucose khi cần.
