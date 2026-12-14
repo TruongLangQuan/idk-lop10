@@ -2,8 +2,9 @@
 title: "Tóm Tắt Kiến Thức Thi Cuối Kì 1 — Sinh Học 10 (Kết Nối Tri Thức)"
 subject: "Sinh học 10 (GDPT 2018 — KNTT)"
 school: "THPT Giồng Ông Tố, TP. Thủ Đức"
-source: "Photos-1-001(5).zip (25 trang) + sgk-sinh-hoc-lop-10-ket-noi-tri-thuc.pdf"
+source: "Photos-1-001(5).zip (25 trang) + 5 ảnh vở ôn tập (12/12) + sgk-sinh-hoc-lop-10-ket-noi-tri-thuc.pdf"
 created: 2026-12-06
+updated: 2026-12-14
 tags:
   - sinh10
   - hk1
@@ -13,10 +14,10 @@ tags:
 
 # Tóm Tắt Kiến Thức Thi Cuối Kì 1 — Sinh Học 10 (KNTT)
 
-> [!IMPORTANT] Phạm Vi Thi HK1 (Theo Đề Cương 25 Trang)
-> Chỉ tập trung đúng **3 bài trọng tâm**:
+> [!IMPORTANT] Phạm Vi Thi HK1 (Theo Đề Cương 25 Trang & Vở Ôn Tập)
+> Tập trung đúng **3 bài trọng tâm**:
 > 1. **Bài 7:** Tế bào nhân sơ
-> 2. **Bài 8:** Tế bào nhân thực
+> 2. **Bài 8:** Tế bào nhân thực *(**Bài 9: Thực hành quan sát tế bào** — không có câu hỏi)*
 > 3. **Bài 10:** Trao đổi chất qua màng tế bào
 
 ---
@@ -49,12 +50,21 @@ tags:
 
 - **Đặc điểm chung:** Có màng nhân hoàn chỉnh, có **hệ thống nội màng** tạo **sự xoang hóa** (chia tế bào chất thành nhiều xoang riêng biệt).
 
+### Điểm Giống Nhau Giữa Tế Bào Thực Vật và Tế Bào Động Vật
+- Đều là **tế bào nhân thực**.
+- Cấu tạo gồm **3 thành phần cơ bản:** (1) Màng sinh chất, (2) Tế bào chất, (3) Nhân tế bào *(màng kép)*.
+- **Các bào quan chung:** Ti thể *(tạo ATP)*, Lưới nội chất *(trơn / hạt)*, Bộ máy Golgi, Ribosome, Khung xương tế bào.
+
 ### So Sánh Tế Bào Thực Vật vs. Động Vật
-| Đặc điểm | Tế bào thực vật | Tế bào động vật |
+| Đặc điểm so sánh | Tế bào thực vật | Tế bào động vật |
 |---|---|---|
-| **Thành tế bào** | Có (**cellulose**), thông nhau qua **cầu sinh chất** | Không có |
+| **Thành tế bào** | Có *(cellulose)* — định hình, bảo vệ; thông nhau qua **cầu sinh chất** | Không có *(chỉ có màng sinh chất)* |
 | **Chất nền ngoại bào** | Không | Phát triển (proteoglycan + collagen; nối khung xương qua **integrin**) |
-| **Bào quan đặc trưng** | **Lục lạp**, **không bào trung tâm lớn** | **Trung thể**, **lysosome** |
+| **Lục lạp** | Có *(quang hợp)* | Không có |
+| **Không bào** | Có *(trung tâm lớn)* | Không có *(nếu có thì rất nhỏ, vd: ĐV nguyên sinh)* |
+| **Trung thể** | Không có *(**bẫy:** trừ thực vật bậc thấp như rêu, dương xỉ thì **có**)* | Có *(chứa 2 trung tử, tham gia phân chia tế bào)* |
+| **Lysosome** | Không có *(được thay thế chức năng bởi không bào)* | Có *(chứa enzyme thủy phân)* |
+| **Chất dự trữ** | **Tinh bột** *(và dầu thực vật)* | **Glycogen** *(và mỡ động vật)* |
 | **Cholesterol ở màng** | Không | Có (tăng tính ổn định màng) |
 
 ![Hình 8.1 — Cấu trúc tế bào thực vật và tế bào động vật](assets/hk1/hinh_8_1_te_bao_nhan_thuc.png)
@@ -64,15 +74,28 @@ tags:
 - **Màng đơn (1 lớp):**
   - **Lưới nội chất hạt:** Có ribosome đính → tổng hợp protein nội bào & protein tiết *(nhiều ở bạch cầu, tuyến tụy)*.
   - **Lưới nội chất trơn:** Tổng hợp lipid, chuyển hóa đường, **khử độc** *(nhiều ở tế bào gan)*, dự trữ $\text{Ca}^{2+}$.
-  - **Bộ máy Golgi:** Các túi dẹp xếp song song **tách rời** → chế biến, lắp ráp, đóng gói, phân phối qua túi tiết; tổng hợp polysaccharide thành tế bào thực vật.
-    - *Con đường protein tiết:* $\text{LNC hạt} \rightarrow \text{Túi vận chuyển} \rightarrow \text{Golgi} \rightarrow \text{Túi tiết} \rightarrow \text{Màng sinh chất (xuất bào)}$.
+  - **Bộ máy Golgi:**
+    - *Cấu tạo:* Gồm các túi dẹp nằm song song **nhưng tách rời nhau** *(không nối thông nhau như lưới nội chất)*.
+    - *Chức năng:* Chế biến, lắp ráp, đóng gói phân tử protein, lipid rồi phân phối đến nơi cần; tổng hợp polysaccharide thành tế bào thực vật.
+  - **Mối liên hệ chức năng giữa Ribosome – Lưới nội chất – Bộ máy Golgi** *(đều phối hợp chặt chẽ trong quá trình tổng hợp, vận chuyển và hoàn thiện protein)*:
+    - *Sơ đồ:* $\text{Ribosome} \rightarrow \text{Lưới nội chất hạt (thô)} \rightarrow \text{Túi vận chuyển} \rightarrow \text{Bộ máy Golgi} \rightarrow \text{Túi tiết} \rightarrow \text{Màng sinh chất (xuất bào)}$.
+    - *Ví dụ cụ thể (tổng hợp và xuất hormone insulin ở tế bào tuyến tụy):*
+      1. **Ribosome:** Tổng hợp chuỗi pro-insulin ban đầu.
+      2. **Lưới nội chất hạt (thô):** Gập cuộn chuỗi pro-insulin và đóng gói vào túi vận chuyển.
+      3. **Bộ máy Golgi:** Cắt xén, hoàn thiện thành insulin, đóng vào túi tiết rồi xuất bào ra ngoài máu.
   - **Lysosome:** Từ Golgi, chứa enzyme thủy phân → tiêu hóa nội bào *(nhiều ở bạch cầu; rối loạn gây bệnh Tay–Sachs)*.
   - **Peroxisome:** Từ LNC trơn → khử độc ($\text{catalase}$ phân giải $\text{H}_2\text{O}_2$, $\text{uricase}$ phân giải uric acid).
   - **Không bào:** Phát triển ở thực vật (điều hòa áp suất thẩm thấu, dự trữ sắc tố/chất độc); ở ĐV nguyên sinh có không bào tiêu hóa & không bào co bóp.
 - **Màng kép (2 lớp):**
   - **Nhân:** Màng kép có lỗ nhân; chất nhiễm sắc (DNA thẳng + protein histone); nhân con tổng hợp rRNA.
   - **Ti thể:** Màng ngoài trơn, **màng trong gấp nếp răng lược** (đính enzyme hô hấp); chất nền có DNA vòng + ribosome 70S → hô hấp tạo ATP *(nhiều nhất ở tế bào cơ tim)*.
+
+![Hình 8.8 — Cấu trúc của ti thể](assets/hk1/hinh_8_8_ti_the.png)
+
   - **Lục lạp:** Chỉ ở thực vật & tảo; màng kép trơn; gồm chất nền (**stroma**, có DNA vòng + ribosome) và túi **thylakoid** xếp chồng thành **granum** (chứa diệp lục) → quang hợp.
+
+![Hình 8.9 — Cấu trúc lục lạp (a) và mối quan hệ giữa lục lạp và ti thể (b)](assets/hk1/hinh_8_9_luc_lap.png)
+
 - **Bào quan chứa nucleic acid:** Nhân, Ti thể, Lục lạp, Ribosome.
 
 ### Màng Sinh Chất — Mô Hình Khảm Động (Singer & Nicolson, 1972)
@@ -104,3 +127,22 @@ tags:
 - **Ứng dụng:** Co & phản co nguyên sinh dùng để **kiểm tra tế bào thực vật còn sống hay đã chết**.
 
 ![Hình 10.2 — Hình dạng tế bào trong các môi trường khác nhau](assets/hk1/hinh_10_2_moi_truong.png)
+
+---
+
+## 4. Tổng Hợp Các Bẫy & Lỗi Hay Sai Khi Làm Bài Thi HK1
+
+- **Bẫy trung thể ở thực vật:** Không phải mọi thực vật đều không có trung thể — **thực vật bậc thấp (rêu, dương xỉ) vẫn CÓ trung thể**; chỉ thực vật bậc cao mới không có.
+- **Bẫy lysosome ở thực vật:** Tế bào thực vật không có lysosome nhưng chức năng tiêu hóa/thủy phân được **thay thế bởi không bào**.
+- **Bẫy không bào ở động vật:** Tế bào động vật không có *không bào trung tâm lớn*, nhưng vẫn có thể có **không bào rất nhỏ** (vd: không bào tiêu hóa, không bào co bóp ở động vật nguyên sinh) — đừng chọn đáp án nói "động vật hoàn toàn không bao giờ có không bào".
+- **Bẫy chất dự trữ:** Thực vật dự trữ **tinh bột** *(và dầu thực vật)*; động vật dự trữ **glycogen** *(và mỡ động vật)*.
+- **Bẫy cấu tạo Bộ máy Golgi:** Các túi dẹp xếp song song **nhưng tách rời nhau** (dễ nhầm với lưới nội chất có hệ thống màng nối thông nhau).
+- **Lỗi trình bày câu mối liên hệ bào quan (VD insulin):**
+  - Phải gọi đúng tên **lưới nội chất hạt (hoặc thô)** (không viết *"lưới màng nội chất"*).
+  - Nêu đủ cả **3 mắt xích** `Ribosome → Lưới nội chất hạt (thô) → Bộ máy Golgi` kèm vai trò từng bước (*tổng hợp chuỗi pro-insulin → gập cuộn & đóng vào túi vận chuyển → cắt xén hoàn thiện & đóng vào túi tiết xuất ra máu*; viết đúng **cắt xén**, tránh viết *"cắt xẻ"*).
+- **Bẫy Bài 7 & Bài 10:**
+  - Tế bào nhân sơ có ribosome **70S**; tế bào nhân thực có **80S** (nhưng bên trong **ti thể và lục lạp** vẫn có ribosome **70S** và DNA vòng).
+  - Thiếu **plasmid**, vi khuẩn vẫn sống bình thường.
+  - **Khuếch tán trực tiếp** tăng tuyến tính không bão hòa; **khuếch tán tăng cường** tăng nhanh rồi **bão hòa** (đi ngang) do số lượng kênh protein có hạn.
+  - Tế bào thực vật trong môi trường **nhược trương** chỉ **trương nước, không vỡ** nhờ có thành cellulose (khác với tế bào động vật bị trương vỡ).
+- **Lưu ý phạm vi:** **Bài 9 (Thực hành quan sát tế bào)** không có câu hỏi thi.
