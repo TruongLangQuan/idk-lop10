@@ -15,10 +15,11 @@ tags:
 # Tóm Tắt Kiến Thức Thi Cuối Kì 1 — Sinh Học 10 (KNTT)
 
 > [!IMPORTANT] Phạm Vi Thi HK1 (Theo Đề Cương 25 Trang & Vở Ôn Tập)
-> Tập trung đúng **3 bài trọng tâm**:
+> Tập trung đúng **3 bài trọng tâm** (**Bài 7, Bài 8, Bài 10**) và bổ sung kiến thức thực hành **Bài 9** *(không có câu hỏi thi riêng nhưng đủ bộ Bài 7–10)*:
 > 1. **Bài 7:** Tế bào nhân sơ
-> 2. **Bài 8:** Tế bào nhân thực *(**Bài 9: Thực hành quan sát tế bào** — không có câu hỏi)*
-> 3. **Bài 10:** Trao đổi chất qua màng tế bào
+> 2. **Bài 8:** Tế bào nhân thực
+> 3. **Bài 9:** Thực hành quan sát tế bào *(bổ sung tóm tắt thao tác & kết quả)*
+> 4. **Bài 10:** Trao đổi chất qua màng tế bào
 
 ---
 
@@ -27,13 +28,13 @@ tags:
 - **Đặc điểm chung:** Kích thước rất nhỏ ($1\text{–}5\,\mu\text{m}$) $\Rightarrow$ tỉ lệ $S/V$ lớn $\Rightarrow$ trao đổi chất, sinh trưởng và sinh sản nhanh. Chưa có màng nhân, chưa có hệ nội màng; **ribosome 70S** là bào quan duy nhất (không màng).
 - **3 thành phần chính:**
   1. **Màng tế bào:** Lớp kép phospholipid + protein; trao đổi chất & hô hấp tế bào.
-  2. **Tế bào chất:** Chứa **ribosome 70S** và có thể có **plasmid** (DNA vòng nhỏ ngoài vùng nhân, mang gene kháng kháng sinh, dùng làm vector công nghệ gene; thiếu plasmid tế bào vẫn sống bình thường).
-  3. **Vùng nhân:** Chứa 1 phân tử **DNA xoắn kép, dạng vòng**, không có màng nhân.
+  2. **Tế bào chất:** Chứa **ribosome 70S** và có thể có **plasmid** (DNA vòng nhỏ ngoài vùng nhân, **nhân đôi độc lập**, mang gene kháng kháng sinh, dùng làm vector công nghệ gene; thiếu plasmid tế bào vẫn sống bình thường).
+  3. **Vùng nhân:** Chứa 1 phân tử **DNA xoắn kép, dạng vòng, trần** (không liên kết histone), không có màng nhân; **bắt buộc** (mất là chết), sao chép phụ thuộc phân bào.
 - **Thành phần phụ:**
   - **Thành tế bào:** Bản chất **peptidoglycan** (bảo vệ, quy định hình dạng, chống sức trương nước).
-  - **Vỏ nhầy** (polysaccharide): bảo vệ, tránh bạch cầu tiêu diệt.
-  - **Lông (nhung mao)** (protein): bám dính, tiếp hợp.
-  - **Roi (tiêm mao)** (protein): di chuyển.
+  - **Vỏ nhầy** (polysaccharide): bảo vệ, tránh bạch cầu tiêu diệt, chống khô hạn.
+  - **Lông (nhung mao / pili)** (protein): **ngắn, mảnh, nhiều** — bám dính vào vật chủ/giá thể hoặc tiếp hợp truyền gene.
+  - **Roi (tiêm mao / flagellum)** (protein): **dài, ít (1 hoặc vài sợi)** — xoay tròn giúp vi khuẩn di chuyển.
 
 ### Phân Biệt Vi Khuẩn Gram Dương ($G^+$) vs. Gram Âm ($G^-$)
 | Tiêu chí | Gram dương ($G^+$) | Gram âm ($G^-$) |
@@ -58,8 +59,8 @@ tags:
 ### So Sánh Tế Bào Thực Vật vs. Động Vật
 | Đặc điểm so sánh | Tế bào thực vật | Tế bào động vật |
 |---|---|---|
-| **Thành tế bào** | Có *(cellulose)* — định hình, bảo vệ; thông nhau qua **cầu sinh chất** | Không có *(chỉ có màng sinh chất)* |
-| **Chất nền ngoại bào** | Không | Phát triển (proteoglycan + collagen; nối khung xương qua **integrin**) |
+| **Thành tế bào** | Có *(cellulose)* — định hình, bảo vệ; thông nhau qua **cầu sinh chất** | Không có *(chỉ có màng sinh chất; ở **Nấm** có thành **chitin**)* |
+| **Chất nền ngoại bào** | Không | Phát triển (proteoglycan + collagen; nối khung xương qua **integrin**; các TB liên kết qua **mối nối kín, mối nối hở, mối nối neo**) |
 | **Lục lạp** | Có *(quang hợp)* | Không có |
 | **Không bào** | Có *(trung tâm lớn)* | Không có *(nếu có thì rất nhỏ, vd: ĐV nguyên sinh)* |
 | **Trung thể** | Không có *(**bẫy:** trừ thực vật bậc thấp như rêu, dương xỉ thì **có**)* | Có *(chứa 2 trung tử, tham gia phân chia tế bào)* |
@@ -87,12 +88,12 @@ tags:
   - **Peroxisome:** Từ LNC trơn → khử độc ($\text{catalase}$ phân giải $\text{H}_2\text{O}_2$, $\text{uricase}$ phân giải uric acid).
   - **Không bào:** Phát triển ở thực vật (điều hòa áp suất thẩm thấu, dự trữ sắc tố/chất độc); ở ĐV nguyên sinh có không bào tiêu hóa & không bào co bóp.
 - **Màng kép (2 lớp):**
-  - **Nhân:** Màng kép có lỗ nhân; chất nhiễm sắc (DNA thẳng + protein histone); nhân con tổng hợp rRNA.
-  - **Ti thể:** Màng ngoài trơn, **màng trong gấp nếp răng lược** (đính enzyme hô hấp); chất nền có DNA vòng + ribosome 70S → hô hấp tạo ATP *(nhiều nhất ở tế bào cơ tim)*.
+  - **Nhân:** Màng kép có lỗ nhân (**màng ngoài thông với lưới nội chất**); chất nhiễm sắc (DNA thẳng + protein histone); nhân con tổng hợp rRNA. *(TB không nhân: hồng cầu người trưởng thành; TB nhiều nhân: cơ vân, sợi nấm).*
+  - **Ti thể:** Màng ngoài trơn, **màng trong gấp nếp răng lược** (đính enzyme hô hấp); chất nền có DNA vòng + ribosome 70S → hô hấp tạo ATP *(nhiều nhất ở tế bào cơ tim; tự nhân đôi từ ti thể có sẵn)*.
 
 ![Hình 8.8 — Cấu trúc của ti thể](assets/hk1/hinh_8_8_ti_the.png)
 
-  - **Lục lạp:** Chỉ ở thực vật & tảo; màng kép trơn; gồm chất nền (**stroma**, có DNA vòng + ribosome) và túi **thylakoid** xếp chồng thành **granum** (chứa diệp lục) → quang hợp.
+  - **Lục lạp:** Chỉ ở thực vật & tảo; màng kép trơn; gồm chất nền (**stroma**, có DNA vòng + ribosome 70S) và túi **thylakoid** xếp chồng thành **granum** (chứa diệp lục) → quang hợp *(tự nhân đôi; trao đổi nguyên liệu trực tiếp với ti thể: glucose + $\text{O}_2 \leftrightarrow \text{CO}_2 + \text{H}_2\text{O}$)*.
 
 ![Hình 8.9 — Cấu trúc lục lạp (a) và mối quan hệ giữa lục lạp và ti thể (b)](assets/hk1/hinh_8_9_luc_lap.png)
 
@@ -106,6 +107,18 @@ tags:
 
 ![Hình 8.11 — Mô hình khảm động của màng sinh chất](assets/hk1/hinh_8_11_mang_sinh_chat.png)
 
+### Vận Dụng Thực Tế Bài 8 (Hay Gặp Trong Câu Hỏi Ngắn / Đúng–Sai)
+- **Uống nhiều rượu hại gan:** Lưới nội chất trơn ở tế bào gan hoạt động quá tải để khử độc rượu $\Rightarrow$ tổn thương, viêm gan, xơ gan.
+- **Hút thuốc lá dễ viêm phổi:** Khói thuốc làm tê liệt/phá hủy lông trên tế bào biểu mô khí quản $\Rightarrow$ không quét được bụi, vi khuẩn, chất nhầy ra ngoài.
+- **Cá Nam Cực vs. cá nhiệt đới:** Cá Nam Cực có tỉ lệ **acid béo không no** trên màng cao hơn giúp màng không bị đông cứng ở nước lạnh.
+
+---
+
+## 2b. Bài 9 — Thực Hành Quan Sát Tế Bào *(Tóm Tắt Nhanh)*
+- **Thuốc nhuộm xanh methylene** (thuốc nhuộm kiềm gắn DNA/RNA): giúp nhìn rõ vùng nhân / nhân tế bào.
+- **TB nhân sơ (vi khuẩn nước dưa):** Kích thước rất nhỏ ($1\text{–}5\,\mu\text{m}$), hình que / cầu, bắt màu xanh lam, không thấy nhân chính thức.
+- **TB nhân thực (biểu bì vảy hành / lá thài lài tía):** Tách 1 lớp mỏng, **đậy lamen nghiêng $45^\circ$** tránh bọt khí, soi vật kính $10\times$ rồi $40\times$; thấy rõ thành tế bào, không bào trung tâm, nhân xanh đậm nằm lệch về một phía.
+
 ---
 
 ## 3. Bài 10 — Trao Đổi Chất Qua Màng Tế Bào
@@ -115,8 +128,8 @@ tags:
 | **Khuếch tán trực tiếp** | Cao → Thấp | Không | Qua lớp kép phospholipid: chất **nhỏ, không phân cực, tan trong lipid** ($\text{O}_2, \text{CO}_2, \text{NO}$, rượu). Tốc độ tăng **tuyến tính** (không bão hòa). |
 | **Khuếch tán tăng cường** | Cao → Thấp | Không | Qua **kênh protein / protein mang**: chất **phân cực, tích điện, lớn** ($\text{Na}^+, \text{Ba}^{2+}$, glucose). Tốc độ tăng nhanh rồi **bão hòa** (đi ngang) do số kênh có hạn. |
 | **Thẩm thấu** | Thế nước cao → thấp | Không | Khuếch tán của **$\text{H}_2\text{O}$** qua màng (chủ yếu qua kênh **aquaporin**). |
-| **Vận chuyển chủ động** | **Thấp → Cao** | **Có** | Qua bơm protein đặc hiệu (vd: hấp thu glucose ở lông ruột, ống thận). Chỉ xảy ra ở tế bào sống. |
-| **Xuất – Nhập bào** | Theo nhu cầu TB | **Có** | **Biến dạng màng sinh chất** vận chuyển đại phân tử / vi khuẩn: **Thực bào** (chất rắn/VK), **Ẩm bào** (giọt dịch). Xuất bào làm *tăng*, nhập bào làm *giảm* diện tích màng. |
+| **Vận chuyển chủ động** | **Thấp → Cao** | **Có** | Qua bơm protein đặc hiệu (vd: **bơm $\text{Na}^+ - \text{K}^+$**, hấp thu glucose ở lông ruột/ống thận, tế bào dạ dày bơm $\text{H}^+, \text{Cl}^-$, TB ung thư dùng bơm **MDR/P-glycoprotein** kháng thuốc). Chỉ xảy ra ở tế bào sống. |
+| **Xuất – Nhập bào** | Theo nhu cầu TB | **Có** | **Biến dạng màng sinh chất** vận chuyển đại phân tử / vi khuẩn: **Thực bào** (chất rắn/VK), **Ẩm bào** (giọt dịch), **Nhập bào nhờ thụ thể** (chọn lọc đặc hiệu, vd cholesterol/liposome). Xuất bào làm *tăng*, nhập bào làm *giảm* diện tích màng. |
 
 ![Hình 10.1 — Các con đường khuếch tán qua màng tế bào](assets/hk1/hinh_10_1_khuech_tan.png)
 
@@ -125,6 +138,12 @@ tags:
 - **Đẳng trương** ($C_{\text{ngoài}} = C_{\text{trong}}$): Nước ra = vào → tế bào bình thường.
 - **Nhược trương** ($C_{\text{ngoài}} < C_{\text{trong}}$): Nước đi vào → TB động vật **trương vỡ**; TB thực vật **trương nước** (không vỡ nhờ thành cellulose; đang co sẽ **phản co nguyên sinh**).
 - **Ứng dụng:** Co & phản co nguyên sinh dùng để **kiểm tra tế bào thực vật còn sống hay đã chết**.
+- **Giải thích các hiện tượng thực tế (Bài 10):**
+  - *Rễ cây hút nước:* Lông hút có không bào lớn chứa nhiều chất tan $\Rightarrow$ áp suất thẩm thấu cao hơn đất $\Rightarrow$ hút nước thụ động.
+  - *Súc miệng nước muối sinh lí / ướp muối thực phẩm:* Nước muối đẳng trương với TB người nhưng **ưu trương** với vi khuẩn $\Rightarrow$ vi khuẩn mất nước, co nguyên sinh, ngừng sinh sản.
+  - *Chẻ rau muống ngâm nước:* Nước sạch là môi trường **nhược trương**; lớp mô mềm mặt trong (thành mỏng) trương mạnh hơn lớp biểu bì mặt ngoài (thành dày có cutin) $\Rightarrow$ sợi rau cong cuộn tròn.
+  - *Đất nhiễm mặn làm cây chết:* Dung dịch đất thành **ưu trương** $\Rightarrow$ nước thẩm thấu ngược từ rễ ra đất $\Rightarrow$ cây héo chết.
+  - *Động vật dự trữ glycogen thay vì glucose:* Glucose tan trong nước làm tăng áp suất thẩm thấu gây vỡ TB động vật; **glycogen không tan** nên không làm thay đổi áp suất thẩm thấu.
 
 ![Hình 10.2 — Hình dạng tế bào trong các môi trường khác nhau](assets/hk1/hinh_10_2_moi_truong.png)
 
