@@ -233,16 +233,58 @@
   - Cùng chu kì 3: $\text{Mg} \rightarrow \text{P} \rightarrow \text{S} \Rightarrow \chi_{\text{Mg}} < \chi_{\text{P}} < \chi_{\text{S}}$.
   - Kết luận: $\chi_{\text{Ca}} < \chi_{\text{Mg}} < \chi_{\text{P}} < \chi_{\text{S}}$.
 
-#### Dạng 4: Phân loại liên kết ($\Delta\chi$) & Viết công thức Electron / Lewis / CTCT
-- **Cách giải:**
-  - **Bước 1 (Phân loại nhanh):** Tính $\Delta\chi = |\chi_A - \chi_B|$: $[0; 0{,}4) \rightarrow$ CHT không cực; $[0{,}4; 1{,}7) \rightarrow$ CHT phân cực; $\ge 1{,}7 \rightarrow$ Ion *(nhớ ngoại lệ $\text{HF}$ có $\Delta\chi = 1{,}78$ vẫn là CHT phân cực)*. Nếu không có bảng $\chi$: Kim loại + Phi kim $\rightarrow$ Ion; Phi kim + Phi kim $\rightarrow$ CHT.
-  - **Bước 2 (Công thức Lewis):** Đếm tổng $e$ hóa trị, nối liên kết đơn, điền đủ $8e$ ($2e$ cho H) cho nguyên tử biên trước rồi đến nguyên tử trung tâm; thiếu thì tạo liên kết đôi/ba. Thay mỗi cặp $e$ chung bằng `–`, giữ nguyên cặp $e$ riêng (dấu chấm).
-  - *Bẫy:* $\text{NH}_4\text{Cl}, \text{NaOH}, \text{Na}_2\text{SO}_4$ vừa có liên kết **ion** vừa có liên kết **cộng hóa trị**.
+#### Dạng 4: Xác định Loại liên kết, Số liên kết & Viết Công thức Electron / Lewis / CTCT
+- **1. Bảng nhận biết nhanh 5 loại liên kết (không cần nhớ hết bảng $\chi$):**
 
-#### Dạng 5: Đếm liên kết $\sigma, \pi$ & Xác định kiểu xen phủ Orbital
-- **Cách giải:** Viết công thức cấu tạo đầy đủ (tính cả liên kết với H):
-  - Mỗi liên kết đơn (`–`) = **$1\sigma$**; mỗi liên kết đôi (`=`) = **$1\sigma + 1\pi$**; mỗi liên kết ba (`≡`) = **$1\sigma + 2\pi$**.
-  - Xen phủ: $\text{H–H}$ ($s-s$); $\text{H–Cl}$ ($s-p$); $\text{Cl–Cl}$ ($p-p$ trục $\sigma$); $\text{O}_2, \text{N}_2$ (trục $p-p$ tạo $\sigma$ + bên $p-p$ tạo $\pi$).
+| Loại liên kết / Tương tác | Dấu hiệu nhận biết nhanh | Theo $\Delta\chi = |\chi_A - \chi_B|$ | Ví dụ tiêu biểu |
+| :--- | :--- | :---: | :--- |
+| **Liên kết Ion** | **Kim loại điển hình** (IA, IIA, $\text{Al}$) + **Phi kim điển hình** ($\text{O, F, Cl, Br, S...}$) hoặc chứa $\text{NH}_4^+$ | $\Delta\chi \ge 1{,}7$ *(trừ $\text{HF}$)* | $\text{NaCl, MgCl}_2, \text{CaO}, \text{Al}_2\text{O}_3, \text{NH}_4\text{Cl}$ |
+| **CHT không phân cực** | 2 nguyên tử **giống hệt nhau** hoặc phân tử đối xứng như $\text{CH}_4$ ($\Delta\chi_{\text{C-H}} = 0{,}35$) | $0 \le \Delta\chi < 0{,}4$ | $\text{H}_2, \text{O}_2, \text{N}_2, \text{Cl}_2, \text{Br}_2, \text{CH}_4$ |
+| **CHT phân cực** | 2 **phi kim khác nhau** (hoặc $\text{AlCl}_3, \text{BeCl}_2$ đặc biệt) | $0{,}4 \le \Delta\chi < 1{,}7$ *(+ ngoại lệ $\text{HF}$)* | $\text{HCl, HBr, H}_2\text{O, H}_2\text{S, NH}_3, \text{CO}_2, \text{HF}$ |
+| **CHT cho – nhận (`→`)** | Cặp $e$ chung **chỉ do 1 nguyên tử** đóng góp (nguyên tử kia góp AO trống) | Nằm trong hợp chất/ion đa nguyên tử | $\text{NH}_4^+, \text{H}_3\text{O}^+, \text{HNO}_3, \text{CO}, \text{SO}_2$ |
+| **Vừa Ion vừa CHT** | Muối ammonium hoặc muối/base của **gốc đa nguyên tử** ($\text{OH}^-, \text{NO}_3^-, \text{SO}_4^{2-}, \text{CO}_3^{2-}$) | Ion giữa cation–anion; CHT bên trong gốc | $\text{NH}_4\text{Cl}, \text{NaOH}, \text{K}_2\text{SO}_4, \text{CaCO}_3$ |
+
+- **2. Cách viết Công thức Electron / Lewis / CTCT & Đếm cặp $e$ dùng chung / riêng:**
+  1. Đếm tổng số $e$ hóa trị ($=$ STT nhóm A).
+  2. Nối liên kết đơn từ nguyên tử trung tâm ra các nguyên tử biên; điền đủ $8e$ ($2e$ cho H) cho nguyên tử biên trước.
+  3. Nếu nguyên tử trung tâm chưa đủ $8e$, chuyển cặp $e$ riêng của nguyên tử biên vào tạo **liên kết đôi (`=`)** hoặc **liên kết ba (`≡`)**.
+  4. **Đếm nhanh cho 1 nguyên tử nhóm $n\text{A}$ ($n \ge 4$):** Số cặp $e$ dùng chung $= 8 - n$; số cặp $e$ hóa trị riêng $= n - 4$ *(VD: $\text{S, O}$ nhóm VIA $\rightarrow 2$ chung, $2$ riêng; $\text{F, Cl, Br}$ nhóm VIIA $\rightarrow 1$ chung, $3$ riêng; $\text{N}$ nhóm VA $\rightarrow 3$ chung, $1$ riêng; $\text{C}$ nhóm IVA $\rightarrow 4$ chung, $0$ riêng)*.
+
+#### Dạng 5: Đếm số liên kết $\sigma$, $\pi$, Tổng số liên kết & Kiểu xen phủ Orbital
+- **1. Quy tắc đếm từng gạch trên CTCT (luôn khai triển hết liên kết với H):**
+  - **Liên kết đơn (`–`):** **$1\sigma$** ($0\pi$) $\rightarrow$ tổng $1$ liên kết CHT.
+  - **Liên kết đôi (`=`):** **$1\sigma + 1\pi$** $\rightarrow$ tổng $2$ liên kết CHT (tính theo cặp $e$ chung).
+  - **Liên kết ba (`≡`):** **$1\sigma + 2\pi$** $\rightarrow$ tổng $3$ liên kết CHT (tính theo cặp $e$ chung).
+  - *(Lưu ý: Liên kết **cho – nhận** `→` vẫn tính là **$1\sigma$** nếu là nối đơn!)*
+
+- **2. Công thức đếm siêu nhanh không cần vẽ hết (phân tử mạch hở):**
+  - **Mọi phân tử mạch hở có $N$ nguyên tử:**
+    $$\text{Số liên kết }\sigma = N - 1$$
+    *(VD: $\text{CH}_4$ có $5$ nguyên tử $\Rightarrow 4\sigma$; $\text{C}_2\text{H}_5\text{OH}$ có $9$ nguyên tử $\Rightarrow 8\sigma$; $\text{HNO}_3$ có $5$ nguyên tử $\Rightarrow 4\sigma$; $\text{H}_2\text{SO}_4$ có $7$ nguyên tử $\Rightarrow 6\sigma$).*
+  - **Với hydrocarbon $\text{C}_x\text{H}_y$ mạch hở:**
+    $$\text{Số }\sigma = x + y - 1 \qquad ; \qquad \text{Số }\pi = \frac{2x + 2 - y}{2}$$
+  - *(Nếu có **1 vòng** như benzene $\text{C}_6\text{H}_6$: số $\sigma = N = 12$, số $\pi = 3$).*
+
+- **3. Kiểu xen phủ Orbital tạo $\sigma$ và $\pi$:**
+  - **Liên kết $\sigma$ (xen phủ trục):** $s-s$ ($\text{H–H}$), $s-p$ ($\text{H–F, H–Cl, H–Br}$), $p-p$ trục ($\text{Cl–Cl, Br–Br, C–C}$).
+  - **Liên kết $\pi$ (xen phủ bên):** luôn là **$p-p$ bên** (chỉ xuất hiện trong liên kết đôi/ba như $\text{O}_2, \text{N}_2, \text{CO}_2, \text{C}_2\text{H}_4, \text{C}_2\text{H}_2$).
+
+- **4. Bảng mẫu đếm nhanh các phân tử hay gặp nhất trong đề thi:**
+
+| Phân tử | Công thức cấu tạo | Số $\sigma$ | Số $\pi$ | Tổng cặp $e$ chung | Loại liên kết & Xen phủ |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| $\text{H}_2$ | $\text{H–H}$ | 1 | 0 | 1 | CHT không cực · $s-s$ |
+| $\text{Cl}_2, \text{Br}_2$ | $\text{Cl–Cl}$ | 1 | 0 | 1 | CHT không cực · $p-p$ trục |
+| $\text{HCl}, \text{HBr}, \text{HF}$ | $\text{H–Cl}$ | 1 | 0 | 1 | CHT phân cực · $s-p$ |
+| $\text{H}_2\text{O}, \text{H}_2\text{S}$ | $\text{H–O–H}$ | 2 | 0 | 2 | CHT phân cực · $s-p$ |
+| $\text{NH}_3$ | $\text{H–N(H)–H}$ | 3 | 0 | 3 | CHT phân cực · $s-p$ |
+| $\text{CH}_4$ | $4$ nối $\text{C–H}$ | 4 | 0 | 4 | CHT không cực |
+| $\text{O}_2$ | $\text{O=O}$ | 1 | 1 | 2 | CHT không cực · $1\sigma(p-p) + 1\pi(p-p)$ |
+| $\text{CO}_2$ | $\text{O=C=O}$ | 2 | 2 | 4 | CHT phân cực *(phân tử không cực)* |
+| $\text{N}_2$ | $\text{N}\equiv\text{N}$ | 1 | 2 | 3 | CHT không cực · $1\sigma(p-p) + 2\pi(p-p)$ |
+| $\text{C}_2\text{H}_4$ | $\text{CH}_2\text{=CH}_2$ | 5 | 1 | 6 | $4$ nối $\text{C–H}$ ($1\sigma$) + $1$ nối $\text{C=C}$ ($1\sigma+1\pi$) |
+| $\text{C}_2\text{H}_2$ | $\text{HC}\equiv\text{CH}$ | 3 | 2 | 5 | $2$ nối $\text{C–H}$ ($1\sigma$) + $1$ nối $\text{C}\equiv\text{C}$ ($1\sigma+2\pi$) |
+| $\text{C}_6\text{H}_6$ | Vòng benzene | 12 | 3 | 15 | $6\,\text{C–H} + 6\,\text{C–C}$ ($\sigma$) + $3\pi$ |
 
 ---
 
@@ -403,3 +445,41 @@
 - **Giải chi tiết từng câu:**
   - **TN 6 (301) / TN 4 (304) — Đáp án A / D:** Chỉ **$\text{HF}$** có $\text{H}$ gắn trực tiếp với $\text{F}$ ($\text{HBr, PH}_3, \text{SiH}_4$ không có $\text{F, O, N}$).
   - **TN 10 (301) / TN 15 (304) — Đáp án A / A:** $\text{CH}_3\text{OH}$ có nhóm $-\text{OH}$ tạo được **liên kết Hydrogen giữa các phân tử $\text{CH}_3\text{OH}$**, còn $\text{CH}_3\text{SH}$ thì không (dù $M_{\text{CH}_3\text{SH}} > M_{\text{CH}_3\text{OH}}$).
+
+---
+
+## TỔNG HỢP BỘ ẢNH CHỤP ĐỀ CƯƠNG 28 TRANG (`Photos-1-001(4).zip` — THPT Giồng Ông Tố)
+
+> **Phạm vi tài liệu 28 trang:** Gồm ~191 câu Trắc nghiệm 4 lựa chọn, 26 câu Đúng/Sai (Bài 3 & Bài 12), 66 câu Trả lời ngắn và 4 dạng Tự luận cố định *(xem thêm bản phân tích chi tiết trong `De_Cuong_HK1_Hoa10_Giong_Ong_To_Analysis.md` và `Huong_Dan_Giai_De_Cuong_HK1_Hoa10.md`)*. Dưới đây là các **mảnh ghép quan trọng của bộ 28 trang**:
+
+### 1. Bổ sung 3 nguyên tố chuyển tiếp hay gặp ($Z > 20$) & Rút electron tạo Ion
+- **$_{24}\text{Cr}$** ($M=52$): $[\text{Ar}]3d^5 4s^1$ *(nhóm VIB, $6$ $e$ độc thân, ngoại lệ bán bão hòa)*.
+- **$_{26}\text{Fe}$** ($M=56$): $[\text{Ar}]3d^6 4s^2$ *(nhóm VIIIB, $4$ $e$ độc thân)*.
+  - **Quy tắc rút $e$ tạo ion:** Luôn rút từ **$4s$ trước rồi mới tới $3d$**: $\text{Fe}^{2+}: [\text{Ar}]3d^6$; $\text{Fe}^{3+}: [\text{Ar}]3d^5$.
+- **$_{29}\text{Cu}$** ($M=64$): $[\text{Ar}]3d^{10} 4s^1$ *(nhóm IB, $1$ $e$ độc thân, ngoại lệ bão hòa)*.
+
+### 2. Dạng Tính Toán Trọng Tâm Trong 66 Câu Trả Lời Ngắn (Bộ 28 Trang)
+1. **Tìm nguyên tố từ `%m` trong Oxide cao nhất ($\text{R}_2\text{O}_n$) hoặc Hydride ($\text{RH}_{8-n}$):**
+   $$\%m_{\text{O}} = \frac{16n}{2M_R + 16n} \cdot 100\% \qquad ; \qquad \%m_{\text{H}} = \frac{8-n}{M_R + (8-n)} \cdot 100\%$$
+   - Hoặc dùng tỉ khối hơi: $M_A = 2 \cdot d_{A/\text{H}_2}$ (VD: $d_{\text{RO}_3/\text{H}_2} = 40 \Rightarrow M_{\text{RO}_3} = 80 \Rightarrow M_R = 32 \Rightarrow \text{S}$).
+2. **Tính $C\%$, $C_M$, $V_{\text{khí}}$ ở điều kiện chuẩn ($25^\circ\text{C}, 1\text{ bar}$, $V_m = 24{,}79\text{ L/mol}$):**
+   - $n_{\text{khí}} = \frac{V}{24{,}79}$ *(tuyệt đối không dùng $22{,}4$)*; $C\% = \frac{m_{\text{ct}}}{m_{\text{dd sau}}} \cdot 100\%$; $C_M = \frac{n}{V_{\text{dd (L)}}}$.
+   - *Bài toán thực tế hay gặp:* Điện phân $\text{Al}_2\text{O}_3$ thu $\text{Al}$ lẫn tạp chất $\text{Na}$, cho tác dụng $\text{H}_2\text{SO}_4$ loãng dư đo $V_{\text{H}_2}$ $\rightarrow$ tính độ tinh khiết `%m Al`.
+3. **Tổng $e$ trong ion đa nguyên tử:** Tổng $Z$ các nguyên tử $+$ điện tích âm (hoặc $-$ điện tích dương). *(VD: $\text{CO}_3^{2-} = 6 + 3 \cdot 8 + 2 = 32e$).*
+
+### 3. Bảng 11 Phân Tử Tự Luận Kinh Điển Trong Bộ 28 Trang
+*(Kèm số cặp $e$ chung, cặp $e$ riêng, số liên kết $\sigma, \pi$ và loại liên kết)*
+
+| Phân tử | CTCT / Đặc điểm liên kết | Số $\sigma$ | Số $\pi$ | Ghi chú bẫy đề cương |
+| :--- | :--- | :---: | :---: | :--- |
+| $\text{O}_2$ | $\text{O=O}$ | 1 | 1 | CHT không cực, mỗi O còn 2 cặp $e$ riêng |
+| $\text{N}_2$ | $\text{N}\equiv\text{N}$ | 1 | 2 | CHT không cực, rất bền ($E_b = 945\text{ kJ/mol}$), mỗi N còn 1 cặp riêng |
+| $\text{Cl}_2$ | $\text{Cl–Cl}$ | 1 | 0 | CHT không cực, xen phủ $p-p$ trục |
+| $\text{HCl}$ | $\text{H–Cl}$ | 1 | 0 | CHT phân cực ($\Delta\chi = 0{,}96$), xen phủ $s-p$, **không** có LK Hydrogen |
+| $\text{H}_2\text{O}$ | $\text{H–O–H}$ | 2 | 0 | O còn 2 cặp riêng; tạo tối đa **4** LK Hydrogen với $\text{H}_2\text{O}$ khác |
+| $\text{NH}_3$ | $\text{H–N(H)–H}$ | 3 | 0 | N còn 1 cặp riêng; tạo được LK Hydrogen |
+| $\text{CO}_2$ | $\text{O=C=O}$ | 2 | 2 | LK $\text{C=O}$ phân cực nhưng phân tử thẳng đối xứng nên không cực |
+| $\text{Cl}_2\text{O}$ | $\text{Cl–O–Cl}$ | 2 | 0 | O ở giữa (2 cặp riêng), mỗi Cl còn 3 cặp riêng |
+| $\text{C}_2\text{H}_2$ | $\text{H–C}\equiv\text{C–H}$ | 3 | 2 | $2\sigma(\text{C–H}) + 1\sigma(\text{C–C}) + 2\pi(\text{C–C})$ |
+| $\text{SO}_3$ | $1$ nối đôi $\text{S=O}$, $2$ cho–nhận $\text{S}\rightarrow\text{O}$ | 3 | 1 | Có **2 liên kết cho–nhận** để đảm bảo octet |
+| $\text{H}_2\text{SO}_4$ | $\text{H–O–S}(\rightarrow\text{O})_2\text{–O–H}$ | 6 | 0 | S ở giữa gắn $2$ nhóm $-\text{OH}$ và $2$ nối cho–nhận $\text{S}\rightarrow\text{O}$ |
