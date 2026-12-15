@@ -172,3 +172,129 @@
   - $\text{Mg}$ (CK 3, IIA) và $\text{Ca}$ (CK 4, IIA) cùng nhóm IIA: đi từ trên xuống dưới, bán kính tăng, lực hút hạt nhân với $e$ ngoài giảm $\Rightarrow \chi_{\text{Ca}} < \chi_{\text{Mg}}$.
   - $\text{Mg}$ (IIA), $\text{P}$ (VA), $\text{S}$ (VIA) cùng thuộc chu kì 3: đi từ trái sang phải, điện tích hạt nhân tăng, bán kính giảm, khả năng hút cặp $e$ liên kết tăng $\Rightarrow \chi_{\text{Mg}} < \chi_{\text{P}} < \chi_{\text{S}}$.
   - Kết hợp lại: **$\text{Ca} < \text{Mg} < \text{P} < \text{S}$**.
+
+---
+
+## BẢNG TUẦN HOÀN 20 NGUYÊN TỐ ĐẦU TIÊN ($Z = 1 \rightarrow 20$)
+
+| $Z$ | Kí hiệu | Tên nguyên tố | NTK ($\approx$) | Cấu hình electron | Chu kì | Nhóm | Phân loại & Hóa trị (với O / H) |
+| :---: | :---: | :--- | :---: | :--- | :---: | :---: | :--- |
+| **1** | **H** | Hydrogen | 1 | $1s^1$ | 1 | IA | Phi kim · I |
+| **2** | **He** | Helium | 4 | $1s^2$ | 1 | VIIIA | **Khí hiếm** *(bền $2e$)* |
+| **3** | **Li** | Lithium | 7 | $[\text{He}]2s^1$ | 2 | IA | Kim loại kiềm · I |
+| **4** | **Be** | Beryllium | 9 | $[\text{He}]2s^2$ | 2 | IIA | Kim loại kiềm thổ · II |
+| **5** | **B** | Boron | 11 | $[\text{He}]2s^2 2p^1$ | 2 | IIIA | Phi kim/Á kim · III |
+| **6** | **C** | Carbon | 12 | $[\text{He}]2s^2 2p^2$ | 2 | IVA | Phi kim · IV ($\text{CO}_2, \text{CH}_4$) |
+| **7** | **N** | Nitrogen | 14 | $[\text{He}]2s^2 2p^3$ | 2 | VA | Phi kim · V ($\text{N}_2\text{O}_5$) / III ($\text{NH}_3$) |
+| **8** | **O** | Oxygen | 16 | $[\text{He}]2s^2 2p^4$ | 2 | VIA | Phi kim · — / II ($\text{H}_2\text{O}$) |
+| **9** | **F** | Fluorine | 19 | $[\text{He}]2s^2 2p^5$ | 2 | VIIA | Phi kim mạnh nhất · — / I ($\text{HF}$) |
+| **10** | **Ne** | Neon | 20 | $[\text{He}]2s^2 2p^6$ | 2 | VIIIA | **Khí hiếm** *(bền $8e$)* |
+| **11** | **Na** | Sodium | 23 | $[\text{Ne}]3s^1$ | 3 | IA | Kim loại kiềm · I |
+| **12** | **Mg** | Magnesium | 24 | $[\text{Ne}]3s^2$ | 3 | IIA | Kim loại kiềm thổ · II |
+| **13** | **Al** | Aluminium | 27 | $[\text{Ne}]3s^2 3p^1$ | 3 | IIIA | Kim loại · III ($\text{Al}_2\text{O}_3$) |
+| **14** | **Si** | Silicon | 28 | $[\text{Ne}]3s^2 3p^2$ | 3 | IVA | Phi kim · IV ($\text{SiO}_2, \text{SiH}_4$) |
+| **15** | **P** | Phosphorus | 31 | $[\text{Ne}]3s^2 3p^3$ | 3 | VA | Phi kim · V ($\text{P}_2\text{O}_5$) / III ($\text{PH}_3$) |
+| **16** | **S** | Sulfur | 32 | $[\text{Ne}]3s^2 3p^4$ | 3 | VIA | Phi kim · VI ($\text{SO}_3$) / II ($\text{H}_2\text{S}$) |
+| **17** | **Cl** | Chlorine | 35,5 | $[\text{Ne}]3s^2 3p^5$ | 3 | VIIA | Phi kim · VII ($\text{Cl}_2\text{O}_7$) / I ($\text{HCl}$) |
+| **18** | **Ar** | Argon | 40 | $[\text{Ne}]3s^2 3p^6$ | 3 | VIIIA | **Khí hiếm** *(bền $8e$)* |
+| **19** | **K** | Potassium | 39 | $[\text{Ar}]4s^1$ | 4 | IA | Kim loại kiềm · I |
+| **20** | **Ca** | Calcium | 40 | $[\text{Ar}]4s^2$ | 4 | IIA | Kim loại kiềm thổ · II |
+
+> **Mẹo nhớ nhanh 3 khí hiếm mốc:** $\text{He } (2) \rightarrow \text{Ne } (10) \rightarrow \text{Ar } (18)$. Từ $Z$ chỉ cần trừ mốc khí hiếm gần nhất sẽ ra ngay số $e$ hóa trị và chu kì!
+
+---
+
+## PHÂN LOẠI & HƯỚNG DẪN CHI TIẾT CÁC DẠNG BÀI HK1 *(Từ Phổ Biến $\rightarrow$ Ít Phổ Biến)*
+
+### A. NHÓM PHỔ BIẾN NHẤT *(Chiếm ~65–70% điểm thi: Trắc nghiệm, Đúng/Sai, Trả lời ngắn & Tự luận)*
+
+#### Dạng 1: Cấu hình electron, Ô orbital (AO), Electron độc thân & Tính chất kim loại/phi kim
+- **Cách giải 4 bước:**
+  1. **Viết cấu hình $e$:** Điền theo thứ tự năng lượng $1s\,2s\,2p\,3s\,3p\,4s\,3d\,4p\dots$ (nếu $Z > 20$ phải xếp lại $3d$ trước $4s$; nhớ $\text{Cr } (Z=24): [\text{Ar}]3d^5 4s^1$ và $\text{Cu } (Z=29): [\text{Ar}]3d^{10} 4s^1$).
+  2. **Vẽ ô orbital (AO):** Phân lớp $s$ có **1 ô**, $p$ có **3 ô**, $d$ có **5 ô**. Điền mỗi ô $1\uparrow$ trước rồi mới ghép đôi $\uparrow\downarrow$ (quy tắc Hund).
+  3. **Đọc thông số:** Số lớp $e$ = hệ số lớp lớn nhất; số $e$ độc thân = số ô chỉ có $1\uparrow$; số AO trống = số ô không có $e$.
+  4. **Kết luận loại nguyên tố:** $1, 2, 3e$ ngoài cùng $\rightarrow$ Kim loại *(trừ H, He, B)*; $5, 6, 7e$ $\rightarrow$ Phi kim; $8e$ (hoặc $2e$ ở He) $\rightarrow$ Khí hiếm.
+- **Ví dụ mẫu ($\text{Al}, Z=13$):** $1s^2 2s^2 2p^6 3s^2 3p^1 \Rightarrow$ $3p$: `[↑][ ][ ]` $\Rightarrow$ có **3 lớp $e$**, **1 $e$ độc thân**, **2 AO trống**, là **kim loại** (nguyên tố $p$).
+
+#### Dạng 2: Xác định vị trí trong Bảng tuần hoàn & Công thức Oxide cao nhất, Hydroxide, Hợp chất với H
+- **Cách giải 3 bước:**
+  1. **Từ cấu hình $e \rightarrow$ Vị trí:** Ô $= Z$; Chu kì $=$ số lớp $e$; Nhóm A $= $ số $e$ lớp ngoài cùng *(nếu $e$ cuối điền vào $s$ hoặc $p$)*.
+  2. **Oxide cao nhất (nhóm $n\text{A}$):** Hóa trị cao nhất $= n \Rightarrow \text{R}_2\text{O}_n$ ($n$ lẻ) hoặc $\text{RO}_{n/2}$ ($n$ chẵn).
+  3. **Hợp chất khí với H ($n = 4..7$) & Hydroxide:** Hóa trị với H $= 8 - n \Rightarrow \text{RH}_{8-n}$. Hydroxide tương ứng: nhóm I–IIIA thường là **base** ($\text{NaOH, Mg(OH)}_2, \text{Al(OH)}_3$ lưỡng tính); nhóm IVA–VIIA là **acid** ($\text{H}_2\text{SiO}_3, \text{H}_3\text{PO}_4, \text{H}_2\text{SO}_4, \text{HClO}_4$).
+- **Ví dụ mẫu ($^{35}_{17}\text{Cl}$):** $1s^2 2s^2 2p^6 3s^2 3p^5 \Rightarrow$ Ô **17**, chu kì **3**, nhóm **VIIA**. Oxide cao nhất $\text{Cl}_2\text{O}_7$ (oxide acid), hydroxide $\text{HClO}_4$ (acid rất mạnh), hợp chất khí với H là $\text{HCl}$.
+
+#### Dạng 3: So sánh Bán kính ($R$), Độ âm điện ($\chi$), Tính kim loại / phi kim, Tính acid / base
+- **Cách giải 3 bước (rất hay thi Tự luận & Đúng/Sai):**
+  1. **Xác định vị trí** (Chu kì, Nhóm A) của từng nguyên tố từ $Z$.
+  2. **So sánh từng cặp** cùng chu kì (trái $\rightarrow$ phải: $R$ giảm, KL giảm; $\chi$, PK, acid tăng) hoặc cùng nhóm A (trên $\rightarrow$ dưới: $R$, KL, base tăng; $\chi$, PK, acid giảm).
+  3. **Bắc cầu** qua nguyên tố trung gian (nếu khác cả chu kì và nhóm).
+- **Ví dụ mẫu (Sắp xếp $\chi$ của $\text{Ca } (20), \text{Mg } (12), \text{P } (15), \text{S } (16)$):**
+  - Cùng nhóm IIA: $\text{Ca}$ dưới $\text{Mg} \Rightarrow \chi_{\text{Ca}} < \chi_{\text{Mg}}$.
+  - Cùng chu kì 3: $\text{Mg} \rightarrow \text{P} \rightarrow \text{S} \Rightarrow \chi_{\text{Mg}} < \chi_{\text{P}} < \chi_{\text{S}}$.
+  - Kết luận: $\chi_{\text{Ca}} < \chi_{\text{Mg}} < \chi_{\text{P}} < \chi_{\text{S}}$.
+
+#### Dạng 4: Phân loại liên kết ($\Delta\chi$) & Viết công thức Electron / Lewis / CTCT
+- **Cách giải:**
+  - **Bước 1 (Phân loại nhanh):** Tính $\Delta\chi = |\chi_A - \chi_B|$: $[0; 0{,}4) \rightarrow$ CHT không cực; $[0{,}4; 1{,}7) \rightarrow$ CHT phân cực; $\ge 1{,}7 \rightarrow$ Ion *(nhớ ngoại lệ $\text{HF}$ có $\Delta\chi = 1{,}78$ vẫn là CHT phân cực)*. Nếu không có bảng $\chi$: Kim loại + Phi kim $\rightarrow$ Ion; Phi kim + Phi kim $\rightarrow$ CHT.
+  - **Bước 2 (Công thức Lewis):** Đếm tổng $e$ hóa trị, nối liên kết đơn, điền đủ $8e$ ($2e$ cho H) cho nguyên tử biên trước rồi đến nguyên tử trung tâm; thiếu thì tạo liên kết đôi/ba. Thay mỗi cặp $e$ chung bằng `–`, giữ nguyên cặp $e$ riêng (dấu chấm).
+  - *Bẫy:* $\text{NH}_4\text{Cl}, \text{NaOH}, \text{Na}_2\text{SO}_4$ vừa có liên kết **ion** vừa có liên kết **cộng hóa trị**.
+
+#### Dạng 5: Đếm liên kết $\sigma, \pi$ & Xác định kiểu xen phủ Orbital
+- **Cách giải:** Viết công thức cấu tạo đầy đủ (tính cả liên kết với H):
+  - Mỗi liên kết đơn (`–`) = **$1\sigma$**; mỗi liên kết đôi (`=`) = **$1\sigma + 1\pi$**; mỗi liên kết ba (`≡`) = **$1\sigma + 2\pi$**.
+  - Xen phủ: $\text{H–H}$ ($s-s$); $\text{H–Cl}$ ($s-p$); $\text{Cl–Cl}$ ($p-p$ trục $\sigma$); $\text{O}_2, \text{N}_2$ (trục $p-p$ tạo $\sigma$ + bên $p-p$ tạo $\pi$).
+
+---
+
+### B. NHÓM TRUNG BÌNH *(Hay gặp ở Trả lời ngắn & Vận dụng)*
+
+#### Dạng 6: Liên kết Hydrogen & Tương tác van der Waals ($t^\circ_{\text{s}}, t^\circ_{\text{nc}}$, độ tan)
+- **Cách giải nhanh 3 ý:**
+  1. **Điều kiện tạo liên kết Hydrogen:** Phân tử phải có nguyên tử $\text{H}$ gắn **trực tiếp** với $\text{F, O, N}$ (như $\text{HF, H}_2\text{O, NH}_3, \text{CH}_3\text{OH, C}_2\text{H}_5\text{OH, CH}_3\text{COOH}$). *Bẫy:* $\text{HCl, H}_2\text{S, CH}_4$ **không** tạo được liên kết H với nhau; trong $\text{C}_2\text{H}_5\text{OH}$ chỉ có **1 nguyên tử H** ở nhóm $-\text{OH}$ tham gia (5 nguyên tử H gắn với C thì **không**).
+  2. **Đếm số kiểu liên kết H giữa 2 chất (A và $\text{H}_2\text{O}$):** Tạo tối đa $2 \times 2 = \mathbf{4}$ kiểu (`A···A`, `H2O···H2O`, `H(A)···O(H2O)`, `H(H2O)···X(A)`).
+  3. **So sánh nhiệt độ sôi ($t^\circ_{\text{s}}$):**
+     - Có liên kết Hydrogen $>$ không có (VD: $\text{HF} > \text{HI} > \text{HBr} > \text{HCl}$; $\text{H}_2\text{O} > \text{H}_2\text{Te} > \text{H}_2\text{Se} > \text{H}_2\text{S}$).
+     - Cùng không có liên kết H $\rightarrow$ xét **van der Waals**: $M$ càng lớn và mạch càng ít nhánh $\Rightarrow t^\circ_{\text{s}}$ càng cao (VD: $\text{F}_2 < \text{Cl}_2 < \text{Br}_2 < \text{I}_2$; $\text{CH}_4 < \text{C}_2\text{H}_6 < \text{C}_3\text{H}_8 < \text{C}_4\text{H}_{10}$).
+
+#### Dạng 7: Bài tập tổng số hạt ($p, n, e$) trong nguyên tử / ion
+- **Cách giải:**
+  - Lập hệ phương trình từ giả thiết:
+    $$\begin{cases} 2Z + N = S \\ 2Z - N = D \text{ (hiệu hạt mang điện và không mang điện)} \end{cases} \Rightarrow Z = \frac{S + D}{4},\; N = \frac{S - D}{2}$$
+  - Nếu đề **chỉ cho tổng số hạt $S$** (không cho thêm phương trình): Dùng điều kiện bền ($Z \le 82$):
+    $$1 \le \frac{N}{Z} \le 1{,}5 \iff \frac{S}{3{,}5} \le Z \le \frac{S}{3}$$
+    Chọn $Z$ nguyên, thử lại $N = S - 2Z$ và $A = Z + N$.
+
+#### Dạng 8: Bài tập Đồng vị & Nguyên tử khối trung bình ($\overline{A}$)
+- **Cách giải:**
+  - Áp dụng $\overline{A} = \frac{A_1 x_1 + A_2 x_2}{100}$ với $x_1 + x_2 = 100$ (nếu có 2 đồng vị).
+  - Nếu hỏi **số loại phân tử** tạo thành (VD: $\text{NO}$ hay $\text{H}_2\text{O}$): liệt kê tổ hợp các đồng vị.
+    - $\text{AB}$ (A có $m$ đồng vị, B có $n$ đồng vị): $m \times n$ phân tử.
+    - $\text{A}_2\text{B}$ (như $\text{H}_2\text{O}$, H có $m$ ĐV, O có $n$ ĐV): $\frac{m(m+1)}{2} \times n$ phân tử.
+
+#### Dạng 9: Tìm 2 nguyên tố $X, Y$ ($Z_X < Z_Y$) biết tổng $Z_X + Z_Y = S$
+- **Cách giải nhanh:**
+  - **2 nhóm A liên tiếp trong 1 chu kì:** $Z_Y - Z_X = 1 \Rightarrow Z_X = \frac{S - 1}{2}$.
+  - **Cùng 1 nhóm A, ở 2 chu kì liên tiếp:** Thử theo thứ tự $Z_Y - Z_X = 8$ trước (phổ biến nhất); nếu $Z$ rơi vào chu kì 4–5 mới xét $Z_Y - Z_X = 18$; riêng $\text{H}$ và $\text{Li}$ có $Z_Y - Z_X = 2$.
+
+---
+
+### C. NHÓM ÍT PHỔ BIẾN HƠN *(Câu vận dụng / chuyên sâu)*
+
+#### Dạng 10: Tinh thể Ion & So sánh độ bền / $t^\circ_{\text{nc}}$ hợp chất ion
+- **Cách giải:** So sánh theo 2 ưu tiên:
+  1. **Điện tích ion $|q_+ \cdot q_-|$ lớn hơn** $\Rightarrow$ bền hơn, $t^\circ_{\text{nc}}$ cao hơn ($\text{MgO}$ tích $2 \times 2 = 4$ $>$ $\text{NaF}$ tích $1 \times 1 = 1$).
+  2. Nếu cùng tích điện tích: **Bán kính ion nhỏ hơn** $\Rightarrow$ lực hút tĩnh điện mạnh hơn ($\text{NaF} > \text{NaCl} > \text{NaBr} > \text{NaI}$).
+
+#### Dạng 11: Năng lượng liên kết ($E_b$) & Tính biến thiên enthalpy $\Delta_r H^\circ_{298}$
+- **Cách giải 2 bước:**
+  1. Cân bằng phương trình và đếm đúng **số lượng từng loại liên kết** ở chất đầu và sản phẩm.
+  2. Áp dụng công thức (lấy **trước trừ sau**):
+     $$\Delta_r H^\circ_{298} = \sum E_b(\text{chất đầu}) - \sum E_b(\text{sản phẩm})$$
+  - $\Delta_r H < 0$: phản ứng **tỏa nhiệt**; $\Delta_r H > 0$: **thu nhiệt**. Liên kết có $E_b$ càng lớn càng **bền** (khó bị bẻ gãy).
+
+#### Dạng 12: Ngoại lệ Quy tắc Octet & Liên kết cho – nhận
+- **Cách giải:**
+  - **Thiếu octet:** $\text{BeH}_2$ (Be có $4e$), $\text{BF}_3 / \text{BH}_3 / \text{AlCl}_3$ (B, Al có $6e$).
+  - **Mở rộng octet (từ chu kì 3 trở đi có orbital $d$ trống):** $\text{PCl}_5$ ($10e$), $\text{SF}_6$ ($12e$).
+  - **Số $e$ lẻ:** $\text{NO}, \text{NO}_2$.
+  - **Liên kết cho – nhận (`→`):** Nguyên tử cho còn cặp $e$ riêng, nguyên tử nhận còn orbital trống (VD: $\text{NH}_4^+, \text{H}_3\text{O}^+, \text{HNO}_3, \text{SO}_2, \text{CO}$).
