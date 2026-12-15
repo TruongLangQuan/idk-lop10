@@ -290,13 +290,23 @@
 
 ### B. NHÓM TRUNG BÌNH *(Hay gặp ở Trả lời ngắn & Vận dụng)*
 
-#### Dạng 6: Liên kết Hydrogen & Tương tác van der Waals ($t^\circ_{\text{s}}, t^\circ_{\text{nc}}$, độ tan)
-- **Cách giải nhanh 3 ý:**
-  1. **Điều kiện tạo liên kết Hydrogen:** Phân tử phải có nguyên tử $\text{H}$ gắn **trực tiếp** với $\text{F, O, N}$ (như $\text{HF, H}_2\text{O, NH}_3, \text{CH}_3\text{OH, C}_2\text{H}_5\text{OH, CH}_3\text{COOH}$). *Bẫy:* $\text{HCl, H}_2\text{S, CH}_4$ **không** tạo được liên kết H với nhau; trong $\text{C}_2\text{H}_5\text{OH}$ chỉ có **1 nguyên tử H** ở nhóm $-\text{OH}$ tham gia (5 nguyên tử H gắn với C thì **không**).
-  2. **Đếm số kiểu liên kết H giữa 2 chất (A và $\text{H}_2\text{O}$):** Tạo tối đa $2 \times 2 = \mathbf{4}$ kiểu (`A···A`, `H2O···H2O`, `H(A)···O(H2O)`, `H(H2O)···X(A)`).
-  3. **So sánh nhiệt độ sôi ($t^\circ_{\text{s}}$):**
-     - Có liên kết Hydrogen $>$ không có (VD: $\text{HF} > \text{HI} > \text{HBr} > \text{HCl}$; $\text{H}_2\text{O} > \text{H}_2\text{Te} > \text{H}_2\text{Se} > \text{H}_2\text{S}$).
-     - Cùng không có liên kết H $\rightarrow$ xét **van der Waals**: $M$ càng lớn và mạch càng ít nhánh $\Rightarrow t^\circ_{\text{s}}$ càng cao (VD: $\text{F}_2 < \text{Cl}_2 < \text{Br}_2 < \text{I}_2$; $\text{CH}_4 < \text{C}_2\text{H}_6 < \text{C}_3\text{H}_8 < \text{C}_4\text{H}_{10}$).
+#### Dạng 6: Liên kết Hydrogen & Tương tác van der Waals ($t^\circ_{\text{s}}, t^\circ_{\text{nc}}$, độ tan, đồ thị)
+- **1. Điều kiện & Bản chất liên kết Hydrogen (`X–H···Y`):**
+  - **Điều kiện cần & đủ:** Nguyên tử **$\text{H}$ phải gắn trực tiếp với $\text{F, O,}$ hoặc $\text{N}$** (độ âm điện lớn, bán kính nhỏ) và tương tác với cặp $e$ riêng trên $\text{F, O, N}$ của phân tử khác.
+  - **Nhóm chất TẠO ĐƯỢC liên kết H:** $\text{HF}$, $\text{H}_2\text{O}$, $\text{NH}_3$, alcohol ($\text{CH}_3\text{OH}$, $\text{C}_2\text{H}_5\text{OH}$, ethylene glycol $\text{HO–CH}_2\text{–CH}_2\text{–OH}$), carboxylic acid ($\text{CH}_3\text{COOH}$).
+  - **Bẫy KHÔNG tạo được liên kết H với phân tử cùng loại:**
+    - $\text{HCl}, \text{HBr}, \text{HI}, \text{H}_2\text{S}, \text{PH}_3, \text{CH}_4, \text{SiH}_4, \text{CO}_2, \text{N}_2, \text{PF}_3$.
+    - *Tại sao $\text{NH}_3$ ($\chi_{\text{N}} = 3{,}04$) có LK Hydrogen còn $\text{HCl}$ ($\chi_{\text{Cl}} = 3{,}16$) lại KHÔNG?* Vì nguyên tử $\text{Cl}$ có **bán kính lớn** (3 lớp $e$), mật độ điện tích âm yếu nên không đủ sức hút $\text{H}$ của phân tử khác.
+    - *Tại sao $\text{CH}_3\text{–O–CH}_3$ (dimethyl ether) KHÔNG tạo được LK Hydrogen với nhau?* Vì cả $6$ $\text{H}$ chỉ gắn với $\text{C}$, **không** gắn trực tiếp với $\text{O}$.
+- **2. Cách đếm nhanh trong bài tập Liên kết Hydrogen:**
+  - **Đếm số nguyên tử H không tham gia LK H trong phân tử:** Chỉ các nguyên tử $\text{H}$ gắn với $\text{F, O, N}$ mới tham gia; toàn bộ $\text{H}$ gắn với $\text{C}$ đều **không** tham gia (VD: ethanol $\text{CH}_3\text{CH}_2\text{OH}$ có **$1$ H tham gia** ở $-\text{OH}$ và **$5$ H không tham gia**; ethylene glycol $\text{HOCH}_2\text{CH}_2\text{OH}$ có **$2$ H tham gia**).
+  - **Đếm số kiểu LK H trong dung dịch gồm 2 chất có LK H (vd: $\text{NH}_3 + \text{H}_2\text{O}$, $\text{HF} + \text{H}_2\text{O}$, $\text{CH}_3\text{OH} + \text{H}_2\text{O}$):** Luôn có **$2 \times 2 = 4$ kiểu** (`A···A`, `H2O···H2O`, `H(A)···O(H2O)`, `H(H2O)···X(A)`).
+  - **1 phân tử $\text{H}_2\text{O}$** tạo tối đa **$4$ LK Hydrogen** với $4$ phân tử $\text{H}_2\text{O}$ khác (2 qua $2\text{H}$ + 2 qua $2$ cặp $e$ riêng của O) $\Rightarrow$ nước đá có cấu trúc tứ diện rỗng, thể tích lớn hơn nên **nhẹ hơn nước lỏng**.
+- **3. Thứ tự độ bền & So sánh nhiệt độ sôi ($t^\circ_{\text{s}}$), nhiệt độ nóng chảy ($t^\circ_{\text{nc}}$):**
+  - **Thứ tự độ bền:** **Liên kết Ion $>$ Cộng hóa trị $>$ Liên kết Hydrogen $>$ Tương tác van der Waals**.
+  - **So sánh $t^\circ_{\text{s}}$ / đọc đồ thị dãy $\text{HX}$ và $\text{H}_2\text{X}$:**
+    - Chất đầu dãy có liên kết Hydrogen luôn **cao bất thường**: $\text{HF} > \text{HI} > \text{HBr} > \text{HCl}$; $\text{H}_2\text{O} > \text{H}_2\text{Te} > \text{H}_2\text{Se} > \text{H}_2\text{S}$; $\text{CH}_3\text{OH} > \text{CH}_3\text{SH}$.
+    - Các chất không có LK H $\rightarrow$ xét **tương tác van der Waals**: khối lượng phân tử $M$ càng lớn, kích thước/diện tích tiếp xúc càng lớn (mạch ít phân nhánh) $\Rightarrow$ van der Waals càng mạnh $\Rightarrow t^\circ_{\text{s}}$ càng cao (VD: $\text{F}_2 < \text{Cl}_2 < \text{Br}_2 < \text{I}_2$; $\text{He} < \text{Ne} < \text{Ar} < \text{Kr} < \text{Xe} < \text{Rn}$; $\text{CH}_4 < \text{C}_2\text{H}_6 < \text{C}_3\text{H}_8 < \text{C}_4\text{H}_{10}$).
 
 #### Dạng 7: Bài tập tổng số hạt ($p, n, e$) trong nguyên tử / ion
 - **Cách giải:**
@@ -340,6 +350,13 @@
   - **Mở rộng octet (từ chu kì 3 trở đi có orbital $d$ trống):** $\text{PCl}_5$ ($10e$), $\text{SF}_6$ ($12e$).
   - **Số $e$ lẻ:** $\text{NO}, \text{NO}_2$.
   - **Liên kết cho – nhận (`→`):** Nguyên tử cho còn cặp $e$ riêng, nguyên tử nhận còn orbital trống (VD: $\text{NH}_4^+, \text{H}_3\text{O}^+, \text{HNO}_3, \text{SO}_2, \text{CO}$).
+
+#### Dạng 13: Suy luận Cấu hình electron nâng cao *(Đề `1.3.1` & `2.1`)*
+- **Các bẫy hay gặp:**
+  1. **"Electron cuối cùng phân bố vào $3d^8$":** Viết đủ rồi xếp theo lớp $\rightarrow [\text{Ar}]3d^8 4s^2 \Rightarrow$ số $e$ lớp ngoài cùng là **2** (ở $4s^2$, không phải 8!).
+  2. **"Có bao nhiêu nguyên tố có phân lớp ngoài cùng là $4s^1$?":** Có **3 nguyên tố**: $\text{K } ([\text{Ar}]4s^1)$, $\text{Cr } ([\text{Ar}]3d^5 4s^1)$, $\text{Cu } ([\text{Ar}]3d^{10} 4s^1)$.
+  3. **"Có tối đa số $e$ ở lớp M, có $5e$ ở lớp N":** Lớp M ($n=3$) tối đa là **$18e$** ($3s^2 3p^6 3d^{10}$), lớp N có $4s^2 4p^3 \Rightarrow Z = 10 + 18 + 5 = \mathbf{33}$ ($\text{As}$).
+  4. **Tổng số $e$ trên các phân lớp $p$ bằng $k$:** Lần lượt lấp $2p^6$ ($6e$) rồi $3p^{k-6}$ ($Z=14$ nếu $k=8$; $Z=17$ nếu $k=11$), hoặc nếu $k=17$ thì lấp $2p^6, 3p^6, 4p^5$ ($Z=35$).
 
 ---
 
