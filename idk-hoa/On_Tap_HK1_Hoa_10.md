@@ -1,5 +1,5 @@
 # ÔN TẬP CUỐI KÌ 1 — HÓA HỌC 10 (KNTT)
-*(Tổng hợp đầy đủ Chương 1: Cấu tạo nguyên tử · Chương 2: Bảng tuần hoàn · Chương 3: Liên kết hóa học (Bài 10–13) · Kèm giải chi tiết Mã đề 6104)*
+*(Tổng hợp đầy đủ Chương 1: Cấu tạo nguyên tử · Chương 2: Bảng tuần hoàn · Chương 3: Liên kết hóa học (Bài 10–13) · Phân biệt Kim loại – Phi kim – Khí hiếm – Oxide/Hydroxide & 14 Dạng bài + Cách giải chung)*
 
 ---
 
@@ -11,13 +11,13 @@
   - **Lớp vỏ:** electron ($e$, mang điện $-1$, $m_e \approx 0{,}00055\text{ amu}$ — không đáng kể).
 - **Nguyên tử trung hòa về điện:** $Z = p = e$ (số đơn vị điện tích hạt nhân = **số hiệu nguyên tử**).
 - **Số khối:** $A = Z + N \Rightarrow N = A - Z$. Kí hiệu nguyên tử: $^{A}_{Z}\text{X}$.
-- **Tổng số hạt:** $S = 2Z + N$. Trong đó hạt mang điện là $2Z$, hạt không mang điện là $N$.
+- **Tổng số hạt:** $S = p + n + e = 2Z + N$. Trong đó hạt mang điện là $2Z$ ($p + e$), hạt không mang điện là $N$ ($n$).
   - *Bẫy:* Nguyên tử trung hòa có $p = e$, **KHÔNG** phải $p = n$.
 - **Nguyên tố hóa học:** Tập hợp các nguyên tử có **cùng số đơn vị điện tích hạt nhân $Z$** (cùng số proton).
 - **Đồng vị:** Các nguyên tử có **cùng số $p$ ($Z$)** nhưng **khác số $n$ ($N$)** nên **khác số khối $A$** (VD: $^{28}_{14}\text{Si}, ^{29}_{14}\text{Si}, ^{30}_{14}\text{Si}$).
-- **Nguyên tử khối trung bình:**
-  $$\overline{A} = \frac{A_1 \cdot x_1 + A_2 \cdot x_2 + \dots}{100}$$
-- **Đếm số phân tử tạo thành từ đồng vị:** Nếu $\text{N}$ có $m$ đồng vị và $\text{O}$ có $n$ đồng vị thì số phân tử $\text{NO}$ khác nhau là $m \times n$ (VD: $2 \times 3 = 6$ phân tử).
+- **Nguyên tử khối trung bình (dễ nhớ):**
+  $$\overline{A} = \frac{A_1 \cdot \%_1 + A_2 \cdot \%_2 + \dots}{100} \qquad \text{(hoặc } \overline{A} = \frac{A_1 \cdot a + A_2 \cdot b}{a + b} \text{ nếu cho số nguyên tử } a, b\text{)}$$
+- **Đếm số phân tử tạo thành từ đồng vị:** Cứ ghép từng đồng vị với nhau (như đếm cách chọn cấp 2): nếu $\text{N}$ có $m$ đồng vị và $\text{O}$ có $n$ đồng vị thì số phân tử $\text{NO}$ khác nhau là $m \times n$ (VD: $2 \times 3 = 6$ phân tử).
 
 ### 2. Mô hình nguyên tử & Orbital (AO)
 - **Mô hình Rutherford – Bohr:** Electron chuyển động trên các quỹ đạo tròn/bầu dục xác định quanh hạt nhân, mỗi lớp ứng với **một mức năng lượng xác định**.
@@ -75,13 +75,17 @@
 | **Tính phi kim** | **Tăng dần** | **Giảm dần** |
 | **Oxide cao nhất & Hydroxide** | Tính **base giảm**, tính **acid tăng** | Tính **base tăng**, tính **acid giảm** |
 
-- **Công thức oxide cao nhất & hydroxide (nguyên tố $\text{X}$ thuộc nhóm $n\text{A}$):**
-  - Hóa trị cao nhất với oxygen $= n$. Công thức oxide: $\text{X}_2\text{O}_n$ (nếu $n$ lẻ) hoặc $\text{XO}_{n/2}$ (nếu $n$ chẵn).
-  - VD: Nhóm $\text{IIIA} \rightarrow \text{X}_2\text{O}_3$; nhóm $\text{VIIA} \rightarrow \text{X}_2\text{O}_7$ ($\text{Cl}_2\text{O}_7$, hydroxide $\text{HClO}_4$ có tính acid rất mạnh).
+- **Công thức oxide cao nhất & hợp chất với H (quy tắc hóa trị cấp 2, nguyên tố $\text{X}$ nhóm $n\text{A}$):**
+  - **Hóa trị cao nhất với O** $= n$ (STT nhóm A) $\rightarrow$ áp dụng **quy tắc chéo cấp 2** với $\text{O}$ (hóa trị II), rút gọn nếu $n$ chẵn: $\text{X}_2\text{O}_n$ ($n$ lẻ) hoặc $\text{XO}_{n/2}$ ($n$ chẵn).
+  - **Hóa trị với H** $= 8 - n$ *(mẹo nhớ: tổng hóa trị với O và với H luôn bằng **8**)* $\rightarrow$ công thức $\text{XH}_{8-n}$.
+  - VD: Nhóm $\text{IIIA} \rightarrow \text{X}_2\text{O}_3$; nhóm $\text{VIIA} \rightarrow \text{X}_2\text{O}_7$ ($\text{Cl}_2\text{O}_7$, hydroxide $\text{HClO}_4$ có tính acid rất mạnh), với H là $\text{HCl}$.
 
-### 3. Dạng bài tìm 2 nguyên tố $X, Y$ ($Z_X < Z_Y$)
-- **2 nguyên tố đứng kế tiếp trong 1 chu kì (hoặc 2 nhóm A liên tiếp):** $Z_Y - Z_X = 1 \Rightarrow Z_X + Z_Y = S \Rightarrow Z_X = \frac{S-1}{2}$.
-- **2 nguyên tố cùng 1 nhóm A, ở 2 chu kì liên tiếp:** $Z_Y - Z_X$ bằng **8** (thường gặp nhất khi $S \le 32$), hoặc **18** (chu kì 4–5), hoặc **32** (chu kì 5–6).
+### 3. Dạng bài tìm 2 nguyên tố $X, Y$ ($Z_X < Z_Y$) — Cách lập hệ Tổng – Hiệu cấp 2
+- **Bước 1:** Đặt $Z_X + Z_Y = \text{Tổng đề cho}$.
+- **Bước 2:** Xác định hiệu $Z_Y - Z_X$:
+  - **Đứng kế tiếp trong 1 chu kì:** $Z_Y - Z_X = 1$.
+  - **Cùng 1 nhóm A, ở 2 chu kì liên tiếp:** $Z_Y - Z_X = \mathbf{8}$ *(phổ biến nhất)*; nếu $Z$ lớn (chu kì 4–5) thì hiệu bằng **18**; riêng $\text{H}$ và $\text{Li}$ hiệu bằng **2**.
+- **Bước 3:** Giải hệ 2 ẩn (bấm máy tính `MENU 9 1 2` hoặc công thức Tổng – Hiệu cấp 2: $\text{Số lớn} = \frac{\text{Tổng} + \text{Hiệu}}{2}$, $\text{Số bé} = \frac{\text{Tổng} - \text{Hiệu}}{2}$).
 
 ---
 
@@ -118,60 +122,30 @@
 
 ---
 
-## GIẢI CHI TIẾT ĐỀ KIỂM TRA — MÃ ĐỀ 6104
+## PHÂN BIỆT NHANH: KIM LOẠI — PHI KIM — KHÍ HIẾM — Á KIM — OXIDE & HYDROXIDE
 
-### PHẦN I. Trắc nghiệm nhiều phương án lựa chọn (16 câu)
+### 1. Phân biệt Kim loại — Phi kim — Khí hiếm — Á kim
+| Tiêu chí | Kim loại (KL) | Phi kim (PK) | Khí hiếm (KH) | Á kim *(nằm trên đường bậc thang)* |
+| :--- | :--- | :--- | :--- | :--- |
+| **Số $e$ lớp ngoài cùng** | Thường có **$1, 2, 3e$** *(và toàn bộ nhóm B / khối $d, f$)* | Thường có **$5, 6, 7e$** *(thêm $\text{H}: 1e$, $\text{B}: 3e$, $\text{C}: 4e$)* | **$8e$** *(riêng $\text{He}$ có **$2e$**)* | Thường có **$3, 4, 5e$** ($\text{B, Si, Ge, As, Sb, Te}$) |
+| **Vị trí trong BTH** | Nhóm **IA, IIA, IIIA** *(trừ $\text{H, B}$)* + **tất cả nhóm B** (khối $d, f$) + $\text{Sn, Pb, Bi}$ | Nhóm **VA, VIA, VIIA** + $\text{H}$ (IA), $\text{C}$ (IVA) | Nhóm **VIIIA** ($\text{He, Ne, Ar, Kr, Xe, Rn}$) | Đường ranh giới giữa KL và PK ($\text{B, Si, Ge, As...}$) |
+| **Xu hướng phản ứng** | **Nhường $e$** tạo cation $M^{n+}$ (tính khử) | **Nhận $e$** tạo anion $X^{m-}$ hoặc **góp chung $e$** (tính oxi hóa) | Rất **trơ**, hầu như không nhường/nhận $e$ | Vừa có tính KL vừa có tính PK yếu |
+| **Độ âm điện ($\chi$) & Bán kính ($R$)** | $\chi$ **nhỏ**, $R$ **lớn** | $\chi$ **lớn**, $R$ **nhỏ** | Không xét $\chi$ (lớp vỏ bền vững) | Giá trị trung gian |
+| **Bẫy ngoại lệ bắt buộc nhớ** | Toàn bộ nguyên tố khối $d$ ($\text{Cr, Fe, Cu, Zn...}$) là **kim loại** dù có $1\text{–}2e$ ngoài cùng | **$\text{H}$ ($1e$)** là **phi kim**; **$\text{C, Si}$ ($4e$)** là phi kim/á kim *(còn $\text{Sn, Pb}$ cùng nhóm IVA là kim loại)* | **$\text{He}$ ($1s^2$)** có $2e$ ngoài cùng nhưng là **khí hiếm**, không phải kim loại IIA | **$\text{B}$ ($3e$)** là phi kim/á kim; **$\text{Al}$ ($3e$)** là kim loại có oxide/hydroxide lưỡng tính |
 
-| Câu | Đáp án | Giải thích ngắn gọn |
-| :---: | :---: | :--- |
-| **1** | **B** | Chu kì 2, nhóm VA $\Rightarrow 2s^2 2p^3 \Rightarrow Z = 7$ ($\text{N}$), $^{14}_{7}\text{N}$. |
-| **2** | **A** | $Z = 17$ ($\text{Cl}$): $[\text{Ne}]3s^2 3p^5 \Rightarrow$ nhóm VIIA $\Rightarrow$ oxide cao nhất $\text{R}_2\text{O}_7$. |
-| **3** | **A** | Sai ở chỗ "số $p$ bằng số $n$" — đúng phải là số $p$ bằng số $e$. |
-| **4** | **B** | Hạt trong hạt nhân mang điện dương là **proton**. |
-| **5** | **B** | Chu kì 3, nhóm IVA $\Rightarrow 1s^2 2s^2 2p^6 3s^2 3p^2 \Rightarrow Z = 14$. |
-| **6** | **D** | Theo Rutherford – Bohr, mỗi lớp $e$ ứng với **một mức năng lượng xác định**. |
-| **7** | **C** | Cùng nguyên tố hóa học phải cùng số proton ($Z = 29$): **X và T**. |
-| **8** | **A** | Lớp electron gồm các electron có **mức năng lượng gần bằng nhau**. |
-| **9** | **C** | Đồng vị có cùng $Z$ ($Z = 14$), khác $A$: $^{28}_{14}\text{X}, ^{29}_{14}\text{Y}, ^{30}_{14}\text{Z}$. |
-| **10** | **D** | Oxygen ($\text{O}$, ô số **8**) là nguyên tố phổ biến nhất trong vỏ Trái Đất. |
-| **11** | **C** | $\text{K}$ ở chu kì 4 (4 lớp $e$), còn $\text{Al, P, S}$ ở chu kì 3 (3 lớp) $\Rightarrow R_{\text{K}}$ lớn nhất. |
-| **12** | **A** | Xác suất tìm thấy $e$ lớn nhất ($\approx 90\%$) là **trong các orbital nguyên tử**. |
-| **13** | **D** | Nhóm IIIA có hóa trị cao nhất III $\Rightarrow$ oxide $\text{X}_2\text{O}_3$. |
-| **14** | **B** | Hạt nhân cấu tạo từ **proton và neutron**. |
-| **15** | **D** | Số đơn vị điện tích hạt nhân $Z$ gọi là **số hiệu nguyên tử**. |
-| **16** | **C** | Ô nguyên tố không cho biết **số khối của hạt nhân**. |
+### 2. Phân biệt Oxide & Hydroxide theo nhóm nguyên tố
+| Loại hợp chất | Oxide tương ứng | Hydroxide tương ứng | Ví dụ & Bẫy hay gặp |
+| :--- | :--- | :--- | :--- |
+| **Kim loại điển hình (IA, IIA)** | **Basic oxide** (oxide base) | **Base** (tính base mạnh dần trên $\rightarrow$ dưới) | $\text{Li}_2\text{O, Na}_2\text{O, K}_2\text{O, MgO, CaO} \rightarrow \text{NaOH, Mg(OH)}_2$ |
+| **Lưỡng tính *(bẫy hay sai nhất!)*** | **Amphoteric oxide** (tác dụng cả acid & base) | **Amphoteric hydroxide** | **$\text{BeO}, \text{Al}_2\text{O}_3, \text{ZnO}, \text{Cr}_2\text{O}_3$** $\rightarrow$ **$\text{Be(OH)}_2, \text{Al(OH)}_3, \text{Zn(OH)}_2$** *(Chú ý: $\text{BeO}$ không phải basic oxide!)* |
+| **Phi kim (IVA–VIIA, $\text{B}$)** | **Acidic oxide** (oxide acid) | **Acid** (tính acid mạnh dần trái $\rightarrow$ phải) | $\text{B}_2\text{O}_3, \text{CO}_2, \text{SiO}_2, \text{N}_2\text{O}_5, \text{P}_2\text{O}_5, \text{SO}_3, \text{Cl}_2\text{O}_7 \rightarrow \text{HNO}_3, \text{H}_2\text{SO}_4, \text{HClO}_4$ |
+| **Oxide trung tính (không tạo muối)** | Không tác dụng với nước, acid, base | Không có hydroxide tương ứng | **$\text{CO}, \text{NO}, \text{N}_2\text{O}$** |
 
-### PHẦN II. Trắc nghiệm đúng sai
-- **Câu 1:**
-  - **a) Đúng** (phân lớp $p$ có 3 AO: $p_x, p_y, p_z$).
-  - **b) Đúng** (định nghĩa lớp electron).
-  - **c) Đúng** (các phân lớp kí hiệu $s, p, d, f$).
-  - **d) Sai** (mô hình hiện đại: $e$ chuyển động rất nhanh, **không** theo quỹ đạo xác định).
-- **Câu 2:**
-  - **a) Sai** (trong chu kì 4, $Z$ tăng từ $\text{Ca}$ đến $\text{Se}$ nên $R_{\text{Ca}} > R_{\text{Se}}$).
-  - **b) Đúng** (cùng chu kì, $\chi$ tăng thì $R$ giảm).
-  - **c) Đúng** (nhóm IIA, $\text{Ca}$ dưới $\text{Mg}$ nên $\chi_{\text{Ca}} < \chi_{\text{Mg}}$).
-  - **d) Đúng** ($\text{Li}$ có 2 lớp $e$, $\text{K}$ có 4 lớp $e \Rightarrow R_{\text{Li}} < R_{\text{K}}$).
-
-### PHẦN III. Trắc nghiệm trả lời ngắn
-- **Câu 1:** 3 lớp, lớp 3 có $5e \Rightarrow 1s^2 2s^2 2p^6 3s^2 3p^3 \Rightarrow Z = 15 \Rightarrow$ **15**.
-- **Câu 2:** 3 lớp, lớp 3 có $8e \Rightarrow 1s^2 2s^2 2p^6 3s^2 3p^6 \Rightarrow Z = 18 \Rightarrow$ **18**.
-- **Câu 3:** $2 \times 3 = \mathbf{6}$ phân tử $\text{NO}$.
-- **Câu 4:** **3** loại hạt cơ bản ($p, n, e$).
-
-### PHẦN IV. Tự luận (3,0 điểm)
-- **Câu 5 ($\text{Al}, Z=13$):**
-  - Cấu hình $e$: $1s^2 2s^2 2p^6 3s^2 3p^1$.
-  - Ô orbital: $1s$ `[↑↓]` · $2s$ `[↑↓]` · $2p$ `[↑↓][↑↓][↑↓]` · $3s$ `[↑↓]` · $3p$ `[↑][ ][ ]`.
-  - Có **3 lớp $e$**, **3 electron lớp ngoài cùng**, **2 orbital trống** ở phân lớp $3p$, là **nguyên tố $p$**.
-- **Câu 6 ($^{35}_{17}\text{X}$):**
-  - Cấu hình $e$: $1s^2 2s^2 2p^6 3s^2 3p^5$ ($\text{Cl}$).
-  - Vị trí: **Ô số 17, chu kì 3, nhóm VIIA**.
-  - Oxide cao nhất: $\text{X}_2\text{O}_7$ ($\text{Cl}_2\text{O}_7$) — là **oxide acid**; Hydroxide tương ứng: $\text{HXO}_4$ ($\text{HClO}_4$) — là **acid rất mạnh**.
-- **Câu 7 (Giải thích $\chi$: $\text{Ca} < \text{Mg} < \text{P} < \text{S}$):**
-  - $\text{Mg}$ (CK 3, IIA) và $\text{Ca}$ (CK 4, IIA) cùng nhóm IIA: đi từ trên xuống dưới, bán kính tăng, lực hút hạt nhân với $e$ ngoài giảm $\Rightarrow \chi_{\text{Ca}} < \chi_{\text{Mg}}$.
-  - $\text{Mg}$ (IIA), $\text{P}$ (VA), $\text{S}$ (VIA) cùng thuộc chu kì 3: đi từ trái sang phải, điện tích hạt nhân tăng, bán kính giảm, khả năng hút cặp $e$ liên kết tăng $\Rightarrow \chi_{\text{Mg}} < \chi_{\text{P}} < \chi_{\text{S}}$.
-  - Kết hợp lại: **$\text{Ca} < \text{Mg} < \text{P} < \text{S}$**.
+### 3. Phân biệt nhanh các khái niệm lý thuyết dễ đánh tráo
+- **Lớp $e$ vs. Phân lớp $e$ vs. AO:** Lớp $n$ ($1:K, 2:L, 3:M, 4:N$) gồm các $e$ có mức năng lượng **gần bằng nhau**, có **$n^2$ AO** và tối đa **$2n^2$ $e$** ($K:2, L:8, M:18, N:32$); phân lớp $s, p, d, f$ có **$1, 3, 5, 7$ AO**; mỗi AO tối đa **$2e$** ngược chiều spin.
+- **Mô hình Rutherford – Bohr vs. Mô hình Hiện đại:** Bohr cho rằng $e$ chạy theo **quỹ đạo xác định** ứng với mức năng lượng xác định; Hiện đại khẳng định $e$ chuyển động rất nhanh, **không theo quỹ đạo xác định**, xác suất tìm thấy $\approx 90\%$ nằm trong **orbital nguyên tử (AO)**.
+- **Khối nguyên tố ($s, p, d, f$):** Xét **electron cuối cùng** điền vào phân lớp nào (theo thứ tự năng lượng), **không** nhìn phân lớp đứng ngoài cùng sau khi sắp xếp *(VD: $_{24}\text{Cr}: [\text{Ar}]3d^5 4s^1$ và $_{30}\text{Zn}: [\text{Ar}]3d^{10} 4s^2$ có $e$ cuối điền vào $3d \Rightarrow$ đều thuộc **khối $d$**)*.
+- **Số hiệu nguyên tử ($Z$) vs. Số khối ($A$) vs. Đồng vị:** $Z = p = e$ (STT ô nguyên tố; **ô nguyên tố không cho biết số khối $A$**); $A = Z + N$; các nguyên tử cùng $Z$ khác $N$ (khác $A$) là **đồng vị** của cùng 1 nguyên tố.
 
 ---
 
@@ -208,13 +182,15 @@
 
 ### A. NHÓM PHỔ BIẾN NHẤT *(Chiếm ~65–70% điểm thi: Trắc nghiệm, Đúng/Sai, Trả lời ngắn & Tự luận)*
 
-#### Dạng 1: Cấu hình electron, Ô orbital (AO), Electron độc thân & Tính chất kim loại/phi kim
-- **Cách giải 4 bước:**
-  1. **Viết cấu hình $e$:** Điền theo thứ tự năng lượng $1s\,2s\,2p\,3s\,3p\,4s\,3d\,4p\dots$ (nếu $Z > 20$ phải xếp lại $3d$ trước $4s$; nhớ $\text{Cr } (Z=24): [\text{Ar}]3d^5 4s^1$ và $\text{Cu } (Z=29): [\text{Ar}]3d^{10} 4s^1$).
-  2. **Vẽ ô orbital (AO):** Phân lớp $s$ có **1 ô**, $p$ có **3 ô**, $d$ có **5 ô**. Điền mỗi ô $1\uparrow$ trước rồi mới ghép đôi $\uparrow\downarrow$ (quy tắc Hund).
-  3. **Đọc thông số:** Số lớp $e$ = hệ số lớp lớn nhất; số $e$ độc thân = số ô chỉ có $1\uparrow$; số AO trống = số ô không có $e$.
-  4. **Kết luận loại nguyên tố:** $1, 2, 3e$ ngoài cùng $\rightarrow$ Kim loại *(trừ H, He, B)*; $5, 6, 7e$ $\rightarrow$ Phi kim; $8e$ (hoặc $2e$ ở He) $\rightarrow$ Khí hiếm.
-- **Ví dụ mẫu ($\text{Al}, Z=13$):** $1s^2 2s^2 2p^6 3s^2 3p^1 \Rightarrow$ $3p$: `[↑][ ][ ]` $\Rightarrow$ có **3 lớp $e$**, **1 $e$ độc thân**, **2 AO trống**, là **kim loại** (nguyên tố $p$).
+#### Dạng 1: Cấu hình electron, Khối nguyên tố, Ô orbital (AO), Ion đẳng electron & Loại nguyên tố
+- **Cách giải 5 bước:**
+  1. **Viết cấu hình $e$:** Điền theo thứ tự năng lượng $1s\,2s\,2p\,3s\,3p\,4s\,3d\,4p\dots$; nếu $Z > 20$ phải xếp lại $3d$ trước $4s$. Nhớ 3 nguyên tố chuyển tiếp hay gặp:
+     - **$_{24}\text{Cr}$:** $[\text{Ar}]3d^5 4s^1$ *(nhóm VIB, $6e$ độc thân)*; **$_{26}\text{Fe}$:** $[\text{Ar}]3d^6 4s^2$ *(nhóm VIIIB, $4e$ độc thân)*; **$_{29}\text{Cu}$:** $[\text{Ar}]3d^{10} 4s^1$ *(nhóm IB, $1e$ độc thân)*.
+  2. **Vẽ ô orbital (AO) & Đếm thông số:** Phân lớp $s$ có **1 ô**, $p$ có **3 ô**, $d$ có **5 ô**. Điền mỗi ô $1\uparrow$ trước rồi mới ghép đôi $\uparrow\downarrow$ (quy tắc Hund) để đếm số $e$ độc thân và AO trống.
+  3. **Xác định khối nguyên tố & số nguyên tố theo chu kì:** Electron cuối cùng điền vào phân lớp $s, p, d, f \Rightarrow$ thuộc khối đó. Số nguyên tố chu kì 1–6 lần lượt là **2, 8, 8, 18, 18, 32** *(VD: Chu kì 4 có $4s^2 + 3d^{10} + 4p^6 = 18$ nguyên tố)*.
+  4. **Cấu hình Ion & Đếm ion đẳng electron:** Cation $M^{n+}$ **bớt $n$ electron ở lớp ngoài cùng** *(nhóm B rút $4s$ trước rồi mới tới $3d$: $\text{Fe}^{2+}: [\text{Ar}]3d^6$; $\text{Fe}^{3+}: [\text{Ar}]3d^5$)*; Anion $X^{m-}$ **cộng thêm $m$ electron**. Đếm số ion có cùng cấu hình khí hiếm ($\text{Ne}=10e$: $\text{Al}^{3+}, \text{Mg}^{2+}, \text{Na}^+, \text{F}^-, \text{O}^{2-}, \text{N}^{3-}$; $\text{Ar}=18e$: $\text{K}^+, \text{Ca}^{2+}, \text{Cl}^-, \text{S}^{2-}$).
+  5. **Kết luận loại nguyên tố:** Tra bảng phân biệt KL / PK / KH / Á kim ở trên ($1, 2, 3e \rightarrow$ KL *trừ H, He, B*; $5, 6, 7e \rightarrow$ PK; $8e$ hoặc $\text{He}$ $\rightarrow$ KH).
+- **Ví dụ mẫu ($\text{Al}, Z=13$):** $1s^2 2s^2 2p^6 3s^2 3p^1 \Rightarrow$ $3p$: `[↑][ ][ ]` $\Rightarrow$ có **3 lớp $e$**, **1 $e$ độc thân**, **2 AO trống**, **khối $p$**, là **kim loại**.
 
 #### Dạng 2: Xác định vị trí trong Bảng tuần hoàn & Công thức Oxide cao nhất, Hydroxide, Hợp chất với H
 - **Cách giải 3 bước:**
@@ -226,8 +202,11 @@
 #### Dạng 3: So sánh Bán kính ($R$), Độ âm điện ($\chi$), Tính kim loại / phi kim, Tính acid / base
 - **Cách giải 3 bước (rất hay thi Tự luận & Đúng/Sai):**
   1. **Xác định vị trí** (Chu kì, Nhóm A) của từng nguyên tố từ $Z$.
-  2. **So sánh từng cặp** cùng chu kì (trái $\rightarrow$ phải: $R$ giảm, KL giảm; $\chi$, PK, acid tăng) hoặc cùng nhóm A (trên $\rightarrow$ dưới: $R$, KL, base tăng; $\chi$, PK, acid giảm).
-  3. **Bắc cầu** qua nguyên tố trung gian (nếu khác cả chu kì và nhóm).
+  2. **So sánh từng cặp** cùng chu kì (trái $\rightarrow$ phải: $R$ giảm, KL giảm, tính base giảm; $\chi$, PK, tính acid tăng) hoặc cùng nhóm A (trên $\rightarrow$ dưới: $R$, KL, tính base tăng; $\chi$, PK, tính acid giảm).
+  3. **Bắc cầu** qua nguyên tố trung gian & kiểm tra kỹ **chiều đề hỏi** (*tăng dần* hay *giảm dần*).
+- **Mẹo nhớ 2 bẫy kinh điển:**
+  - **Độ âm điện 4 phi kim mạnh nhất:** $\chi_{\text{F}}\,(3{,}98) > \chi_{\text{O}}\,(3{,}44) > \chi_{\text{Cl}}\,(3{,}16) > \chi_{\text{N}}\,(3{,}04)$ *(hay bẫy đổi chỗ $\text{Cl}$ và $\text{N}$!)*.
+  - **Phân loại Oxide / Hydroxide:** Nhớ $\text{BeO}, \text{Al}_2\text{O}_3, \text{ZnO}$ là **lưỡng tính** (không đếm vào basic oxide); viết đúng công thức $\text{Mg(OH)}_2, \text{Al(OH)}_3$.
 - **Ví dụ mẫu (Sắp xếp $\chi$ của $\text{Ca } (20), \text{Mg } (12), \text{P } (15), \text{S } (16)$):**
   - Cùng nhóm IIA: $\text{Ca}$ dưới $\text{Mg} \Rightarrow \chi_{\text{Ca}} < \chi_{\text{Mg}}$.
   - Cùng chu kì 3: $\text{Mg} \rightarrow \text{P} \rightarrow \text{S} \Rightarrow \chi_{\text{Mg}} < \chi_{\text{P}} < \chi_{\text{S}}$.
@@ -244,11 +223,31 @@
 | **CHT cho – nhận (`→`)** | Cặp $e$ chung **chỉ do 1 nguyên tử** đóng góp (nguyên tử kia góp AO trống) | Nằm trong hợp chất/ion đa nguyên tử | $\text{NH}_4^+, \text{H}_3\text{O}^+, \text{HNO}_3, \text{CO}, \text{SO}_2$ |
 | **Vừa Ion vừa CHT** | Muối ammonium hoặc muối/base của **gốc đa nguyên tử** ($\text{OH}^-, \text{NO}_3^-, \text{SO}_4^{2-}, \text{CO}_3^{2-}$) | Ion giữa cation–anion; CHT bên trong gốc | $\text{NH}_4\text{Cl}, \text{NaOH}, \text{K}_2\text{SO}_4, \text{CaCO}_3$ |
 
-- **2. Cách viết Công thức Electron / Lewis / CTCT & Đếm cặp $e$ dùng chung / riêng:**
+- **2. Cách viết 3 công thức chuẩn tự luận (CT Electron $\rightarrow$ CT Lewis $\rightarrow$ CTCT) & Đếm cặp $e$ dùng chung / riêng:**
   1. Đếm tổng số $e$ hóa trị ($=$ STT nhóm A).
   2. Nối liên kết đơn từ nguyên tử trung tâm ra các nguyên tử biên; điền đủ $8e$ ($2e$ cho H) cho nguyên tử biên trước.
   3. Nếu nguyên tử trung tâm chưa đủ $8e$, chuyển cặp $e$ riêng của nguyên tử biên vào tạo **liên kết đôi (`=`)** hoặc **liên kết ba (`≡`)**.
-  4. **Đếm nhanh cho 1 nguyên tử nhóm $n\text{A}$ ($n \ge 4$):** Số cặp $e$ dùng chung $= 8 - n$; số cặp $e$ hóa trị riêng $= n - 4$ *(VD: $\text{S, O}$ nhóm VIA $\rightarrow 2$ chung, $2$ riêng; $\text{F, Cl, Br}$ nhóm VIIA $\rightarrow 1$ chung, $3$ riêng; $\text{N}$ nhóm VA $\rightarrow 3$ chung, $1$ riêng; $\text{C}$ nhóm IVA $\rightarrow 4$ chung, $0$ riêng)*.
+  4. **Phân biệt 3 dạng biểu diễn:**
+     - **CT Electron:** Dùng dấu chấm (`.`, `:`) thể hiện **cả** cặp $e$ chung và cặp $e$ riêng.
+     - **CT Lewis:** Thay mỗi cặp $e$ chung bằng 1 gạch `–`, **giữ nguyên** các cặp $e$ riêng.
+     - **CTCT:** Chỉ giữ gạch nối `–` / `=` / `≡`, **bỏ** các cặp $e$ riêng.
+  5. **Đếm nhanh cho 1 nguyên tử nhóm $n\text{A}$ ($n \ge 4$):** Số cặp $e$ dùng chung $= 8 - n$; số cặp $e$ hóa trị riêng $= n - 4$ *(VD: $\text{S, O}$ nhóm VIA $\rightarrow 2$ chung, $2$ riêng; $\text{F, Cl, Br}$ nhóm VIIA $\rightarrow 1$ chung, $3$ riêng; $\text{N}$ nhóm VA $\rightarrow 3$ chung, $1$ riêng; $\text{C}$ nhóm IVA $\rightarrow 4$ chung, $0$ riêng)*.
+
+- **3. Bảng 11 phân tử tự luận kinh điển (CTCT, số $\sigma, \pi$ và bẫy hay gặp):**
+
+| Phân tử | CTCT / Đặc điểm liên kết | Số $\sigma$ | Số $\pi$ | Ghi chú nhận diện & bẫy hay gặp |
+| :--- | :--- | :---: | :---: | :--- |
+| $\text{O}_2$ | $\text{O=O}$ | 1 | 1 | CHT không cực, mỗi O còn 2 cặp $e$ riêng |
+| $\text{N}_2$ | $\text{N}\equiv\text{N}$ | 1 | 2 | CHT không cực, rất bền ($E_b = 945\text{ kJ/mol}$), mỗi N còn 1 cặp riêng |
+| $\text{Cl}_2$ | $\text{Cl–Cl}$ | 1 | 0 | CHT không cực, xen phủ $p-p$ trục, mỗi Cl còn 3 cặp riêng |
+| $\text{HCl}$ | $\text{H–Cl}$ | 1 | 0 | CHT phân cực ($\Delta\chi = 0{,}96$), xen phủ $s-p$, **không** có LK Hydrogen |
+| $\text{H}_2\text{O}$ | $\text{H–O–H}$ | 2 | 0 | O còn 2 cặp riêng; tạo tối đa **4** LK Hydrogen với $\text{H}_2\text{O}$ khác |
+| $\text{NH}_3$ | $\text{H–N(H)–H}$ | 3 | 0 | N còn 1 cặp riêng; tạo được LK Hydrogen |
+| $\text{CO}_2$ | $\text{O=C=O}$ | 2 | 2 | LK $\text{C=O}$ phân cực nhưng phân tử thẳng đối xứng nên không cực |
+| $\text{Cl}_2\text{O}$ | $\text{Cl–O–Cl}$ | 2 | 0 | O ở giữa (2 cặp riêng), mỗi Cl còn 3 cặp riêng |
+| $\text{C}_2\text{H}_2$ | $\text{H–C}\equiv\text{C–H}$ | 3 | 2 | $2\sigma(\text{C–H}) + 1\sigma(\text{C–C}) + 2\pi(\text{C–C})$ |
+| $\text{SO}_3$ | $1$ nối đôi $\text{S=O}$, $2$ cho–nhận $\text{S}\rightarrow\text{O}$ | 3 | 1 | Có **2 liên kết cho–nhận** để đảm bảo octet |
+| $\text{H}_2\text{SO}_4$ | $\text{H–O–S}(\rightarrow\text{O})_2\text{–O–H}$ | 6 | 0 | S ở giữa gắn $2$ nhóm $-\text{OH}$ và $2$ nối cho–nhận $\text{S}\rightarrow\text{O}$ |
 
 #### Dạng 5: Đếm số liên kết $\sigma$, $\pi$, Tổng số liên kết & Kiểu xen phủ Orbital
 - **1. Quy tắc đếm từng gạch trên CTCT (luôn khai triển hết liên kết với H):**
@@ -257,13 +256,14 @@
   - **Liên kết ba (`≡`):** **$1\sigma + 2\pi$** $\rightarrow$ tổng $3$ liên kết CHT (tính theo cặp $e$ chung).
   - *(Lưu ý: Liên kết **cho – nhận** `→` vẫn tính là **$1\sigma$** nếu là nối đơn!)*
 
-- **2. Công thức đếm siêu nhanh không cần vẽ hết (phân tử mạch hở):**
+- **2. Công thức đếm siêu nhanh không cần vẽ hết (kết hợp quy tắc hóa trị cấp 2):**
+  - **Nhớ số gạch theo hóa trị cấp 2:** $\text{H, Cl, F}$ (hóa trị I $\rightarrow$ **1 gạch**), $\text{O, S}$ (hóa trị II $\rightarrow$ **2 gạch**), $\text{N}$ (hóa trị III $\rightarrow$ **3 gạch**), $\text{C}$ (hóa trị IV $\rightarrow$ **4 gạch**).
   - **Mọi phân tử mạch hở có $N$ nguyên tử:**
-    $$\text{Số liên kết }\sigma = N - 1$$
+    $$\text{Số liên kết }\sigma = \text{Tổng số nguyên tử} - 1$$
     *(VD: $\text{CH}_4$ có $5$ nguyên tử $\Rightarrow 4\sigma$; $\text{C}_2\text{H}_5\text{OH}$ có $9$ nguyên tử $\Rightarrow 8\sigma$; $\text{HNO}_3$ có $5$ nguyên tử $\Rightarrow 4\sigma$; $\text{H}_2\text{SO}_4$ có $7$ nguyên tử $\Rightarrow 6\sigma$).*
-  - **Với hydrocarbon $\text{C}_x\text{H}_y$ mạch hở:**
+  - **Đếm nhanh số $\pi$ của $\text{C}_x\text{H}_y$ mạch hở (mẹo so với alkane no $\text{C}_x\text{H}_{2x+2}$):** Cứ **thiếu 2 nguyên tử H** thì có **1 liên kết $\pi$**:
     $$\text{Số }\sigma = x + y - 1 \qquad ; \qquad \text{Số }\pi = \frac{2x + 2 - y}{2}$$
-  - *(Nếu có **1 vòng** như benzene $\text{C}_6\text{H}_6$: số $\sigma = N = 12$, số $\pi = 3$).*
+  - *(Nếu có **1 vòng** như benzene $\text{C}_6\text{H}_6$: số $\sigma = \text{Tổng số nguyên tử} = 12$, số $\pi = 3$).*
 
 - **3. Kiểu xen phủ Orbital tạo $\sigma$ và $\pi$:**
   - **Liên kết $\sigma$ (xen phủ trục):** $s-s$ ($\text{H–H}$), $s-p$ ($\text{H–F, H–Cl, H–Br}$), $p-p$ trục ($\text{Cl–Cl, Br–Br, C–C}$).
@@ -309,40 +309,45 @@
     - Các chất không có LK H $\rightarrow$ xét **tương tác van der Waals**: khối lượng phân tử $M$ càng lớn, kích thước/diện tích tiếp xúc càng lớn (mạch ít phân nhánh) $\Rightarrow$ van der Waals càng mạnh $\Rightarrow t^\circ_{\text{s}}$ càng cao (VD: $\text{F}_2 < \text{Cl}_2 < \text{Br}_2 < \text{I}_2$; $\text{He} < \text{Ne} < \text{Ar} < \text{Kr} < \text{Xe} < \text{Rn}$; $\text{CH}_4 < \text{C}_2\text{H}_6 < \text{C}_3\text{H}_8 < \text{C}_4\text{H}_{10}$).
 
 #### Dạng 7: Bài tập tổng số hạt ($p, n, e$) trong nguyên tử / ion
-- **Cách giải:**
-  - Lập hệ phương trình từ giả thiết:
-    $$\begin{cases} 2Z + N = S \\ 2Z - N = D \text{ (hiệu hạt mang điện và không mang điện)} \end{cases} \Rightarrow Z = \frac{S + D}{4},\; N = \frac{S - D}{2}$$
-  - Nếu đề **chỉ cho tổng số hạt $S$** (không cho thêm phương trình): Dùng điều kiện bền ($Z \le 82$):
-    $$1 \le \frac{N}{Z} \le 1{,}5 \iff \frac{S}{3{,}5} \le Z \le \frac{S}{3}$$
-    Chọn $Z$ nguyên, thử lại $N = S - 2Z$ và $A = Z + N$.
+- **Cách giải dễ nhớ (Toán cấp 2 — Lập hệ 2 ẩn / Tổng – Hiệu):**
+  1. Vì $p = e = Z$ nên đặt ẩn là **$Z$** (số $p$) và **$N$** (số $n$).
+  2. Viết 2 phương trình từ đề bài rồi **bấm máy giải hệ 2 ẩn** (`MENU 9 1 2`), hoặc nhẩm theo **Tổng – Hiệu cấp 2**:
+     $$\begin{cases} 2Z + N = \text{Tổng số hạt } (S) \\ 2Z - N = \text{Hiệu (mang điện − không mang điện)} \end{cases} \Rightarrow \begin{cases} 2Z = \frac{\text{Tổng} + \text{Hiệu}}{2} \Rightarrow Z = \frac{2Z}{2} \\ N = \frac{\text{Tổng} - \text{Hiệu}}{2} \end{cases}$$
+  3. **Khi đề CHỈ cho tổng số hạt $S$** (không cho thêm dữ kiện, $Z \le 82$):
+     $$\frac{S}{3{,}5} \le Z \le \frac{S}{3}$$
+     - **Mẹo bấm máy lớp 10:** Lấy $S : 3{,}5$ và $S : 3$, chọn số nguyên $Z$ nằm giữa (với $S < 60$, thường $Z$ chính là **phần nguyên của $S : 3$**). Sau đó tính $N = S - 2Z$ và $A = Z + N$ để kiểm tra.
 
 #### Dạng 8: Bài tập Đồng vị & Nguyên tử khối trung bình ($\overline{A}$)
-- **Cách giải:**
-  - Áp dụng $\overline{A} = \frac{A_1 x_1 + A_2 x_2}{100}$ với $x_1 + x_2 = 100$ (nếu có 2 đồng vị).
-  - Nếu hỏi **số loại phân tử** tạo thành (VD: $\text{NO}$ hay $\text{H}_2\text{O}$): liệt kê tổ hợp các đồng vị.
-    - $\text{AB}$ (A có $m$ đồng vị, B có $n$ đồng vị): $m \times n$ phân tử.
-    - $\text{A}_2\text{B}$ (như $\text{H}_2\text{O}$, H có $m$ ĐV, O có $n$ ĐV): $\frac{m(m+1)}{2} \times n$ phân tử.
+- **Cách giải dễ nhớ:**
+  1. **Tính $\overline{A}$ hoặc tìm `%` (cách lập hệ 2 ẩn cấp 2):**
+     $$\overline{A} = \frac{A_1 \cdot \%_1 + A_2 \cdot \%_2}{100} \qquad \text{với } \%_1 + \%_2 = 100\%$$
+     - *Mẹo giải nhanh bằng **Quy tắc đường chéo** (khi biết $\overline{A}, A_1, A_2$ với $A_1 < \overline{A} < A_2$):*
+       $$\frac{\%_1}{\%_2} = \frac{A_2 - \overline{A}}{\overline{A} - A_1}$$
+     - *Nếu đề cho số nguyên tử $a, b$ thay vì `%`:* $\overline{A} = \frac{A_1 \cdot a + A_2 \cdot b}{a + b}$.
+  2. **Đếm số loại phân tử tạo thành (liệt kê đơn giản, không cần thuộc công thức tổ hợp):**
+     - Dạng $\text{AB}$ ($\text{A}$ có $m$ đồng vị, $\text{B}$ có $n$ đồng vị): có **$m \times n$** phân tử (VD: $\text{NO}$ có $2 \times 3 = 6$ phân tử).
+     - Dạng $\text{A}_2\text{B}$ (như $\text{H}_2\text{O}$): đếm các cặp $\text{A–A}$ trước (VD: $^1\text{H}, ^2\text{H}$ ghép được **3 cặp**: `1-1`, `1-2`, `2-2`), rồi nhân với số đồng vị của $\text{B}$ (VD: $3 \times 3 = 9$ phân tử $\text{H}_2\text{O}$).
 
 #### Dạng 9: Tìm 2 nguyên tố $X, Y$ ($Z_X < Z_Y$) biết tổng $Z_X + Z_Y = S$
-- **Cách giải nhanh:**
-  - **2 nhóm A liên tiếp trong 1 chu kì:** $Z_Y - Z_X = 1 \Rightarrow Z_X = \frac{S - 1}{2}$.
-  - **Cùng 1 nhóm A, ở 2 chu kì liên tiếp:** Thử theo thứ tự $Z_Y - Z_X = 8$ trước (phổ biến nhất); nếu $Z$ rơi vào chu kì 4–5 mới xét $Z_Y - Z_X = 18$; riêng $\text{H}$ và $\text{Li}$ có $Z_Y - Z_X = 2$.
+- **Cách giải (Bấm máy hệ 2 ẩn hoặc Tổng – Hiệu cấp 2):**
+  - **2 nguyên tố đứng kế tiếp trong 1 chu kì:** giải hệ $\begin{cases} Z_X + Z_Y = S \\ Z_Y - Z_X = 1 \end{cases}$.
+  - **Cùng 1 nhóm A, ở 2 chu kì liên tiếp:** giải hệ $\begin{cases} Z_X + Z_Y = S \\ Z_Y - Z_X = 8 \end{cases}$ *(thử hiệu bằng **8** trước — phổ biến nhất; nếu $Z$ rơi vào chu kì 4–5 mới thử hiệu bằng **18**; riêng $\text{H}$ và $\text{Li}$ hiệu bằng **2**)*.
 
 ---
 
 ### C. NHÓM ÍT PHỔ BIẾN HƠN *(Câu vận dụng / chuyên sâu)*
 
 #### Dạng 10: Tinh thể Ion & So sánh độ bền / $t^\circ_{\text{nc}}$ hợp chất ion
-- **Cách giải:** So sánh theo 2 ưu tiên:
-  1. **Điện tích ion $|q_+ \cdot q_-|$ lớn hơn** $\Rightarrow$ bền hơn, $t^\circ_{\text{nc}}$ cao hơn ($\text{MgO}$ tích $2 \times 2 = 4$ $>$ $\text{NaF}$ tích $1 \times 1 = 1$).
-  2. Nếu cùng tích điện tích: **Bán kính ion nhỏ hơn** $\Rightarrow$ lực hút tĩnh điện mạnh hơn ($\text{NaF} > \text{NaCl} > \text{NaBr} > \text{NaI}$).
+- **Cách giải dễ nhớ (2 bước ưu tiên):**
+  1. **Ưu tiên 1 — Hóa trị (điện tích) ion càng lớn $\Rightarrow$ hút càng mạnh, $t^\circ_{\text{nc}}$ càng cao:** VD: $\text{MgO}$ ($\text{Mg}^{2+}, \text{O}^{2-}$: tích $2 \times 2 = 4$) bền hơn $\text{NaF}$ ($\text{Na}^+, \text{F}^-$: tích $1 \times 1 = 1$).
+  2. **Ưu tiên 2 — Cùng hóa trị thì ion càng nhỏ $\Rightarrow$ hút càng chặt:** VD: $\text{NaF} > \text{NaCl} > \text{NaBr} > \text{NaI}$ (vì bán kính $\text{F}^- < \text{Cl}^- < \text{Br}^- < \text{I}^-$).
 
 #### Dạng 11: Năng lượng liên kết ($E_b$) & Tính biến thiên enthalpy $\Delta_r H^\circ_{298}$
-- **Cách giải 2 bước:**
-  1. Cân bằng phương trình và đếm đúng **số lượng từng loại liên kết** ở chất đầu và sản phẩm.
-  2. Áp dụng công thức (lấy **trước trừ sau**):
+- **Cách giải 2 bước (Mẹo nhớ: "Đứt trước TRỪ Tạo sau"):**
+  1. Cân bằng phương trình và đếm đúng **số lượng từng loại liên kết** ở chất đầu (trước phản ứng) và sản phẩm (sau phản ứng).
+  2. Áp dụng công thức:
      $$\Delta_r H^\circ_{298} = \sum E_b(\text{chất đầu}) - \sum E_b(\text{sản phẩm})$$
-  - $\Delta_r H < 0$: phản ứng **tỏa nhiệt**; $\Delta_r H > 0$: **thu nhiệt**. Liên kết có $E_b$ càng lớn càng **bền** (khó bị bẻ gãy).
+  - Kết quả **âm ($< 0$)**: phản ứng **tỏa nhiệt**; **dương ($> 0$)**: **thu nhiệt**. Liên kết có $E_b$ càng lớn càng **bền** (khó bị bẻ gãy).
 
 #### Dạng 12: Ngoại lệ Quy tắc Octet & Liên kết cho – nhận
 - **Cách giải:**
@@ -351,152 +356,25 @@
   - **Số $e$ lẻ:** $\text{NO}, \text{NO}_2$.
   - **Liên kết cho – nhận (`→`):** Nguyên tử cho còn cặp $e$ riêng, nguyên tử nhận còn orbital trống (VD: $\text{NH}_4^+, \text{H}_3\text{O}^+, \text{HNO}_3, \text{SO}_2, \text{CO}$).
 
-#### Dạng 13: Suy luận Cấu hình electron nâng cao *(Đề `1.3.1` & `2.1`)*
-- **Các bẫy hay gặp:**
+#### Dạng 13: Suy luận Cấu hình electron nâng cao
+- **Các dạng suy luận & bẫy hay gặp:**
   1. **"Electron cuối cùng phân bố vào $3d^8$":** Viết đủ rồi xếp theo lớp $\rightarrow [\text{Ar}]3d^8 4s^2 \Rightarrow$ số $e$ lớp ngoài cùng là **2** (ở $4s^2$, không phải 8!).
   2. **"Có bao nhiêu nguyên tố có phân lớp ngoài cùng là $4s^1$?":** Có **3 nguyên tố**: $\text{K } ([\text{Ar}]4s^1)$, $\text{Cr } ([\text{Ar}]3d^5 4s^1)$, $\text{Cu } ([\text{Ar}]3d^{10} 4s^1)$.
   3. **"Có tối đa số $e$ ở lớp M, có $5e$ ở lớp N":** Lớp M ($n=3$) tối đa là **$18e$** ($3s^2 3p^6 3d^{10}$), lớp N có $4s^2 4p^3 \Rightarrow Z = 10 + 18 + 5 = \mathbf{33}$ ($\text{As}$).
   4. **Tổng số $e$ trên các phân lớp $p$ bằng $k$:** Lần lượt lấp $2p^6$ ($6e$) rồi $3p^{k-6}$ ($Z=14$ nếu $k=8$; $Z=17$ nếu $k=11$), hoặc nếu $k=17$ thì lấp $2p^6, 3p^6, 4p^5$ ($Z=35$).
+  5. **Hiệu tổng số $e$ trên phân lớp $p$ và $s$ ($\sum e_p - \sum e_s = k$):** Đặt cấu hình theo số lớp đề cho rồi tính $\sum e_s$ trước $\Rightarrow \sum e_p = \sum e_s + k$ *(VD: 2 lớp $e$, $\sum e_p - \sum e_s = 1 \Rightarrow 1s^2 2s^2 2p^x$ có $\sum e_s = 4 \Rightarrow \sum e_p = 5 \Rightarrow Z = 9$, $\text{F}$)*.
 
----
-
-## PHÂN TÍCH & GIẢI CHI TIẾT THEO NHÓM CÁCH GIẢI CHUNG — MÃ ĐỀ 301 & MÃ ĐỀ 304 (THPT GIỒNG ÔNG TỐ)
-
-> **Ghi chú cấu trúc đề:** Mã đề **301** (giống 303) và **304** (giống 302) dùng chung 16 câu Trắc nghiệm + 2 câu Đúng/Sai + 4 câu Trả lời ngắn (chỉ đảo thứ tự câu/phương án), và **khác nhau ở 3 câu Tự luận**. Dưới đây xếp toàn bộ câu hỏi vào **5 nhóm cách giải chung chuẩn Hóa 10**.
-
----
-
-### NHÓM 1: Lí thuyết cơ bản & Khái niệm *(Chọn / Đánh giá phát biểu đúng–sai)*
-- **Cách giải chung (3 bước):**
-  1. Gạch chân **từ khóa chính** (tên lớp $K/L/M/N$, loại hạt, định luật tuần hoàn, mô hình Bohr vs hiện đại, octet).
-  2. Đối chiếu **định nghĩa / công thức chuẩn**: Lớp $n$ có $n^2$ AO, tối đa $2n^2$ $e$; phân lớp $s, p, d, f$ có $1, 3, 5, 7$ AO; mỗi AO tối đa $2e$.
-  3. Loại các câu đánh tráo khái niệm (*nhường ↔ nhận*, *proton ↔ neutron*, *quỹ đạo xác định ↔ đám mây $e$*).
-
-| Câu (301 / 304) | Đáp án | Phân tích & Giải thích ngắn |
-| :--- | :---: | :--- |
-| **TN 1 / TN 13** | **D / B** | Lớp L ($n=2$) có $2^2 = \mathbf{4\text{ AO}}$ ($2s$ và $2p$) nên chứa tối đa $2 \cdot 2^2 = \mathbf{8e}$. |
-| **TN 2 / TN 9** | **D / C** | Quy tắc Octet: nguyên tử nhóm A hướng tới **8 hoặc 2** electron ngoài cùng (2 giống $\text{He}$). |
-| **TN 3 / TN 2** | **A / B** | Số thứ tự ô nguyên tố $= Z =$ số hạt **proton** trong hạt nhân. |
-| **TN 4 / TN 7** | **C / C** | Phân lớp $3p$ thuộc lớp $n=3 \Rightarrow$ **Lớp M** ($1:K, 2:L, 3:M, 4:N$). |
-| **TN 8 / TN 5** | **C / A** | Kim loại nhóm IA ($1e$ ngoài cùng) luôn **nhường 1 electron** để đạt octet. |
-| **TN 11 / TN 8** | **C / C** | Các nguyên tố có cùng số lớp electron xếp vào cùng một **chu kì**. |
-| **TN 12 / TN 1** | **D / D** | Định luật tuần hoàn: tính chất biến đổi tuần hoàn theo chiều tăng **điện tích hạt nhân nguyên tử**. |
-| **TN 16 / TN 16** | **C / D** | Mô hình Rutherford – Bohr: $e$ chuyển động quanh hạt nhân theo **quỹ đạo xác định** (khác mô hình hiện đại). |
-| **ĐS 2 / ĐS 1** | **S–Đ–S–Đ** | **a) Sai** (phân lớp $d$ có **5** AO, không phải 3); **b) Đúng** (tối đa $2e$/AO); **c) Sai** (lớp M $n=3$ chứa tối đa $2 \cdot 3^2 = \mathbf{18e}$, không phải 16); **d) Đúng** (AO $p$ hình số 8 nổi). |
-
----
-
-### NHÓM 2: Cấu hình electron, Khối nguyên tố, Ô orbital & Đếm $e$ / AO / Nguyên tố
-- **Cách giải chung (4 bước):**
-  1. Viết cấu hình $e$ từ $Z$ theo thứ tự năng lượng $1s\,2s\,2p\,3s\,3p\,4s\,3d\,4p\dots$; nếu $Z > 20$ xếp lại $3d$ trước $4s$ (nhớ $\text{Cr}: [\text{Ar}]3d^5 4s^1$, $\text{Cu}: [\text{Ar}]3d^{10} 4s^1$).
-  2. **Khối nguyên tố:** Electron cuối cùng điền vào phân lớp nào ($s, p, d$) $\Rightarrow$ thuộc khối đó.
-  3. **Ion:** Cation $M^{n+}$ bớt $n$ electron ở lớp ngoài cùng; Anion $X^{m-}$ cộng thêm $m$ electron.
-  4. **Ô orbital:** Điền $1\uparrow$ vào từng ô rồi mới ghép $\uparrow\downarrow$ (quy tắc Hund) để đếm $e$ độc thân.
-
-- **Giải chi tiết từng câu:**
-  - **TN 5 (301) / TN 11 (304) — Đáp án B / D (`1, 1, 2`):**
-    - $Z=3$: $1s^2 2s^1 \rightarrow$ **khối $s$** (1); $Z=15$: $[\text{Ne}]3s^2 3p^3 \rightarrow$ **khối $p$** (1); $Z=24$ ($\text{Cr}$): $[\text{Ar}]3d^5 4s^1$ và $Z=30$ ($\text{Zn}$): $[\text{Ar}]3d^{10} 4s^2$ đều có $e$ cuối điền vào $3d \rightarrow$ **khối $d$** (2).
-  - **TLN 1 (301) / TLN 4 (304) — Đáp án: `3`:**
-    - $\text{Ne } (Z=10)$ có $10e$. Số $e$ của các ion: $\text{Al}^{3+} = 13-3 = \mathbf{10}$, $\text{K}^+ = 18$, $\text{Ca}^{2+} = 18$, $\text{F}^- = 9+1 = \mathbf{10}$, $\text{S}^{2-} = 18$, $\text{N}^{3-} = 7+3 = \mathbf{10} \Rightarrow$ có **3 ion** ($\text{Al}^{3+}, \text{F}^-, \text{N}^{3-}$).
-  - **TLN 2 (301) / TLN 1 (304) — Đáp án: `8`:**
-    - Chu kì 3, nhóm IVA $\Rightarrow 1s^2 2s^2 2p^6 3s^2 3p^2 \Rightarrow$ tổng số $e$ trên các phân lớp $p = 6 + 2 = \mathbf{8}$.
-  - **TLN 4 (301) / TLN 3 (304) — Đáp án: `18`:**
-    - Chu kì 4 gồm $4s$ (2) + $3d$ (10) + $4p$ (6) $= \mathbf{18}$ nguyên tố.
-  - **Tự luận Câu 1 (Mã đề 301):** Tổng $e$ trên các phân lớp $p$ là $8$ ($2p^6$ và $3p^2$):
-    - a) Cấu hình $e$: **$1s^2 2s^2 2p^6 3s^2 3p^2$** ($Z=14$, $\text{Si}$).
-    - b) Phân lớp $3p^2$: `[↑][↑][ ]` $\Rightarrow$ có **2 electron độc thân**.
-  - **Tự luận Câu 1 (Mã đề 304):** Nguyên tử $X$ có 2 lớp $e$, $\sum e_p - \sum e_s = 1$:
-    - Lớp 1 có $1s^2$, lớp 2 có $2s^2 2p^x \Rightarrow \sum e_s = 2 + 2 = 4 \Rightarrow \sum e_p = 4 + 1 = 5$.
-    - a) Cấu hình $e$: **$1s^2 2s^2 2p^5$** ($Z=9$, $\text{F}$). Vị trí: **Ô số 9, chu kì 2, nhóm VIIA**.
-    - b) Phân lớp $2p^5$: `[↑↓][↑↓][↑]` $\Rightarrow$ có **1 electron độc thân**.
-
----
-
-### NHÓM 3: Sắp xếp & So sánh Quy luật tuần hoàn ($R$, $\chi$, Tính KL/PK, Oxide/Hydroxide)
-- **Cách giải chung (3 bước):**
-  1. Từ $Z$ xác định **Chu kì** và **Nhóm A** của từng nguyên tố.
-  2. Trong **1 chu kì** (trái $\rightarrow$ phải, $Z$ tăng): $R$ giảm, tính KL giảm, tính base giảm; $\chi$ tăng, tính PK tăng, tính acid tăng. Trong **1 nhóm A** (trên $\rightarrow$ dưới): ngược lại.
-  3. Đọc kĩ **chiều đề hỏi** (*tăng dần* hay *giảm dần* từ trái sang phải).
-
-- **Giải chi tiết từng câu:**
-  - **TN 7 (301) / TN 12 (304) — Đáp án B / B:** $\text{Na } (11), \text{Mg } (12), \text{Al } (13)$ cùng chu kì 3 $\Rightarrow$ tính kim loại giảm $\Rightarrow$ tính base giảm: **$\text{NaOH} > \text{Mg(OH)}_2 > \text{Al(OH)}_3$** *(tránh bẫy câu C in sai `MgOH`)*.
-  - **TN 13 (301) / TN 6 (304) — Đáp án A / B:** $\text{N }(7), \text{O }(8), \text{F }(9)$ cùng CK 2 ($\chi$: $\text{F} > \text{O} > \text{N}$); $\text{Cl }(17)$ nhóm VIIA dưới $\text{F}$ ($\chi_{\text{Cl}} = 3{,}16$, giữa $\text{O}=3{,}44$ và $\text{N}=3{,}04$) $\Rightarrow$ giảm dần: **$\text{F} > \text{O} > \text{Cl} > \text{N}$**.
-  - **TN 14 (301) / TN 10 (304) — Đáp án A / C:** $\text{Na }(11), \text{Al }(13), \text{Si }(14)$ cùng CK 3 $\Rightarrow R_{\text{Si}} < R_{\text{Al}} < R_{\text{Na}}$; $\text{K }(19)$ ở CK 4 ($4$ lớp $e$) lớn nhất $\Rightarrow$ tăng dần: **$\text{Si} < \text{Al} < \text{Na} < \text{K}$**.
-  - **TLN 3 (301) / TLN 2 (304) — Đáp án: `2`:** Oxide cao nhất lần lượt là $\text{Li}_2\text{O}$ (basic), $\text{BeO}$ (**lưỡng tính** — bẫy hay sai!), $\text{B}_2\text{O}_3$ (acidic), $\text{N}_2\text{O}_5$ (acidic), $\text{MgO}$ (basic) $\Rightarrow$ có **2 basic oxide** ($\text{Li}_2\text{O}, \text{MgO}$).
-  - **Tự luận Câu 2 (Mã đề 301):** $\text{Na }(11), \text{Mg }(12), \text{Al }(13), \text{Cl }(17)$ đều có 3 lớp $e$ (cùng chu kì 3). Từ trái sang phải, $Z$ tăng dần nên lực hút hạt nhân với lớp vỏ tăng, bán kính giảm dần. Chiều **tăng dần bán kính**: **$\text{Cl} < \text{Al} < \text{Mg} < \text{Na}$**.
-  - **Tự luận Câu 2 (Mã đề 304):** $\text{Na }(11), \text{Mg }(12), \text{Al }(13), \text{Si }(14)$ cùng chu kì 3. Từ trái sang phải, $Z$ tăng, bán kính giảm, khả năng nhường $e$ giảm nên tính kim loại giảm dần. Chiều **tăng dần tính kim loại**: **$\text{Si} < \text{Al} < \text{Mg} < \text{Na}$**.
-
----
-
-### NHÓM 4: Liên kết Ion, Cộng hóa trị & Viết Công thức Electron / Lewis / CTCT
-- **Cách giải chung:**
-  1. **Phân loại liên kết:** $\Delta\chi < 0{,}4$ (CHT không cực); $0{,}4 \le \Delta\chi < 1{,}7$ (CHT phân cực); $\Delta\chi \ge 1{,}7$ (Ion, trừ $\text{HF}$). Kim loại điển hình + phi kim điển hình $\rightarrow$ nhường/nhận $e$ tạo ion.
-  2. **Đếm cặp $e$ dùng chung & riêng:** Nguyên tử nhóm $n\text{A}$ (với $n \ge 4$) có $n$ electron hóa trị; thường góp $8 - n$ electron (tạo $8-n$ cặp chung) và còn lại $\frac{n - (8-n)}{2} = n - 4$ cặp $e$ riêng.
-  3. **Viết 3 công thức:**
-     - **CT electron:** Dùng dấu chấm (`.`, `×`) biểu diễn cả cặp $e$ chung và cặp $e$ riêng.
-     - **CT Lewis:** Thay mỗi cặp $e$ chung bằng 1 gạch `–`, giữ nguyên các cặp $e$ riêng.
-     - **CTCT:** Chỉ giữ gạch nối `–` / `=` / `≡`, bỏ các cặp $e$ riêng.
-
-- **Giải chi tiết từng câu:**
-  - **TN 9 (301) / TN 14 (304) — Đáp án A / B:** $\text{Mg}$ (nhóm IIA, $2e$ ngoài) **nhường 2e** thành $\text{Mg}^{2+}$; mỗi $\text{Cl}$ (nhóm VIIA, $7e$ ngoài) **nhận 1e** thành $\text{Cl}^-$.
-  - **TN 15 (301) / TN 3 (304) — Đáp án D / C (`2 và 2`):** Trong $\text{H}_2\text{S}$, $\text{S}$ (nhóm VIA, $6e$ hóa trị) góp chung $2e$ với $2\text{H}$ tạo **2 cặp chung**, còn $4e$ chưa tham gia liên kết = **2 cặp riêng**.
-  - **ĐS 1 (301) / ĐS 2 (304) — Đáp án 301: `S–S–Đ–Đ` | 304: `Đ–Đ–S–S`:**
-    - $\text{HBr}$ có $\Delta\chi = 2{,}96 - 2{,}20 = 0{,}76 \in [0{,}4; 1{,}7) \Rightarrow$ **CHT phân cực** (**Đúng**), hình thành bằng góp chung $e$, **không** chuyển hẳn $e$ (**Sai**).
-    - $\text{Br}$ (nhóm VIIA, $7e$) góp $1e$ với $\text{H}$ tạo 1 cặp chung và còn $6e =$ **3 cặp $e$ riêng** (đề nói 2 cặp là **Sai**).
-    - $\text{Br}_2$: mỗi $\text{Br}$ góp $1e$ $\Rightarrow$ **liên kết đơn** `Br–Br` (**Đúng**).
-  - **Tự luận Câu 3 (Mã đề 301) — $\text{HF}$ và $\text{CO}_2$:**
-    - **$\text{HF}$:** $\text{H}$ góp $1e$, $\text{F}$ góp $1e$ (còn $3$ cặp $e$ riêng trên $\text{F}$):
-      - CT $e$: $\text{H}:\ddot{\text{F}}:$ · CT Lewis: $\text{H}-\ddot{\text{F}}:$ *(F còn 3 cặp riêng)* · CTCT: $\text{H}-\text{F}$.
-    - **$\text{CO}_2$:** $\text{C}$ ($4e$) góp $4e$ với $2\text{O}$ (mỗi $\text{O}$ góp $2e$, còn $2$ cặp riêng):
-      - CT $e$: $:\ddot{\text{O}}::\text{C}::\ddot{\text{O}}:$ · CT Lewis: $\ddot{\text{O}}=\text{C}=\ddot{\text{O}}$ *(mỗi O có 2 cặp riêng)* · CTCT: $\text{O}=\text{C}=\text{O}$.
-  - **Tự luận Câu 3 (Mã đề 304) — $\text{NH}_3$ và $\text{Cl}_2$:**
-    - **$\text{NH}_3$:** $\text{N}$ ($5e$) góp $3e$ với $3\text{H}$ tạo 3 cặp chung, còn **1 cặp $e$ riêng** trên $\text{N}$:
-      - CT $e$: 3 cặp $\text{H}:\text{N}$ + 1 cặp chấm trên $\text{N}$ · CT Lewis: $\text{H}-\text{N}(:)-\text{H}$ *(gắn 1 $\text{H}$ và 1 cặp riêng trên $\text{N}$)* · CTCT: 3 gạch đơn từ $\text{N}$ ra $3\text{H}$.
-    - **$\text{Cl}_2$:** Mỗi $\text{Cl}$ ($7e$) góp $1e$ tạo 1 cặp chung, mỗi $\text{Cl}$ còn **3 cặp $e$ riêng**:
-      - CT $e$: $:\ddot{\text{Cl}}:\ddot{\text{Cl}}:$ · CT Lewis: $\ddot{\text{Cl}}-\ddot{\text{Cl}}$ *(mỗi Cl còn 3 cặp riêng)* · CTCT: $\text{Cl}-\text{Cl}$.
-
----
-
-### NHÓM 5: Liên kết Hydrogen & Tương tác van der Waals
-- **Cách giải chung:** Xét xem phân tử có nguyên tử $\text{H}$ liên kết trực tiếp với $\text{F, O, N}$ không. Nếu có $\Rightarrow$ tạo được liên kết Hydrogen liên phân tử $\Rightarrow$ $t^\circ_{\text{s}}, t^\circ_{\text{nc}}$ và độ tan tăng mạnh.
-- **Giải chi tiết từng câu:**
-  - **TN 6 (301) / TN 4 (304) — Đáp án A / D:** Chỉ **$\text{HF}$** có $\text{H}$ gắn trực tiếp với $\text{F}$ ($\text{HBr, PH}_3, \text{SiH}_4$ không có $\text{F, O, N}$).
-  - **TN 10 (301) / TN 15 (304) — Đáp án A / A:** $\text{CH}_3\text{OH}$ có nhóm $-\text{OH}$ tạo được **liên kết Hydrogen giữa các phân tử $\text{CH}_3\text{OH}$**, còn $\text{CH}_3\text{SH}$ thì không (dù $M_{\text{CH}_3\text{SH}} > M_{\text{CH}_3\text{OH}}$).
-
----
-
-## TỔNG HỢP BỘ ẢNH CHỤP ĐỀ CƯƠNG 28 TRANG (`Photos-1-001(4).zip` — THPT Giồng Ông Tố)
-
-> **Phạm vi tài liệu 28 trang:** Gồm ~191 câu Trắc nghiệm 4 lựa chọn, 26 câu Đúng/Sai (Bài 3 & Bài 12), 66 câu Trả lời ngắn và 4 dạng Tự luận cố định *(xem thêm bản phân tích chi tiết trong `De_Cuong_HK1_Hoa10_Giong_Ong_To_Analysis.md` và `Huong_Dan_Giai_De_Cuong_HK1_Hoa10.md`)*. Dưới đây là các **mảnh ghép quan trọng của bộ 28 trang**:
-
-### 1. Bổ sung 3 nguyên tố chuyển tiếp hay gặp ($Z > 20$) & Rút electron tạo Ion
-- **$_{24}\text{Cr}$** ($M=52$): $[\text{Ar}]3d^5 4s^1$ *(nhóm VIB, $6$ $e$ độc thân, ngoại lệ bán bão hòa)*.
-- **$_{26}\text{Fe}$** ($M=56$): $[\text{Ar}]3d^6 4s^2$ *(nhóm VIIIB, $4$ $e$ độc thân)*.
-  - **Quy tắc rút $e$ tạo ion:** Luôn rút từ **$4s$ trước rồi mới tới $3d$**: $\text{Fe}^{2+}: [\text{Ar}]3d^6$; $\text{Fe}^{3+}: [\text{Ar}]3d^5$.
-- **$_{29}\text{Cu}$** ($M=64$): $[\text{Ar}]3d^{10} 4s^1$ *(nhóm IB, $1$ $e$ độc thân, ngoại lệ bão hòa)*.
-
-### 2. Dạng Tính Toán Trọng Tâm Trong 66 Câu Trả Lời Ngắn (Bộ 28 Trang)
-1. **Tìm nguyên tố từ `%m` trong Oxide cao nhất ($\text{R}_2\text{O}_n$) hoặc Hydride ($\text{RH}_{8-n}$):**
-   $$\%m_{\text{O}} = \frac{16n}{2M_R + 16n} \cdot 100\% \qquad ; \qquad \%m_{\text{H}} = \frac{8-n}{M_R + (8-n)} \cdot 100\%$$
-   - Hoặc dùng tỉ khối hơi: $M_A = 2 \cdot d_{A/\text{H}_2}$ (VD: $d_{\text{RO}_3/\text{H}_2} = 40 \Rightarrow M_{\text{RO}_3} = 80 \Rightarrow M_R = 32 \Rightarrow \text{S}$).
-2. **Tính $C\%$, $C_M$, $V_{\text{khí}}$ ở điều kiện chuẩn ($25^\circ\text{C}, 1\text{ bar}$, $V_m = 24{,}79\text{ L/mol}$):**
-   - $n_{\text{khí}} = \frac{V}{24{,}79}$ *(tuyệt đối không dùng $22{,}4$)*; $C\% = \frac{m_{\text{ct}}}{m_{\text{dd sau}}} \cdot 100\%$; $C_M = \frac{n}{V_{\text{dd (L)}}}$.
-   - *Bài toán thực tế hay gặp:* Điện phân $\text{Al}_2\text{O}_3$ thu $\text{Al}$ lẫn tạp chất $\text{Na}$, cho tác dụng $\text{H}_2\text{SO}_4$ loãng dư đo $V_{\text{H}_2}$ $\rightarrow$ tính độ tinh khiết `%m Al`.
-3. **Tổng $e$ trong ion đa nguyên tử:** Tổng $Z$ các nguyên tử $+$ điện tích âm (hoặc $-$ điện tích dương). *(VD: $\text{CO}_3^{2-} = 6 + 3 \cdot 8 + 2 = 32e$).*
-
-### 3. Bảng 11 Phân Tử Tự Luận Kinh Điển Trong Bộ 28 Trang
-*(Kèm số cặp $e$ chung, cặp $e$ riêng, số liên kết $\sigma, \pi$ và loại liên kết)*
-
-| Phân tử | CTCT / Đặc điểm liên kết | Số $\sigma$ | Số $\pi$ | Ghi chú bẫy đề cương |
-| :--- | :--- | :---: | :---: | :--- |
-| $\text{O}_2$ | $\text{O=O}$ | 1 | 1 | CHT không cực, mỗi O còn 2 cặp $e$ riêng |
-| $\text{N}_2$ | $\text{N}\equiv\text{N}$ | 1 | 2 | CHT không cực, rất bền ($E_b = 945\text{ kJ/mol}$), mỗi N còn 1 cặp riêng |
-| $\text{Cl}_2$ | $\text{Cl–Cl}$ | 1 | 0 | CHT không cực, xen phủ $p-p$ trục |
-| $\text{HCl}$ | $\text{H–Cl}$ | 1 | 0 | CHT phân cực ($\Delta\chi = 0{,}96$), xen phủ $s-p$, **không** có LK Hydrogen |
-| $\text{H}_2\text{O}$ | $\text{H–O–H}$ | 2 | 0 | O còn 2 cặp riêng; tạo tối đa **4** LK Hydrogen với $\text{H}_2\text{O}$ khác |
-| $\text{NH}_3$ | $\text{H–N(H)–H}$ | 3 | 0 | N còn 1 cặp riêng; tạo được LK Hydrogen |
-| $\text{CO}_2$ | $\text{O=C=O}$ | 2 | 2 | LK $\text{C=O}$ phân cực nhưng phân tử thẳng đối xứng nên không cực |
-| $\text{Cl}_2\text{O}$ | $\text{Cl–O–Cl}$ | 2 | 0 | O ở giữa (2 cặp riêng), mỗi Cl còn 3 cặp riêng |
-| $\text{C}_2\text{H}_2$ | $\text{H–C}\equiv\text{C–H}$ | 3 | 2 | $2\sigma(\text{C–H}) + 1\sigma(\text{C–C}) + 2\pi(\text{C–C})$ |
-| $\text{SO}_3$ | $1$ nối đôi $\text{S=O}$, $2$ cho–nhận $\text{S}\rightarrow\text{O}$ | 3 | 1 | Có **2 liên kết cho–nhận** để đảm bảo octet |
-| $\text{H}_2\text{SO}_4$ | $\text{H–O–S}(\rightarrow\text{O})_2\text{–O–H}$ | 6 | 0 | S ở giữa gắn $2$ nhóm $-\text{OH}$ và $2$ nối cho–nhận $\text{S}\rightarrow\text{O}$ |
+#### Dạng 14: Bài toán tính toán cấp 2 – lớp 10 (`%m` Oxide/Hydride, Tỉ khối hơi, $n, C\%, C_M, V_{\text{khí}}$ ĐKC & Ion đa nguyên tử)
+- **1. Bộ công thức tính toán cơ bản cấp 2 – lớp 10 (phải thuộc lòng):**
+  - **Số mol ($n$):** $n = \dfrac{m}{M} \;\; ; \;\; n_{\text{khí (đkc)}} = \dfrac{V}{24{,}79}$ *(tuyệt đối **không** dùng $22{,}4$)* $\;\; ; \;\; n = C_M \cdot V_{\text{dd (L)}}$.
+  - **Nồng độ dung dịch:** $C\% = \dfrac{m_{\text{ct}}}{m_{\text{dd}}} \times 100\% \;\; ; \;\; C_M = \dfrac{n}{V_{\text{dd (L)}}}$ với $m_{\text{dd sau}} = \sum m_{\text{chất đầu}} - m_{\downarrow} - m_{\uparrow}$.
+  - **Tỉ khối hơi:** $d_{A/B} = \dfrac{M_A}{M_B} \Rightarrow M_A = M_B \cdot d_{A/B}$ *(với $\text{H}_2$: $M_A = 2 \cdot d_{A/\text{H}_2}$; với không khí: $M_A = 29 \cdot d_{A/\text{kk}}$)*.
+- **2. Tìm nguyên tố từ `%m` trong Oxide ($\text{R}_2\text{O}_n$) hoặc Hydride ($\text{RH}_{8-n}$) — Cách lập tỉ lệ cấp 2 (không cần nhớ công thức dài):**
+  - Biết $\%m_{\text{O}} \Rightarrow \%m_R = 100\% - \%m_{\text{O}}$, lập tỉ lệ khối lượng:
+    $$\frac{2M_R}{\%m_R} = \frac{16n}{\%m_{\text{O}}} \qquad \text{(với hydride } \text{RH}_{8-n}\text{: } \frac{M_R}{\%m_R} = \frac{8-n}{\%m_{\text{H}}}\text{)}$$
+  - Rút $M_R$ theo $n$ rồi thay hóa trị $n$ (hoặc bấm `SHIFT SOLVE`), tra BTH ra nguyên tố *(VD: $d_{\text{RO}_3/\text{H}_2} = 40 \Rightarrow M_{\text{RO}_3} = 2 \times 40 = 80 \Rightarrow M_R = 80 - 48 = 32 \Rightarrow \text{S}$)*.
+- **3. Bài toán hỗn hợp kim loại (như $\text{Al, Na, Mg, Zn}$) tác dụng với acid loãng ($\text{HCl}, \text{H}_2\text{SO}_4$ loãng):**
+  - **Bước 1:** Tính $n_{\text{H}_2} = \dfrac{V_{\text{H}_2}}{24{,}79}$.
+  - **Bước 2:** Viết phương trình hóa học theo **hóa trị cấp 2** (VD: $2\text{Na} + 2\text{HCl} \rightarrow 2\text{NaCl} + \text{H}_2$; $2\text{Al} + 6\text{HCl} \rightarrow 2\text{AlCl}_3 + 3\text{H}_2$), đặt số mol từng kim loại là $x, y$.
+  - **Bước 3:** Lập hệ 2 phương trình (`tổng khối lượng hỗn hợp` và `tổng số mol H2`), bấm máy tìm $x, y \Rightarrow m \Rightarrow \%m$ và $C\%, C_M$.
+- **4. Đếm tổng số $e$ trong ion đa nguyên tử:** Tổng $Z$ của tất cả nguyên tử **cộng** điện tích âm (hoặc **trừ** điện tích dương). *(VD: $\text{CO}_3^{2-} = 6 + 3 \cdot 8 + 2 = 32e$; $\text{NH}_4^+ = 7 + 4 \cdot 1 - 1 = 10e$).*
