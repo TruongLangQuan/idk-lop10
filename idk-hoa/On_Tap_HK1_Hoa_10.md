@@ -298,3 +298,108 @@
   - **Mở rộng octet (từ chu kì 3 trở đi có orbital $d$ trống):** $\text{PCl}_5$ ($10e$), $\text{SF}_6$ ($12e$).
   - **Số $e$ lẻ:** $\text{NO}, \text{NO}_2$.
   - **Liên kết cho – nhận (`→`):** Nguyên tử cho còn cặp $e$ riêng, nguyên tử nhận còn orbital trống (VD: $\text{NH}_4^+, \text{H}_3\text{O}^+, \text{HNO}_3, \text{SO}_2, \text{CO}$).
+
+---
+
+## PHÂN TÍCH & GIẢI CHI TIẾT THEO NHÓM CÁCH GIẢI CHUNG — MÃ ĐỀ 301 & MÃ ĐỀ 304 (THPT GIỒNG ÔNG TỐ)
+
+> **Ghi chú cấu trúc đề:** Mã đề **301** (giống 303) và **304** (giống 302) dùng chung 16 câu Trắc nghiệm + 2 câu Đúng/Sai + 4 câu Trả lời ngắn (chỉ đảo thứ tự câu/phương án), và **khác nhau ở 3 câu Tự luận**. Dưới đây xếp toàn bộ câu hỏi vào **5 nhóm cách giải chung chuẩn Hóa 10**.
+
+---
+
+### NHÓM 1: Lí thuyết cơ bản & Khái niệm *(Chọn / Đánh giá phát biểu đúng–sai)*
+- **Cách giải chung (3 bước):**
+  1. Gạch chân **từ khóa chính** (tên lớp $K/L/M/N$, loại hạt, định luật tuần hoàn, mô hình Bohr vs hiện đại, octet).
+  2. Đối chiếu **định nghĩa / công thức chuẩn**: Lớp $n$ có $n^2$ AO, tối đa $2n^2$ $e$; phân lớp $s, p, d, f$ có $1, 3, 5, 7$ AO; mỗi AO tối đa $2e$.
+  3. Loại các câu đánh tráo khái niệm (*nhường ↔ nhận*, *proton ↔ neutron*, *quỹ đạo xác định ↔ đám mây $e$*).
+
+| Câu (301 / 304) | Đáp án | Phân tích & Giải thích ngắn |
+| :--- | :---: | :--- |
+| **TN 1 / TN 13** | **D / B** | Lớp L ($n=2$) có $2^2 = \mathbf{4\text{ AO}}$ ($2s$ và $2p$) nên chứa tối đa $2 \cdot 2^2 = \mathbf{8e}$. |
+| **TN 2 / TN 9** | **D / C** | Quy tắc Octet: nguyên tử nhóm A hướng tới **8 hoặc 2** electron ngoài cùng (2 giống $\text{He}$). |
+| **TN 3 / TN 2** | **A / B** | Số thứ tự ô nguyên tố $= Z =$ số hạt **proton** trong hạt nhân. |
+| **TN 4 / TN 7** | **C / C** | Phân lớp $3p$ thuộc lớp $n=3 \Rightarrow$ **Lớp M** ($1:K, 2:L, 3:M, 4:N$). |
+| **TN 8 / TN 5** | **C / A** | Kim loại nhóm IA ($1e$ ngoài cùng) luôn **nhường 1 electron** để đạt octet. |
+| **TN 11 / TN 8** | **C / C** | Các nguyên tố có cùng số lớp electron xếp vào cùng một **chu kì**. |
+| **TN 12 / TN 1** | **D / D** | Định luật tuần hoàn: tính chất biến đổi tuần hoàn theo chiều tăng **điện tích hạt nhân nguyên tử**. |
+| **TN 16 / TN 16** | **C / D** | Mô hình Rutherford – Bohr: $e$ chuyển động quanh hạt nhân theo **quỹ đạo xác định** (khác mô hình hiện đại). |
+| **ĐS 2 / ĐS 1** | **S–Đ–S–Đ** | **a) Sai** (phân lớp $d$ có **5** AO, không phải 3); **b) Đúng** (tối đa $2e$/AO); **c) Sai** (lớp M $n=3$ chứa tối đa $2 \cdot 3^2 = \mathbf{18e}$, không phải 16); **d) Đúng** (AO $p$ hình số 8 nổi). |
+
+---
+
+### NHÓM 2: Cấu hình electron, Khối nguyên tố, Ô orbital & Đếm $e$ / AO / Nguyên tố
+- **Cách giải chung (4 bước):**
+  1. Viết cấu hình $e$ từ $Z$ theo thứ tự năng lượng $1s\,2s\,2p\,3s\,3p\,4s\,3d\,4p\dots$; nếu $Z > 20$ xếp lại $3d$ trước $4s$ (nhớ $\text{Cr}: [\text{Ar}]3d^5 4s^1$, $\text{Cu}: [\text{Ar}]3d^{10} 4s^1$).
+  2. **Khối nguyên tố:** Electron cuối cùng điền vào phân lớp nào ($s, p, d$) $\Rightarrow$ thuộc khối đó.
+  3. **Ion:** Cation $M^{n+}$ bớt $n$ electron ở lớp ngoài cùng; Anion $X^{m-}$ cộng thêm $m$ electron.
+  4. **Ô orbital:** Điền $1\uparrow$ vào từng ô rồi mới ghép $\uparrow\downarrow$ (quy tắc Hund) để đếm $e$ độc thân.
+
+- **Giải chi tiết từng câu:**
+  - **TN 5 (301) / TN 11 (304) — Đáp án B / D (`1, 1, 2`):**
+    - $Z=3$: $1s^2 2s^1 \rightarrow$ **khối $s$** (1); $Z=15$: $[\text{Ne}]3s^2 3p^3 \rightarrow$ **khối $p$** (1); $Z=24$ ($\text{Cr}$): $[\text{Ar}]3d^5 4s^1$ và $Z=30$ ($\text{Zn}$): $[\text{Ar}]3d^{10} 4s^2$ đều có $e$ cuối điền vào $3d \rightarrow$ **khối $d$** (2).
+  - **TLN 1 (301) / TLN 4 (304) — Đáp án: `3`:**
+    - $\text{Ne } (Z=10)$ có $10e$. Số $e$ của các ion: $\text{Al}^{3+} = 13-3 = \mathbf{10}$, $\text{K}^+ = 18$, $\text{Ca}^{2+} = 18$, $\text{F}^- = 9+1 = \mathbf{10}$, $\text{S}^{2-} = 18$, $\text{N}^{3-} = 7+3 = \mathbf{10} \Rightarrow$ có **3 ion** ($\text{Al}^{3+}, \text{F}^-, \text{N}^{3-}$).
+  - **TLN 2 (301) / TLN 1 (304) — Đáp án: `8`:**
+    - Chu kì 3, nhóm IVA $\Rightarrow 1s^2 2s^2 2p^6 3s^2 3p^2 \Rightarrow$ tổng số $e$ trên các phân lớp $p = 6 + 2 = \mathbf{8}$.
+  - **TLN 4 (301) / TLN 3 (304) — Đáp án: `18`:**
+    - Chu kì 4 gồm $4s$ (2) + $3d$ (10) + $4p$ (6) $= \mathbf{18}$ nguyên tố.
+  - **Tự luận Câu 1 (Mã đề 301):** Tổng $e$ trên các phân lớp $p$ là $8$ ($2p^6$ và $3p^2$):
+    - a) Cấu hình $e$: **$1s^2 2s^2 2p^6 3s^2 3p^2$** ($Z=14$, $\text{Si}$).
+    - b) Phân lớp $3p^2$: `[↑][↑][ ]` $\Rightarrow$ có **2 electron độc thân**.
+  - **Tự luận Câu 1 (Mã đề 304):** Nguyên tử $X$ có 2 lớp $e$, $\sum e_p - \sum e_s = 1$:
+    - Lớp 1 có $1s^2$, lớp 2 có $2s^2 2p^x \Rightarrow \sum e_s = 2 + 2 = 4 \Rightarrow \sum e_p = 4 + 1 = 5$.
+    - a) Cấu hình $e$: **$1s^2 2s^2 2p^5$** ($Z=9$, $\text{F}$). Vị trí: **Ô số 9, chu kì 2, nhóm VIIA**.
+    - b) Phân lớp $2p^5$: `[↑↓][↑↓][↑]` $\Rightarrow$ có **1 electron độc thân**.
+
+---
+
+### NHÓM 3: Sắp xếp & So sánh Quy luật tuần hoàn ($R$, $\chi$, Tính KL/PK, Oxide/Hydroxide)
+- **Cách giải chung (3 bước):**
+  1. Từ $Z$ xác định **Chu kì** và **Nhóm A** của từng nguyên tố.
+  2. Trong **1 chu kì** (trái $\rightarrow$ phải, $Z$ tăng): $R$ giảm, tính KL giảm, tính base giảm; $\chi$ tăng, tính PK tăng, tính acid tăng. Trong **1 nhóm A** (trên $\rightarrow$ dưới): ngược lại.
+  3. Đọc kĩ **chiều đề hỏi** (*tăng dần* hay *giảm dần* từ trái sang phải).
+
+- **Giải chi tiết từng câu:**
+  - **TN 7 (301) / TN 12 (304) — Đáp án B / B:** $\text{Na } (11), \text{Mg } (12), \text{Al } (13)$ cùng chu kì 3 $\Rightarrow$ tính kim loại giảm $\Rightarrow$ tính base giảm: **$\text{NaOH} > \text{Mg(OH)}_2 > \text{Al(OH)}_3$** *(tránh bẫy câu C in sai `MgOH`)*.
+  - **TN 13 (301) / TN 6 (304) — Đáp án A / B:** $\text{N }(7), \text{O }(8), \text{F }(9)$ cùng CK 2 ($\chi$: $\text{F} > \text{O} > \text{N}$); $\text{Cl }(17)$ nhóm VIIA dưới $\text{F}$ ($\chi_{\text{Cl}} = 3{,}16$, giữa $\text{O}=3{,}44$ và $\text{N}=3{,}04$) $\Rightarrow$ giảm dần: **$\text{F} > \text{O} > \text{Cl} > \text{N}$**.
+  - **TN 14 (301) / TN 10 (304) — Đáp án A / C:** $\text{Na }(11), \text{Al }(13), \text{Si }(14)$ cùng CK 3 $\Rightarrow R_{\text{Si}} < R_{\text{Al}} < R_{\text{Na}}$; $\text{K }(19)$ ở CK 4 ($4$ lớp $e$) lớn nhất $\Rightarrow$ tăng dần: **$\text{Si} < \text{Al} < \text{Na} < \text{K}$**.
+  - **TLN 3 (301) / TLN 2 (304) — Đáp án: `2`:** Oxide cao nhất lần lượt là $\text{Li}_2\text{O}$ (basic), $\text{BeO}$ (**lưỡng tính** — bẫy hay sai!), $\text{B}_2\text{O}_3$ (acidic), $\text{N}_2\text{O}_5$ (acidic), $\text{MgO}$ (basic) $\Rightarrow$ có **2 basic oxide** ($\text{Li}_2\text{O}, \text{MgO}$).
+  - **Tự luận Câu 2 (Mã đề 301):** $\text{Na }(11), \text{Mg }(12), \text{Al }(13), \text{Cl }(17)$ đều có 3 lớp $e$ (cùng chu kì 3). Từ trái sang phải, $Z$ tăng dần nên lực hút hạt nhân với lớp vỏ tăng, bán kính giảm dần. Chiều **tăng dần bán kính**: **$\text{Cl} < \text{Al} < \text{Mg} < \text{Na}$**.
+  - **Tự luận Câu 2 (Mã đề 304):** $\text{Na }(11), \text{Mg }(12), \text{Al }(13), \text{Si }(14)$ cùng chu kì 3. Từ trái sang phải, $Z$ tăng, bán kính giảm, khả năng nhường $e$ giảm nên tính kim loại giảm dần. Chiều **tăng dần tính kim loại**: **$\text{Si} < \text{Al} < \text{Mg} < \text{Na}$**.
+
+---
+
+### NHÓM 4: Liên kết Ion, Cộng hóa trị & Viết Công thức Electron / Lewis / CTCT
+- **Cách giải chung:**
+  1. **Phân loại liên kết:** $\Delta\chi < 0{,}4$ (CHT không cực); $0{,}4 \le \Delta\chi < 1{,}7$ (CHT phân cực); $\Delta\chi \ge 1{,}7$ (Ion, trừ $\text{HF}$). Kim loại điển hình + phi kim điển hình $\rightarrow$ nhường/nhận $e$ tạo ion.
+  2. **Đếm cặp $e$ dùng chung & riêng:** Nguyên tử nhóm $n\text{A}$ (với $n \ge 4$) có $n$ electron hóa trị; thường góp $8 - n$ electron (tạo $8-n$ cặp chung) và còn lại $\frac{n - (8-n)}{2} = n - 4$ cặp $e$ riêng.
+  3. **Viết 3 công thức:**
+     - **CT electron:** Dùng dấu chấm (`.`, `×`) biểu diễn cả cặp $e$ chung và cặp $e$ riêng.
+     - **CT Lewis:** Thay mỗi cặp $e$ chung bằng 1 gạch `–`, giữ nguyên các cặp $e$ riêng.
+     - **CTCT:** Chỉ giữ gạch nối `–` / `=` / `≡`, bỏ các cặp $e$ riêng.
+
+- **Giải chi tiết từng câu:**
+  - **TN 9 (301) / TN 14 (304) — Đáp án A / B:** $\text{Mg}$ (nhóm IIA, $2e$ ngoài) **nhường 2e** thành $\text{Mg}^{2+}$; mỗi $\text{Cl}$ (nhóm VIIA, $7e$ ngoài) **nhận 1e** thành $\text{Cl}^-$.
+  - **TN 15 (301) / TN 3 (304) — Đáp án D / C (`2 và 2`):** Trong $\text{H}_2\text{S}$, $\text{S}$ (nhóm VIA, $6e$ hóa trị) góp chung $2e$ với $2\text{H}$ tạo **2 cặp chung**, còn $4e$ chưa tham gia liên kết = **2 cặp riêng**.
+  - **ĐS 1 (301) / ĐS 2 (304) — Đáp án 301: `S–S–Đ–Đ` | 304: `Đ–Đ–S–S`:**
+    - $\text{HBr}$ có $\Delta\chi = 2{,}96 - 2{,}20 = 0{,}76 \in [0{,}4; 1{,}7) \Rightarrow$ **CHT phân cực** (**Đúng**), hình thành bằng góp chung $e$, **không** chuyển hẳn $e$ (**Sai**).
+    - $\text{Br}$ (nhóm VIIA, $7e$) góp $1e$ với $\text{H}$ tạo 1 cặp chung và còn $6e =$ **3 cặp $e$ riêng** (đề nói 2 cặp là **Sai**).
+    - $\text{Br}_2$: mỗi $\text{Br}$ góp $1e$ $\Rightarrow$ **liên kết đơn** `Br–Br` (**Đúng**).
+  - **Tự luận Câu 3 (Mã đề 301) — $\text{HF}$ và $\text{CO}_2$:**
+    - **$\text{HF}$:** $\text{H}$ góp $1e$, $\text{F}$ góp $1e$ (còn $3$ cặp $e$ riêng trên $\text{F}$):
+      - CT $e$: $\text{H}:\ddot{\text{F}}:$ · CT Lewis: $\text{H}-\ddot{\text{F}}:$ *(F còn 3 cặp riêng)* · CTCT: $\text{H}-\text{F}$.
+    - **$\text{CO}_2$:** $\text{C}$ ($4e$) góp $4e$ với $2\text{O}$ (mỗi $\text{O}$ góp $2e$, còn $2$ cặp riêng):
+      - CT $e$: $:\ddot{\text{O}}::\text{C}::\ddot{\text{O}}:$ · CT Lewis: $\ddot{\text{O}}=\text{C}=\ddot{\text{O}}$ *(mỗi O có 2 cặp riêng)* · CTCT: $\text{O}=\text{C}=\text{O}$.
+  - **Tự luận Câu 3 (Mã đề 304) — $\text{NH}_3$ và $\text{Cl}_2$:**
+    - **$\text{NH}_3$:** $\text{N}$ ($5e$) góp $3e$ với $3\text{H}$ tạo 3 cặp chung, còn **1 cặp $e$ riêng** trên $\text{N}$:
+      - CT $e$: 3 cặp $\text{H}:\text{N}$ + 1 cặp chấm trên $\text{N}$ · CT Lewis: $\text{H}-\text{N}(:)-\text{H}$ *(gắn 1 $\text{H}$ và 1 cặp riêng trên $\text{N}$)* · CTCT: 3 gạch đơn từ $\text{N}$ ra $3\text{H}$.
+    - **$\text{Cl}_2$:** Mỗi $\text{Cl}$ ($7e$) góp $1e$ tạo 1 cặp chung, mỗi $\text{Cl}$ còn **3 cặp $e$ riêng**:
+      - CT $e$: $:\ddot{\text{Cl}}:\ddot{\text{Cl}}:$ · CT Lewis: $\ddot{\text{Cl}}-\ddot{\text{Cl}}$ *(mỗi Cl còn 3 cặp riêng)* · CTCT: $\text{Cl}-\text{Cl}$.
+
+---
+
+### NHÓM 5: Liên kết Hydrogen & Tương tác van der Waals
+- **Cách giải chung:** Xét xem phân tử có nguyên tử $\text{H}$ liên kết trực tiếp với $\text{F, O, N}$ không. Nếu có $\Rightarrow$ tạo được liên kết Hydrogen liên phân tử $\Rightarrow$ $t^\circ_{\text{s}}, t^\circ_{\text{nc}}$ và độ tan tăng mạnh.
+- **Giải chi tiết từng câu:**
+  - **TN 6 (301) / TN 4 (304) — Đáp án A / D:** Chỉ **$\text{HF}$** có $\text{H}$ gắn trực tiếp với $\text{F}$ ($\text{HBr, PH}_3, \text{SiH}_4$ không có $\text{F, O, N}$).
+  - **TN 10 (301) / TN 15 (304) — Đáp án A / A:** $\text{CH}_3\text{OH}$ có nhóm $-\text{OH}$ tạo được **liên kết Hydrogen giữa các phân tử $\text{CH}_3\text{OH}$**, còn $\text{CH}_3\text{SH}$ thì không (dù $M_{\text{CH}_3\text{SH}} > M_{\text{CH}_3\text{OH}}$).
