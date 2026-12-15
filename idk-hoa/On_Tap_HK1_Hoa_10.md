@@ -127,7 +127,7 @@
 ### 1. Phân biệt Kim loại — Phi kim — Khí hiếm — Á kim
 | Tiêu chí | Kim loại (KL) | Phi kim (PK) | Khí hiếm (KH) | Á kim *(nằm trên đường bậc thang)* |
 | :--- | :--- | :--- | :--- | :--- |
-| **Số $e$ lớp ngoài cùng** | Thường có **$1, 2, 3e$** *(và toàn bộ nhóm B / khối $d, f$)* | Thường có **$5, 6, 7e$** *(thêm $\text{H}: 1e$, $\text{B}: 3e$, $\text{C}: 4e$)* | **$8e$** *(riêng $\text{He}$ có **$2e$**)* | Thường có **$3, 4, 5e$** ($\text{B, Si, Ge, As, Sb, Te}$) |
+| **Số $e$ lớp ngoài cùng** | Thường có **$1, 2, 3e$** *(và toàn bộ nhóm B / khối $d, f$)* | Thường có **$5, 6, 7e$** *(thêm $\text{H}: 1e$, $\text{B}: 3e$, $\text{C}: 4e$)* | **$8e$** *(riêng $\text{He}$ có $2e$)* | Thường có **$3, 4, 5e$** ($\text{B, Si, Ge, As, Sb, Te}$) |
 | **Vị trí trong BTH** | Nhóm **IA, IIA, IIIA** *(trừ $\text{H, B}$)* + **tất cả nhóm B** (khối $d, f$) + $\text{Sn, Pb, Bi}$ | Nhóm **VA, VIA, VIIA** + $\text{H}$ (IA), $\text{C}$ (IVA) | Nhóm **VIIIA** ($\text{He, Ne, Ar, Kr, Xe, Rn}$) | Đường ranh giới giữa KL và PK ($\text{B, Si, Ge, As...}$) |
 | **Xu hướng phản ứng** | **Nhường $e$** tạo cation $M^{n+}$ (tính khử) | **Nhận $e$** tạo anion $X^{m-}$ hoặc **góp chung $e$** (tính oxi hóa) | Rất **trơ**, hầu như không nhường/nhận $e$ | Vừa có tính KL vừa có tính PK yếu |
 | **Độ âm điện ($\chi$) & Bán kính ($R$)** | $\chi$ **nhỏ**, $R$ **lớn** | $\chi$ **lớn**, $R$ **nhỏ** | Không xét $\chi$ (lớp vỏ bền vững) | Giá trị trung gian |
@@ -376,5 +376,5 @@
 - **3. Bài toán hỗn hợp kim loại (như $\text{Al, Na, Mg, Zn}$) tác dụng với acid loãng ($\text{HCl}, \text{H}_2\text{SO}_4$ loãng):**
   - **Bước 1:** Tính $n_{\text{H}_2} = \dfrac{V_{\text{H}_2}}{24{,}79}$.
   - **Bước 2:** Viết phương trình hóa học theo **hóa trị cấp 2** (VD: $2\text{Na} + 2\text{HCl} \rightarrow 2\text{NaCl} + \text{H}_2$; $2\text{Al} + 6\text{HCl} \rightarrow 2\text{AlCl}_3 + 3\text{H}_2$), đặt số mol từng kim loại là $x, y$.
-  - **Bước 3:** Lập hệ 2 phương trình (`tổng khối lượng hỗn hợp` và `tổng số mol H2`), bấm máy tìm $x, y \Rightarrow m \Rightarrow \%m$ và $C\%, C_M$.
+  - **Bước 3:** Lập hệ 2 phương trình (*tổng khối lượng hỗn hợp* và *tổng số mol $\text{H}_2$*), bấm máy tìm $x, y \Rightarrow m \Rightarrow \%m$ và $C\%, C_M$.
 - **4. Đếm tổng số $e$ trong ion đa nguyên tử:** Tổng $Z$ của tất cả nguyên tử **cộng** điện tích âm (hoặc **trừ** điện tích dương). *(VD: $\text{CO}_3^{2-} = 6 + 3 \cdot 8 + 2 = 32e$; $\text{NH}_4^+ = 7 + 4 \cdot 1 - 1 = 10e$).*
