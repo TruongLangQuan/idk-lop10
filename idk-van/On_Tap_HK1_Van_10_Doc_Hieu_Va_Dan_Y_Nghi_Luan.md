@@ -57,7 +57,34 @@
 
 ---
 
-## PHẦN II. DÀN Ý CHI TIẾT BÀI LÀM VĂN NGHỊ LUẬN (4,0 ĐIỂM — ~600 CHỮ)
+## PHẦN II. DÀN Ý CHUNG & DÀN Ý CHI TIẾT BÀI LÀM VĂN NGHỊ LUẬN (4,0 ĐIỂM — ~600 CHỮ)
+
+### DÀN Ý CHUNG (Áp dụng cho dạng bài: *Thuyết phục người khác từ bỏ một thói quen xấu*)
+
+#### I. MỞ BÀI
+- **Giới thiệu vấn đề nghị luận:** Nêu bối cảnh cuộc sống hiện đại/học đường và chỉ thẳng tên **[thói quen xấu X]** đang phổ biến hiện nay.
+- **Khẳng định tầm quan trọng của vấn đề:** Nhấn mạnh đây là thói quen cần sớm nhận diện và quyết tâm từ bỏ vì những hệ lụy lâu dài của nó.
+
+#### II. THÂN BÀI
+1. **Giải thích khái niệm:** **[Thói quen X]** là gì? (Nêu bản chất, trạng thái tâm lí hoặc hành vi cốt lõi một cách ngắn gọn, dễ hiểu).
+2. **Biểu hiện của thói quen (nêu 2–3 môi trường cụ thể):**
+   - *Trong học tập:* (Cách học, làm bài, ôn thi, làm việc nhóm...).
+   - *Trong công việc / sinh hoạt:* (Thái độ với nhiệm vụ, kế hoạch, giờ giấc...).
+   - *Trong đời sống & giao tiếp:* (Cách ứng xử với gia đình, bạn bè, mạng xã hội...).
+3. **Tác hại của thói quen:**
+   - *Đối với cá nhân:* Ảnh hưởng đến sức khỏe thể chất/tinh thần, kết quả học tập/công việc, cơ hội phát triển và uy tín bản thân.
+   - *Đối với cộng đồng, người xung quanh:* Gây phiền toái, làm rạn nứt mối quan hệ, giảm tiến độ và chất lượng công việc chung.
+4. **Lợi ích khi từ bỏ thói quen:**
+   - Cải thiện tinh thần, hiệu quả học tập/làm việc; hình thành phẩm chất tích cực (kỉ luật, tự chủ, trách nhiệm); giữ gìn hòa khí và mở ra cơ hội thành công.
+5. **Các giải pháp khắc phục:**
+   - *Đối với bản thân mỗi người:* Nhận thức rõ tác hại -> Đặt mục tiêu/kế hoạch nhỏ -> Rèn luyện thói quen thay thế tích cực mỗi ngày -> Kiên trì tự kiểm soát.
+   - *Đối với gia đình, nhà trường và người xung quanh:* Đồng hành, nhắc nhở nhẹ nhàng, làm gương và tạo môi trường tích cực.
+6. **Mở rộng, phản biện:**
+   - Phân biệt rõ giữa **[thói quen xấu X]** với **[trạng thái tích cực gần giống nhưng đúng đắn]** (ví dụ: *trì hoãn* vs *nghỉ ngơi hợp lí*; *lo lắng thái quá* vs *cẩn trọng*; *nóng nảy* vs *thẳng thắn bảo vệ chính kiến*; *lãng phí thời gian* vs *thư giãn tái tạo năng lượng*).
+
+#### III. KẾT BÀI
+- **Khẳng định lại:** Từ bỏ **[thói quen X]** là điều cần thiết để hoàn thiện bản thân và sống có trách nhiệm hơn.
+- **Gửi lời thuyết phục, khích lệ:** Kêu gọi mọi người bắt đầu thay đổi từ những hành động nhỏ nhất ngay hôm nay.
 
 ---
 
