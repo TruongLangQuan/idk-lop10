@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 220" width="100%" font-family="Noto Sans, DejaVu Sans, sans-serif"><defs>
+  <marker id="arr-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+  </marker>
+  <marker id="arr-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+  </marker>
+  <marker id="arr-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+  </marker>
+  <marker id="arr-k" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+  </marker>
+  <style>
+    .ttl { font: 700 13px "Noto Sans", "DejaVu Sans", sans-serif; fill: #0f172a; }
+    .sub { font: 600 11px "Noto Sans", "DejaVu Sans", sans-serif; fill: #334155; }
+    .lbl { font: 700 12px "Noto Sans", "DejaVu Sans", sans-serif; fill: #0f172a; }
+    .lbl-b { font: 700 11.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #1d4ed8; }
+    .lbl-r { font: 700 11.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #dc2626; }
+    .lbl-g { font: 700 11.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #15803d; }
+    .sm { font: 500 10.2px "Noto Sans", "DejaVu Sans", sans-serif; fill: #475569; }
+    .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.2; rx: 8; }
+  </style>
+</defs><rect width="780" height="220" fill="#ffffff"/>
+  <!-- Left: 2MA + 3MB = 0 -->
+  <rect class="panel" x="6" y="6" width="376" height="208"/>
+  <text class="ttl" x="194" y="28" text-anchor="middle">Bài mẫu 1: 2MA&#x20D7; + 3MB&#x20D7; = 0&#x20D7;</text>
+  <text class="sub" x="194" y="46" text-anchor="middle">Dồn về A:  5AM&#x20D7; = 3AB&#x20D7;   ⇔   AM&#x20D7; = (3/5) AB&#x20D7;</text>
+  <!-- Segment A(54,122) to B(334,122), length 280, step 56 -->
+  <line x1="54" y1="122" x2="334" y2="122" stroke="#0f172a" stroke-width="2.4"/>
+  <line x1="54" y1="122" x2="222" y2="122" stroke="#dc2626" stroke-width="4.0" marker-end="url(#arr-r)"/>
+  <line x1="110" y1="114" x2="110" y2="130" stroke="#64748b" stroke-width="1.6"/>
+  <line x1="166" y1="114" x2="166" y2="130" stroke="#64748b" stroke-width="1.6"/>
+  <line x1="222" y1="111" x2="222" y2="133" stroke="#dc2626" stroke-width="2.6"/>
+  <line x1="278" y1="114" x2="278" y2="130" stroke="#64748b" stroke-width="1.6"/>
+  <circle cx="54" cy="122" r="4.0" fill="#0f172a"/><text class="lbl" x="48" y="102">A</text>
+  <circle cx="222" cy="122" r="4.4" fill="#dc2626"/><text class="lbl-r" x="216" y="102">M</text>
+  <circle cx="334" cy="122" r="4.0" fill="#0f172a"/><text class="lbl" x="328" y="102">B</text>
+  <text class="lbl-r" x="138" y="152" text-anchor="middle">3 phần (AM = 3/5 AB)</text>
+  <text class="sm" x="278" y="152" text-anchor="middle">2 phần</text>
+  <text class="sm" x="194" y="186" text-anchor="middle">M nằm TRONG đoạn AB, chia 5 phần bằng nhau</text>
+  <text class="sm" x="194" y="201" text-anchor="middle">(Vì 0 &lt; 3/5 &lt; 1)</text>
+
+  <!-- Right: MA + MB + 2MC = 0 -->
+  <rect class="panel" x="398" y="6" width="376" height="208"/>
+  <text class="ttl" x="586" y="28" text-anchor="middle">Bài mẫu 2: MA&#x20D7; + MB&#x20D7; + 2MC&#x20D7; = 0&#x20D7;</text>
+  <text class="sub" x="586" y="46" text-anchor="middle">2MI&#x20D7; + 2MC&#x20D7; = 0&#x20D7;   ⇔   MI&#x20D7; + MC&#x20D7; = 0&#x20D7;</text>
+  <!-- Triangle A(464,174), B(606,174), C(668,72), I=(535,174), M=(601.5,123) -->
+  <polygon points="464,174 606,174 668,72" fill="#eff6ff" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="535" y1="174" x2="668" y2="72" stroke="#1d4ed8" stroke-width="2.3"/>
+  <!-- Midpoint ticks on AI, IB -->
+  <line x1="499" y1="168" x2="499" y2="180" stroke="#15803d" stroke-width="2"/>
+  <line x1="570" y1="168" x2="570" y2="180" stroke="#15803d" stroke-width="2"/>
+  <!-- Midpoint ticks on IM, MC -->
+  <line x1="564" y1="145" x2="572" y2="152" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="631" y1="94" x2="639" y2="101" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="464" cy="174" r="3.6" fill="#0f172a"/><text class="lbl" x="448" y="182">A</text>
+  <circle cx="606" cy="174" r="3.6" fill="#0f172a"/><text class="lbl" x="613" y="182">B</text>
+  <circle cx="668" cy="72" r="3.6" fill="#0f172a"/><text class="lbl" x="675" y="76">C</text>
+  <circle cx="535" cy="174" r="4.0" fill="#15803d"/><text class="lbl-g" x="530" y="191">I</text>
+  <circle cx="601.5" cy="123" r="4.4" fill="#dc2626"/><text class="lbl-r" x="611" y="128">M</text>
+  <text class="sm" x="586" y="206" text-anchor="middle">Gọi I trung điểm AB ⇒ M là TRUNG ĐIỂM của IC</text>
+</svg>

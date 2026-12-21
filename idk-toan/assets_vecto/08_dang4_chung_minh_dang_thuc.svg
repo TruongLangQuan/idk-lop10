@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 220" width="100%" font-family="Noto Sans, DejaVu Sans, sans-serif"><defs>
+  <marker id="arr-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+  </marker>
+  <marker id="arr-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+  </marker>
+  <marker id="arr-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+  </marker>
+  <marker id="arr-k" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+  </marker>
+  <style>
+    .ttl { font: 700 13px "Noto Sans", "DejaVu Sans", sans-serif; fill: #0f172a; }
+    .sub { font: 600 11px "Noto Sans", "DejaVu Sans", sans-serif; fill: #334155; }
+    .lbl { font: 700 12px "Noto Sans", "DejaVu Sans", sans-serif; fill: #0f172a; }
+    .lbl-b { font: 700 11.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #1d4ed8; }
+    .lbl-r { font: 700 11.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #dc2626; }
+    .lbl-g { font: 700 11.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #15803d; }
+    .sm { font: 500 10.2px "Noto Sans", "DejaVu Sans", sans-serif; fill: #475569; }
+    .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.2; rx: 8; }
+  </style>
+</defs><rect width="780" height="220" fill="#ffffff"/>
+  <!-- Left: AB + CD = AD + CB -->
+  <rect class="panel" x="6" y="6" width="376" height="208"/>
+  <text class="ttl" x="194" y="28" text-anchor="middle">Mẫu A: AB&#x20D7; + CD&#x20D7; = AD&#x20D7; + CB&#x20D7; (Chèn điểm)</text>
+  <text class="sub" x="194" y="46" text-anchor="middle">DB&#x20D7; và BD&#x20D7; là hai vectơ đối nhau → tự triệt tiêu = 0&#x20D7;</text>
+  <!-- A(76,162), B(296,158), C(318,86), D(112,82) -->
+  <line x1="76" y1="162" x2="296" y2="158" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arr-b)"/>
+  <line x1="318" y1="86" x2="112" y2="82" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arr-b)"/>
+  <line x1="76" y1="162" x2="112" y2="82" stroke="#15803d" stroke-width="2.4" marker-end="url(#arr-g)"/>
+  <line x1="318" y1="86" x2="296" y2="158" stroke="#15803d" stroke-width="2.4" marker-end="url(#arr-g)"/>
+  <line x1="112" y1="82" x2="296" y2="158" stroke="#dc2626" stroke-width="2.0" stroke-dasharray="5,3" marker-end="url(#arr-r)" marker-start="url(#arr-r)"/>
+  <circle cx="76" cy="162" r="3.6" fill="#0f172a"/><text class="lbl" x="60" y="172">A</text>
+  <circle cx="296" cy="158" r="3.6" fill="#0f172a"/><text class="lbl" x="303" y="168">B</text>
+  <circle cx="318" cy="86" r="3.6" fill="#0f172a"/><text class="lbl" x="325" y="88">C</text>
+  <circle cx="112" cy="82" r="3.6" fill="#0f172a"/><text class="lbl" x="95" y="80">D</text>
+  <text class="lbl-b" x="176" y="178">AB&#x20D7;</text>
+  <text class="lbl-b" x="206" y="75">CD&#x20D7;</text>
+  <text class="lbl-g" x="64" y="122">AD&#x20D7;</text>
+  <text class="lbl-g" x="312" y="126">CB&#x20D7;</text>
+  <text class="lbl-r" x="176" y="116">DB&#x20D7;+BD&#x20D7;=0&#x20D7;</text>
+  <text class="sm" x="194" y="203" text-anchor="middle">Chèn D vào AB&#x20D7;, chèn B vào CD&#x20D7; → ra ngay vế phải</text>
+
+  <!-- Right: 2MN = AC + BD -->
+  <rect class="panel" x="398" y="6" width="376" height="208"/>
+  <text class="ttl" x="586" y="28" text-anchor="middle">Mẫu B: 2·MN&#x20D7; = AC&#x20D7; + BD&#x20D7; (Trung điểm M, N)</text>
+  <text class="sub" x="586" y="46" text-anchor="middle">Dùng AM&#x20D7; + BM&#x20D7; = 0&#x20D7;  và  NC&#x20D7; + ND&#x20D7; = 0&#x20D7;</text>
+  <!-- A(458,158), B(516,80), C(712,86), D(684,168), M=(487,119), N=(698,127) -->
+  <polygon points="458,158 516,80 712,86 684,168" fill="#eff6ff" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="458" y1="158" x2="712" y2="86" stroke="#1d4ed8" stroke-width="2.1" stroke-dasharray="5,3" marker-end="url(#arr-b)"/>
+  <line x1="516" y1="80" x2="684" y2="168" stroke="#1d4ed8" stroke-width="2.1" stroke-dasharray="5,3" marker-end="url(#arr-b)"/>
+  <line x1="487" y1="119" x2="698" y2="127" stroke="#dc2626" stroke-width="3.0" marker-end="url(#arr-r)"/>
+  <circle cx="458" cy="158" r="3.4" fill="#0f172a"/><text class="lbl" x="442" y="168">A</text>
+  <circle cx="516" cy="80" r="3.4" fill="#0f172a"/><text class="lbl" x="506" y="72">B</text>
+  <circle cx="712" cy="86" r="3.4" fill="#0f172a"/><text class="lbl" x="719" y="88">C</text>
+  <circle cx="684" cy="168" r="3.4" fill="#0f172a"/><text class="lbl" x="690" y="176">D</text>
+  <circle cx="487" cy="119" r="4.0" fill="#dc2626"/><text class="lbl-r" x="466" y="120">M</text>
+  <circle cx="698" cy="127" r="4.0" fill="#dc2626"/><text class="lbl-r" x="706" y="132">N</text>
+  <text class="lbl-r" x="580" y="114">MN&#x20D7;</text>
+  <text class="lbl-b" x="576" y="80">AC&#x20D7;, BD&#x20D7;</text>
+  <text class="sm" x="586" y="203" text-anchor="middle">Đề 6 ĐS Câu 2 — Mẹo gom cặp trung điểm kinh điển</text>
+</svg>

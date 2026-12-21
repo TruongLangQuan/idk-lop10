@@ -127,6 +127,8 @@ tags:
   - Vật cân bằng ⇔ $\overrightarrow{F_1} + \overrightarrow{F_2} + \overrightarrow{F_3} = \vec{0}$ ⇔ $\overrightarrow{F_3} = -(\overrightarrow{F_1} + \overrightarrow{F_2})$.
   - Bình phương độ dài: $F_3^2 = 25^2 + 25^2 + 2\cdot 25\cdot 25\cdot \cos 60^\circ = 625 + 625 + 625 = 1875 \Rightarrow F_3 = 25\sqrt{3}\,\text{N}$.
 
+![Hình 4 — Dạng 2: Cân bằng 3 lực (Đề 7 TL Câu 2) và rút gọn độ dài bằng trọng tâm G (Đề 1 TLN Câu 4)](assets_vecto/07_dang2_can_bang_luc.svg)
+
 ### Dạng 3: Tính tích vô hướng bằng phương pháp "Chèn điểm vuông góc"
 *(Xuất hiện ở: Đề 1 TL C1 · Đề 2 TL C2 · Đề 3 TL C3 · Đề 4 TL C3 · Đề 5 TL C2 · Đề 8 ĐS C1)*
 
@@ -137,7 +139,7 @@ tags:
 - Chèn $B$ và $A$ vào $\overrightarrow{CD}$: $\overrightarrow{CD} = \overrightarrow{CB} + \overrightarrow{BA} + \overrightarrow{AD}$.
 - Nhân vào: $\overrightarrow{AB}\cdot\overrightarrow{CD} = \overrightarrow{AB}\cdot\overrightarrow{CB} + \overrightarrow{AB}\cdot\overrightarrow{BA} + \overrightarrow{AB}\cdot\overrightarrow{AD} = 0 - AB^2 + 0 = -2^2 = -4$.
 
-![Hình 4 — Minh họa chèn điểm vuông góc trong hình thang vuông ABCD (Đề 3 TL Câu 3)](assets_vecto/05_hinh_thang_vuong_tich_vo_huong.svg)
+![Hình 5 — Dạng 3: Chèn điểm vuông góc trong hình thang vuông ABCD (Đề 3 TL Câu 3)](assets_vecto/05_hinh_thang_vuong_tich_vo_huong.svg)
 
 ---
 
@@ -154,6 +156,8 @@ tags:
       Chèn $M, N$ vào vế phải:
       $$\text{VP} = (\overrightarrow{AM} + \overrightarrow{MN} + \overrightarrow{NC}) + (\overrightarrow{BM} + \overrightarrow{MN} + \overrightarrow{ND}) = 2\overrightarrow{MN} + (\overrightarrow{AM}+\overrightarrow{BM}) + (\overrightarrow{NC}+\overrightarrow{ND}) = 2\overrightarrow{MN}$$
 - **Kỹ thuật C — Chuyển hết sang một vế chứng minh `VT − VP = 0`:** Dùng khi hai vế đều dài và khó nhìn hướng rút.
+
+![Hình 6 — Dạng 4: Chứng minh đẳng thức vectơ bằng chèn điểm và trung điểm M, N](assets_vecto/08_dang4_chung_minh_dang_thuc.svg)
 
 > **Tự luyện Dạng 4 (ngoài đề):**
 > 1. Cho hình bình hành $ABCD$, điểm $O$ bất kỳ. Chứng minh $\overrightarrow{OA} + \overrightarrow{OC} = \overrightarrow{OB} + \overrightarrow{OD}$.
@@ -172,6 +176,8 @@ tags:
 - $\overrightarrow{AE} = \overrightarrow{AD} + \overrightarrow{DE} = \overrightarrow{AD} + \frac{1}{3}\overrightarrow{DC} = \frac{1}{3}\overrightarrow{AB} + \overrightarrow{AD}$. *(Lưu ý đối chiếu hình gốc đề 8: nếu $3\overrightarrow{CE} = \overrightarrow{CD}$ thì $\overrightarrow{AE} = \overrightarrow{AB} + \frac{1}{3}\overrightarrow{AD}$ — khi làm bài chỉ cần viết đúng theo đề!)*
 - Với $4\overrightarrow{BF} = \overrightarrow{BD}$: $\overrightarrow{AF} = \overrightarrow{AB} + \frac{1}{4}(\overrightarrow{AD}-\overrightarrow{AB}) = \frac{3}{4}\overrightarrow{AB} + \frac{1}{4}\overrightarrow{AD}$.
 - So sánh tỉ số: $\frac{1}{3/4} = \frac{1/3}{1/4} = \frac{4}{3} \Rightarrow \overrightarrow{AE} = \frac{4}{3}\overrightarrow{AF} \Rightarrow$ **$A, E, F$ thẳng hàng và $k = \frac{4}{3}$.**
+
+![Hình 7 — Dạng 5: Chứng minh 3 điểm A, F, E thẳng hàng bằng cặp gốc AB, AD (Đề 8 TLN Câu 3)](assets_vecto/09_dang5_ba_diem_thang_hang.svg)
 
 > **Tự luyện Dạng 5 (ngoài đề):** Cho $\triangle ABC$, $I$ là trung điểm $AC$, $K$ thỏa $\overrightarrow{BK} = 2\overrightarrow{KC}$, $M$ là trung điểm $AB$... hoặc: Cho $\triangle ABC$, điểm $M$ thỏa $\overrightarrow{AM} = \frac{1}{3}\overrightarrow{AB}$, điểm $N$ thỏa $\overrightarrow{AN} = x\overrightarrow{AC}$. Gọi $G$ là trọng tâm $\triangle ABC$. Tìm $x$ để $M, G, N$ thẳng hàng.
 > *(Đáp án: $\overrightarrow{MG} = \frac{1}{3}\overrightarrow{AC}$, $\overrightarrow{MN} = x\overrightarrow{AC} - \frac{1}{3}\overrightarrow{AB}$ → kiểm tra $\overrightarrow{GM} = \overrightarrow{AM}-\overrightarrow{AG} = -\frac{1}{3}\overrightarrow{AC}$, $\overrightarrow{GN} = (x-\frac{1}{3})\overrightarrow{AC} - \frac{1}{3}\overrightarrow{AB}$ → không cùng phương với $M, G, N$ trừ khi $x$ có hệ số tương ứng — luôn làm theo đúng 3 bước: tách $\overrightarrow{MG}$ và $\overrightarrow{MN}$ theo $\overrightarrow{AB}, \overrightarrow{AC}$ rồi cho hai tỉ số bằng nhau!)*
@@ -192,13 +198,15 @@ tags:
 - Thay vào đẳng thức: $2\overrightarrow{MI} + 2\overrightarrow{MC} = \vec{0} \iff \overrightarrow{MI} + \overrightarrow{MC} = \vec{0}$.
 - **Kết luận:** $M$ là **trung điểm của đoạn thẳng $IC$** (với $I$ là trung điểm $AB$).
 
+![Hình 8 — Dạng 6: Xác định vị trí điểm M thỏa đẳng thức vectơ (2 bài mẫu)](assets_vecto/10_dang6_xac_dinh_diem_M.svg)
+
 > **Tự luyện Dạng 6 (ngoài đề):**
 > 1. Xác định điểm $N$ sao cho $\overrightarrow{NA} - 3\overrightarrow{NB} = \vec{0}$. *(Đáp án: $\overrightarrow{AN} = \frac{3}{2}\overrightarrow{AB}$ → $N$ nằm ngoài đoạn $AB$, về phía $B$, sao cho $AN = \frac{3}{2}AB$.)*
 > 2. Xác định điểm $P$ sao cho $\overrightarrow{PA} + \overrightarrow{PB} + \overrightarrow{PC} + \overrightarrow{PD} = \vec{0}$ (tứ giác $ABCD$). *(Đáp án: $P$ là trung điểm đoạn nối trung điểm $AB$ và trung điểm $CD$.)*
 
 ### Dạng 7: Tìm tập hợp điểm (Quỹ tích lớp 10 — câu phân loại ngoài đề)
 
-![Hình 5 — Hai dạng quỹ tích lớp 10 thường gặp: đường tròn tâm I và đường trung trực AB](assets_vecto/06_quy_tich_tap_hop_diem.svg)
+![Hình 9 — Dạng 7: Hai dạng quỹ tích lớp 10 thường gặp: đường tròn tâm I và đường trung trực AB](assets_vecto/06_quy_tich_tap_hop_diem.svg)
 | Phương trình độ dài thu gọn được | Tập hợp điểm $M$ (kết luận mẫu) |
 | :--- | :--- |
 | $\lvert \overrightarrow{MA} + \overrightarrow{MB} \rvert = k$ ($I$ trung điểm $AB$) | Rút thành $2MI = k \iff MI = \frac{k}{2}$ → **Đường tròn tâm $I$, bán kính $R = \frac{k}{2}$**. |
@@ -214,11 +222,13 @@ tags:
   - $\overrightarrow{MA}\cdot\overrightarrow{MB} = 0 \iff (1-x)(5-x) + 3\cdot 1 = 0 \iff x^2 - 6x + 8 = 0 \iff x = 2$ hoặc $x = 4$.
   - **Kết luận:** $M(2; 0)$ hoặc $M(4; 0)$.
 
+![Hình 10 — Dạng 8 (Oxy): Tìm M trên trục Ox sao cho MA vuông góc MB](assets_vecto/11_dang8_toa_do_vuong_goc_Ox.svg)
+
 ---
 
 ## 5. Checklist 6 Bẫy Sai Hay Gặp Nhất Trước Khi Nộp Bài
 
-![Hình 6 — Phân biệt góc đúng (chung gốc B) và bẫy sai ngược chiều (AB, BC) = 180° − B̂](assets_vecto/04_goc_hai_vecto_bay_sai.svg)
+![Hình 11 — Phân biệt góc đúng (chung gốc B) và bẫy sai ngược chiều (AB, BC) = 180° − B̂](assets_vecto/04_goc_hai_vecto_bay_sai.svg)
 
 1. **Quên đổi về chung gốc khi tính góc:** Góc $(\overrightarrow{AB}, \overrightarrow{BC})$ **KHÔNG** bằng $\widehat{B}$, mà bằng **`180° − B̂`**.
 2. **Ngược dấu quy tắc hiệu:** $\overrightarrow{OB} - \overrightarrow{OA} = \overrightarrow{AB}$ (**sau trừ trước**), rất nhiều bạn nhầm thành $\overrightarrow{BA}$.

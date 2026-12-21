@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 225" width="100%" font-family="Noto Sans, DejaVu Sans, sans-serif"><defs>
+  <marker id="arr-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+  </marker>
+  <marker id="arr-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+  </marker>
+  <marker id="arr-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+  </marker>
+  <marker id="arr-k" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+  </marker>
+  <style>
+    .ttl { font: 700 13px "Noto Sans", "DejaVu Sans", sans-serif; fill: #0f172a; }
+    .sub { font: 600 11px "Noto Sans", "DejaVu Sans", sans-serif; fill: #334155; }
+    .lbl { font: 700 12px "Noto Sans", "DejaVu Sans", sans-serif; fill: #0f172a; }
+    .lbl-b { font: 700 11.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #1d4ed8; }
+    .lbl-r { font: 700 11.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #dc2626; }
+    .lbl-g { font: 700 11.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #15803d; }
+    .sm { font: 500 10.2px "Noto Sans", "DejaVu Sans", sans-serif; fill: #475569; }
+    .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.2; rx: 8; }
+  </style>
+</defs><rect width="780" height="225" fill="#ffffff"/>
+  <!-- Left: Force balance -->
+  <rect class="panel" x="6" y="6" width="386" height="213"/>
+  <text class="ttl" x="199" y="28" text-anchor="middle">Đề 7 TL C2: Cân bằng 3 lực (F₁ = F₂ = 25 N, 60°)</text>
+  <text class="sub" x="199" y="45" text-anchor="middle">F₃&#x20D7; = −(F₁&#x20D7; + F₂&#x20D7;)   ⇒   F₃ = 25√3 N</text>
+  <!-- O=(196,130), F1=(+58, 0), F2=(+29, -50.2), sum=(+87, -50.2), F3=(-87, +50.2) -->
+  <line x1="254" y1="130" x2="283" y2="80" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="225" y1="80" x2="283" y2="80" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="196" y1="130" x2="254" y2="130" stroke="#1d4ed8" stroke-width="2.6" marker-end="url(#arr-b)"/>
+  <line x1="196" y1="130" x2="225" y2="80" stroke="#1d4ed8" stroke-width="2.6" marker-end="url(#arr-b)"/>
+  <line x1="196" y1="130" x2="283" y2="80" stroke="#15803d" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arr-g)"/>
+  <line x1="196" y1="130" x2="109" y2="180" stroke="#dc2626" stroke-width="3.0" marker-end="url(#arr-r)"/>
+  <path d="M 222 130 A 26 26 0 0 0 209 107" fill="none" stroke="#15803d" stroke-width="1.8"/>
+  <text class="lbl-g" x="225" y="114">60°</text>
+  <circle cx="196" cy="130" r="3.8" fill="#0f172a"/><text class="lbl" x="180" y="128">O</text>
+  <text class="lbl-b" x="260" y="135">F₁&#x20D7; (25 N)</text>
+  <text class="lbl-b" x="172" y="77">F₂&#x20D7; (25 N)</text>
+  <text class="lbl-g" x="288" y="83">F₁&#x20D7;+F₂&#x20D7;</text>
+  <text class="lbl-r" x="34" y="182">F₃&#x20D7; (25√3 N)</text>
+  <text class="sm" x="199" y="207" text-anchor="middle">Độ dài: F₃² = 25² + 25² + 2·25·25·cos60° = 1875</text>
+
+  <!-- Right: Đề 1 TLN C4 -->
+  <rect class="panel" x="406" y="6" width="368" height="213"/>
+  <text class="ttl" x="590" y="28" text-anchor="middle">Đề 1 TLN C4: Rút gọn bằng Trọng tâm G</text>
+  <text class="sub" x="590" y="45" text-anchor="middle">2GA&#x20D7; + GB&#x20D7; + GC&#x20D7; = GA&#x20D7;   (△ABC đều cạnh 10√3)</text>
+  <polygon points="590,66 490,174 690,174" fill="#eff6ff" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="590" y1="66" x2="590" y2="174" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <polyline points="590,164 600,164 600,174" fill="none" stroke="#15803d" stroke-width="1.6"/>
+  <!-- G = (590, 138) -->
+  <line x1="590" y1="138" x2="590" y2="66" stroke="#dc2626" stroke-width="3.0" marker-end="url(#arr-r)"/>
+  <circle cx="590" cy="66" r="3.5" fill="#0f172a"/><text class="lbl" x="585" y="59">A</text>
+  <circle cx="490" cy="174" r="3.5" fill="#0f172a"/><text class="lbl" x="475" y="180">B</text>
+  <circle cx="690" cy="174" r="3.5" fill="#0f172a"/><text class="lbl" x="696" y="180">C</text>
+  <circle cx="590" cy="138" r="4.0" fill="#dc2626"/><text class="lbl-r" x="598" y="142">G</text>
+  <text class="lbl-r" x="598" y="106">GA = (2/3)·15 = 10</text>
+  <text class="sm" x="590" y="194" text-anchor="middle">Đường cao h = (10√3 · √3)/2 = 15</text>
+  <text class="sm" x="590" y="208" text-anchor="middle">T = |GA&#x20D7;| = 10   ⇒   T³ = 1000</text>
+</svg>
