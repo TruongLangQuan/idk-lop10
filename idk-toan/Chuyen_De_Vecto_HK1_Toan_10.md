@@ -19,41 +19,41 @@ tags:
 
 ### A. Phần II — Trắc Nghiệm Đúng / Sai (Câu Vectơ)
 
-| Đề | Câu | Giả thiết chính | Dạng kỹ thuật cần dùng | Kết quả |
-| :---: | :---: | :--- | :--- | :--- |
-| **Đề 1** | Câu 2 | $AM$ trung tuyến $\triangle ABC$, $D$ trung điểm $AM$ | Hệ thức trung điểm + phân tích $\overrightarrow{AM}$ | a) Đ · b) S · c) Đ · d) Đ |
-| **Đề 2** | Câu 2 | $\triangle ABC$ đều cạnh $a$, $I$ trên $AB$ sao cho $IA = 2IB$ | Chia đoạn thẳng + quy tắc hiệu + độ dài tổng | a) S · b) S · c) Đ · d) Đ |
-| **Đề 3** | Câu 2 | $\triangle ABC$ vuông tại $A$, $BC=a$, $MB=3MC$ | Chia đoạn thẳng + phân tích $\overrightarrow{AM}$ + quy tắc HBH | a) S · b) Đ · c) S · d) Đ |
-| **Đề 4** | Câu 2 | Hình bình hành $ABCD$ tâm $O$ | Quy tắc HBH + hệ thức trọng tâm | a) Đ · b) S · c) Đ · d) S |
-| **Đề 5** | Câu 2 | Quan hệ chia đoạn + hình bình hành $ABCD$ | Hệ thức trung điểm + $\overrightarrow{AB}+\overrightarrow{AC}+\overrightarrow{AD}=2\overrightarrow{AC}$ | a) Đ · b) Đ · c) Đ · d) S |
-| **Đề 6** | Câu 2 | $M, N$ là trung điểm $AB, CD$ | Hệ thức trung điểm + $2\overrightarrow{MN}=\overrightarrow{AC}+\overrightarrow{BD}$ | a) Đ · b) Đ · c) S · d) Đ |
-| **Đề 7** | Câu 2 | $G$ trọng tâm $\triangle ABC$, $N$ trung điểm $AC$ | Tính chất trọng tâm + phân tích $\overrightarrow{BG}$ | a) Đ · b) S · c) S · d) S |
-| **Đề 8** | Câu 1 | Hình thang $ABCD$ vuông tại $A, B$; $AD=a, BC=3a, AB=2a$ | Tích vô hướng bằng cách chèn điểm vuông góc | a) S · b) S · c) S · d) Đ |
+| Đề | Câu | Giả thiết chính | Dạng kỹ thuật cần dùng |
+| :---: | :---: | :--- | :--- |
+| **Đề 1** | Câu 2 | $AM$ trung tuyến $\triangle ABC$, $D$ trung điểm $AM$ | Hệ thức trung điểm + phân tích $\overrightarrow{AM}$ |
+| **Đề 2** | Câu 2 | $\triangle ABC$ đều cạnh $a$, $I$ trên $AB$ sao cho $IA = 2IB$ | Chia đoạn thẳng + quy tắc hiệu + độ dài tổng |
+| **Đề 3** | Câu 2 | $\triangle ABC$ vuông tại $A$, $BC=a$, $MB=3MC$ | Chia đoạn thẳng + phân tích $\overrightarrow{AM}$ + quy tắc HBH |
+| **Đề 4** | Câu 2 | Hình bình hành $ABCD$ tâm $O$ | Quy tắc HBH + hệ thức trọng tâm |
+| **Đề 5** | Câu 2 | Quan hệ chia đoạn + hình bình hành $ABCD$ | Hệ thức trung điểm + $\overrightarrow{AB}+\overrightarrow{AC}+\overrightarrow{AD}=2\overrightarrow{AC}$ |
+| **Đề 6** | Câu 2 | $M, N$ là trung điểm $AB, CD$ | Hệ thức trung điểm + $2\overrightarrow{MN}=\overrightarrow{AC}+\overrightarrow{BD}$ |
+| **Đề 7** | Câu 2 | $G$ trọng tâm $\triangle ABC$, $N$ trung điểm $AC$ | Tính chất trọng tâm + phân tích $\overrightarrow{BG}$ |
+| **Đề 8** | Câu 1 | Hình thang $ABCD$ vuông tại $A, B$; $AD=a, BC=3a, AB=2a$ | Tích vô hướng bằng cách chèn điểm vuông góc |
 
 ### B. Phần III — Trắc Nghiệm Trả Lời Ngắn (Câu Vectơ)
 
-| Đề | Câu | Nội dung cốt lõi | Dạng bài | Đáp số |
-| :---: | :---: | :--- | :--- | :---: |
-| **Đề 1** | Câu 4 | Tính $T^3$ với $T = \lvert 2\overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC} \rvert$ ($\triangle ABC$ đều cạnh $10\sqrt{3}$) | Rút gọn bằng trọng tâm $G$ → độ dài | **`1000`** |
-| **Đề 2** | Câu 2 | Tính $\lvert \frac{1}{2}\overrightarrow{BC} - 2\overrightarrow{MN} \rvert$ ($MN$ đường trung bình) | Đổi về chung gốc + bình phương độ dài | **`1,73`** ($\sqrt{3}$) |
-| **Đề 3** | Câu 4 | Phân tích $\overrightarrow{AM} = a\overrightarrow{AB} + b\overrightarrow{AD}$, tính $a+b$ | Phân tích vectơ theo 2 cạnh HBH | **`1,5`** |
-| **Đề 4** | Câu 2 | Tìm $k$ sao cho $\overrightarrow{AA'}+\overrightarrow{BB'}+\overrightarrow{CC'} = k\overrightarrow{GG'}$ | Chèn điểm + trọng tâm hai tam giác | **`3`** |
-| **Đề 5** | Câu 4 | Phân tích $\overrightarrow{AM} = \frac{1}{4}\overrightarrow{AB} + \frac{3}{4}\overrightarrow{AC}$, tính $a+b$ | Chia đoạn thẳng theo gốc $A$ | **`1`** |
-| **Đề 6** | Câu 4 | Phân tích $\overrightarrow{AM} = \frac{1}{3}\overrightarrow{AB} + \frac{2}{3}\overrightarrow{AC}$, tính $a+b$ | Chia đoạn thẳng theo gốc $A$ | **`1`** |
-| **Đề 7** | Câu 3 | Phân tích $\overrightarrow{BI} = x\overrightarrow{BA} + y\overrightarrow{BC}$, tính $4x+2y$ | Trung điểm lồng nhau (2 bước) | **`2,5`** |
-| **Đề 8** | Câu 3 | Tìm $k$ sao cho $\overrightarrow{AE} = k\overrightarrow{AF}$ ($E, F$ chia cạnh) | **Chứng minh thẳng hàng / cùng phương** | **`4/3`** (`1,33`) |
+| Đề | Câu | Nội dung cốt lõi | Dạng bài |
+| :---: | :---: | :--- | :--- |
+| **Đề 1** | Câu 4 | Tính $T^3$ với $T = \lvert 2\overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC} \rvert$ ($\triangle ABC$ đều cạnh $10\sqrt{3}$) | Rút gọn bằng trọng tâm $G$ → độ dài |
+| **Đề 2** | Câu 2 | Tính $\lvert \frac{1}{2}\overrightarrow{BC} - 2\overrightarrow{MN} \rvert$ ($MN$ đường trung bình) | Đổi về chung gốc + bình phương độ dài |
+| **Đề 3** | Câu 4 | Phân tích $\overrightarrow{AM} = a\overrightarrow{AB} + b\overrightarrow{AD}$, tính $a+b$ | Phân tích vectơ theo 2 cạnh HBH |
+| **Đề 4** | Câu 2 | Tìm $k$ sao cho $\overrightarrow{AA'}+\overrightarrow{BB'}+\overrightarrow{CC'} = k\overrightarrow{GG'}$ | Chèn điểm + trọng tâm hai tam giác |
+| **Đề 5** | Câu 4 | Phân tích $\overrightarrow{AM} = \frac{1}{4}\overrightarrow{AB} + \frac{3}{4}\overrightarrow{AC}$, tính $a+b$ | Chia đoạn thẳng theo gốc $A$ |
+| **Đề 6** | Câu 4 | Phân tích $\overrightarrow{AM} = \frac{1}{3}\overrightarrow{AB} + \frac{2}{3}\overrightarrow{AC}$, tính $a+b$ | Chia đoạn thẳng theo gốc $A$ |
+| **Đề 7** | Câu 3 | Phân tích $\overrightarrow{BI} = x\overrightarrow{BA} + y\overrightarrow{BC}$, tính $4x+2y$ | Trung điểm lồng nhau (2 bước) |
+| **Đề 8** | Câu 3 | Tìm $k$ sao cho $\overrightarrow{AE} = k\overrightarrow{AF}$ ($E, F$ chia cạnh) | **Chứng minh thẳng hàng / cùng phương** |
 
 ### C. Phần IV — Tự Luận (Câu Vectơ)
 
-| Đề | Câu | Nội dung cốt lõi | Dạng bài | Đáp số |
-| :---: | :---: | :--- | :--- | :---: |
-| **Đề 1** | Câu 1 | Tính $\overrightarrow{AI}\cdot\overrightarrow{AM} + \overrightarrow{BI}\cdot\overrightarrow{BN}$ trên nửa đường tròn đường kính $AB=50$ | Tích vô hướng nhờ góc vuông nội tiếp | **`2500`** |
-| **Đề 2** | Câu 2 | Tính $\overrightarrow{BA}\cdot\overrightarrow{AM}$ ($AM$ trung tuyến) | Đưa về $\overrightarrow{AB}, \overrightarrow{AC}$ rồi nhân | **`-a²/2`** |
-| **Đề 3** | Câu 3 | Tính $\overrightarrow{AB}\cdot\overrightarrow{CD}$ trong hình thang vuông tại $A, B$ ($AB=2$) | Chèn điểm vuông góc $B, A$ | **`-4`** |
-| **Đề 4** | Câu 3 | Cho $\lvert 2\vec{a}-3\vec{b}\rvert = 3$, tìm $\cos(\vec{a},\vec{b})$ | Bình phương hai vế của độ dài | **`1/3`** |
-| **Đề 5** | Câu 2 | Tính $\overrightarrow{AO}\cdot\overrightarrow{BI}$ trong hình thoi cạnh 1, $\widehat{ABD}=60^\circ$ | Phân tích về 2 đường chéo vuông góc $AC, BD$ | **`1/2`** |
-| **Đề 7** | Câu 2 | Tìm lực $\overrightarrow{F_3}$ cân bằng với $\overrightarrow{F_1}, \overrightarrow{F_2}$ ($25\,\text{N}$, góc $60^\circ$) | Quy tắc hình bình hành + bình phương độ dài | **`25√3 N`** |
-| **Đề 8** | Câu 2 | Phân tích $\overrightarrow{AM}, \overrightarrow{BN}$ theo $\overrightarrow{AB}, \overrightarrow{AC}$ | Chèn gốc $A$ | $-\overrightarrow{AB}+\frac{2}{3}\overrightarrow{AC}$ |
+| Đề | Câu | Nội dung cốt lõi | Dạng bài |
+| :---: | :---: | :--- | :--- |
+| **Đề 1** | Câu 1 | Tính $\overrightarrow{AI}\cdot\overrightarrow{AM} + \overrightarrow{BI}\cdot\overrightarrow{BN}$ trên nửa đường tròn đường kính $AB=50$ | Tích vô hướng nhờ góc vuông nội tiếp |
+| **Đề 2** | Câu 2 | Tính $\overrightarrow{BA}\cdot\overrightarrow{AM}$ ($AM$ trung tuyến) | Đưa về $\overrightarrow{AB}, \overrightarrow{AC}$ rồi nhân |
+| **Đề 3** | Câu 3 | Tính $\overrightarrow{AB}\cdot\overrightarrow{CD}$ trong hình thang vuông tại $A, B$ ($AB=2$) | Chèn điểm vuông góc $B, A$ |
+| **Đề 4** | Câu 3 | Cho $\lvert 2\vec{a}-3\vec{b}\rvert = 3$, tìm $\cos(\vec{a},\vec{b})$ | Bình phương hai vế của độ dài |
+| **Đề 5** | Câu 2 | Tính $\overrightarrow{AO}\cdot\overrightarrow{BI}$ trong hình thoi cạnh 1, $\widehat{ABD}=60^\circ$ | Phân tích về 2 đường chéo vuông góc $AC, BD$ |
+| **Đề 7** | Câu 2 | Tìm lực $\overrightarrow{F_3}$ cân bằng với $\overrightarrow{F_1}, \overrightarrow{F_2}$ ($25\,\text{N}$, góc $60^\circ$) | Quy tắc hình bình hành + bình phương độ dài |
+| **Đề 8** | Câu 2 | Phân tích $\overrightarrow{AM}, \overrightarrow{BN}$ theo $\overrightarrow{AB}, \overrightarrow{AC}$ | Chèn gốc $A$ |
 
 *(Ghi chú: Đề 6 phần Tự luận không có câu Vectơ — chỉ có Thống kê & Hệ thức lượng.)*
 
@@ -161,8 +161,7 @@ tags:
 
 > **Tự luyện Dạng 4 (ngoài đề):**
 > 1. Cho hình bình hành $ABCD$, điểm $O$ bất kỳ. Chứng minh $\overrightarrow{OA} + \overrightarrow{OC} = \overrightarrow{OB} + \overrightarrow{OD}$.
->    *(Gợi ý đáp án: Gọi $I$ là tâm hình bình hành → cả hai vế đều bằng $2\overrightarrow{OI}$.)*
-> 2. Cho $\triangle ABC$ và $\triangle A'B'C'$ có trọng tâm $G, G'$. Chứng minh $\overrightarrow{AA'} + \overrightarrow{BB'} + \overrightarrow{CC'} = 3\overrightarrow{GG'}$. *(Đây chính là Đề 4 TLN C2! Chèn $G$ và $G'$ vào từng vectơ.)*
+> 2. Cho $\triangle ABC$ và $\triangle A'B'C'$ có trọng tâm $G, G'$. Chứng minh $\overrightarrow{AA'} + \overrightarrow{BB'} + \overrightarrow{CC'} = 3\overrightarrow{GG'}$.
 
 ### Dạng 5: Chứng minh 3 điểm thẳng hàng / 2 đường thẳng song song
 **Quy tắc 3 bước (KHÔNG bao giờ bí ý):**
@@ -179,8 +178,7 @@ tags:
 
 ![Hình 7 — Dạng 5: Chứng minh 3 điểm A, F, E thẳng hàng bằng cặp gốc AB, AD (Đề 8 TLN Câu 3)](assets_vecto/09_dang5_ba_diem_thang_hang.svg)
 
-> **Tự luyện Dạng 5 (ngoài đề):** Cho $\triangle ABC$, $I$ là trung điểm $AC$, $K$ thỏa $\overrightarrow{BK} = 2\overrightarrow{KC}$, $M$ là trung điểm $AB$... hoặc: Cho $\triangle ABC$, điểm $M$ thỏa $\overrightarrow{AM} = \frac{1}{3}\overrightarrow{AB}$, điểm $N$ thỏa $\overrightarrow{AN} = x\overrightarrow{AC}$. Gọi $G$ là trọng tâm $\triangle ABC$. Tìm $x$ để $M, G, N$ thẳng hàng.
-> *(Đáp án: $\overrightarrow{MG} = \frac{1}{3}\overrightarrow{AC}$, $\overrightarrow{MN} = x\overrightarrow{AC} - \frac{1}{3}\overrightarrow{AB}$ → kiểm tra $\overrightarrow{GM} = \overrightarrow{AM}-\overrightarrow{AG} = -\frac{1}{3}\overrightarrow{AC}$, $\overrightarrow{GN} = (x-\frac{1}{3})\overrightarrow{AC} - \frac{1}{3}\overrightarrow{AB}$ → không cùng phương với $M, G, N$ trừ khi $x$ có hệ số tương ứng — luôn làm theo đúng 3 bước: tách $\overrightarrow{MG}$ và $\overrightarrow{MN}$ theo $\overrightarrow{AB}, \overrightarrow{AC}$ rồi cho hai tỉ số bằng nhau!)*
+> **Tự luyện Dạng 5 (ngoài đề):** Cho $\triangle ABC$, điểm $M$ thỏa $\overrightarrow{AM} = \frac{1}{3}\overrightarrow{AB}$, điểm $N$ thỏa $\overrightarrow{AN} = x\overrightarrow{AC}$. Gọi $G$ là trọng tâm $\triangle ABC$. Tìm $x$ để $M, G, N$ thẳng hàng (làm theo đúng 3 bước: phân tích $\overrightarrow{GM}$ và $\overrightarrow{GN}$ theo $\overrightarrow{AB}, \overrightarrow{AC}$, rồi so sánh tỉ số).
 
 ### Dạng 6: Xác định vị trí điểm $M$ thỏa đẳng thức vectơ (Cực hay gặp Tự luận!)
 **Quy tắc 3 bước "Dồn $M$ về 1 góc":**
@@ -201,8 +199,8 @@ tags:
 ![Hình 8 — Dạng 6: Xác định vị trí điểm M thỏa đẳng thức vectơ (2 bài mẫu)](assets_vecto/10_dang6_xac_dinh_diem_M.svg)
 
 > **Tự luyện Dạng 6 (ngoài đề):**
-> 1. Xác định điểm $N$ sao cho $\overrightarrow{NA} - 3\overrightarrow{NB} = \vec{0}$. *(Đáp án: $\overrightarrow{AN} = \frac{3}{2}\overrightarrow{AB}$ → $N$ nằm ngoài đoạn $AB$, về phía $B$, sao cho $AN = \frac{3}{2}AB$.)*
-> 2. Xác định điểm $P$ sao cho $\overrightarrow{PA} + \overrightarrow{PB} + \overrightarrow{PC} + \overrightarrow{PD} = \vec{0}$ (tứ giác $ABCD$). *(Đáp án: $P$ là trung điểm đoạn nối trung điểm $AB$ và trung điểm $CD$.)*
+> 1. Xác định điểm $N$ sao cho $\overrightarrow{NA} - 3\overrightarrow{NB} = \vec{0}$.
+> 2. Xác định điểm $P$ sao cho $\overrightarrow{PA} + \overrightarrow{PB} + \overrightarrow{PC} + \overrightarrow{PD} = \vec{0}$ (tứ giác $ABCD$).
 
 ### Dạng 7: Tìm tập hợp điểm (Quỹ tích lớp 10 — câu phân loại ngoài đề)
 
