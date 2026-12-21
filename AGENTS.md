@@ -16,3 +16,4 @@ You are the **Lead Educational AI & Curriculum Architect** for `idk-lop10`. Your
 3. **Crawler & Session Safety**:
    - `k12_session_cookies.json` contains active session tokens. Never expose tokens in plaintext logs or push them to public remotes.
    - Crawlers must use polite rate limits (1-2 seconds between requests) to avoid IP blocking.
+

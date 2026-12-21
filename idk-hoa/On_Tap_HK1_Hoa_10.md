@@ -310,12 +310,11 @@
 
 #### Dạng 7: Bài tập tổng số hạt ($p, n, e$) trong nguyên tử / ion
 - **Cách giải dễ nhớ (Toán cấp 2 — Lập hệ 2 ẩn / Tổng – Hiệu):**
-  1. Vì $p = e = Z$ nên đặt ẩn là **$Z$** (số $p$) và **$N$** (số $n$).
-  2. Viết 2 phương trình từ đề bài rồi **bấm máy giải hệ 2 ẩn** (`MENU 9 1 2`), hoặc nhẩm theo **Tổng – Hiệu cấp 2**:
-     $$\begin{cases} 2Z + N = \text{Tổng số hạt } (S) \\ 2Z - N = \text{Hiệu (mang điện − không mang điện)} \end{cases} \Rightarrow \begin{cases} 2Z = \frac{\text{Tổng} + \text{Hiệu}}{2} \Rightarrow Z = \frac{2Z}{2} \\ N = \frac{\text{Tổng} - \text{Hiệu}}{2} \end{cases}$$
-  3. **Khi đề CHỈ cho tổng số hạt $S$** (không cho thêm dữ kiện, $Z \le 82$):
-     $$\frac{S}{3{,}5} \le Z \le \frac{S}{3}$$
-     - **Mẹo bấm máy lớp 10:** Lấy $S : 3{,}5$ và $S : 3$, chọn số nguyên $Z$ nằm giữa (với $S < 60$, thường $Z$ chính là **phần nguyên của $S : 3$**). Sau đó tính $N = S - 2Z$ và $A = Z + N$ để kiểm tra.
+  1. Vì $p = e = Z$ nên đặt 2 ẩn là **$Z$** (số $p$) và **$N$** (số $n$). Tổng số hạt luôn là $2Z + N = S$.
+  2. Viết 2 phương trình từ đề bài rồi **bấm máy giải hệ 2 ẩn** (`MENU 9 1 2`), hoặc dùng **Tổng – Hiệu cấp 2**:
+     $$\text{Số hạt mang điện } (2Z) = \frac{\text{Tổng} + \text{Hiệu}}{2} \;\Rightarrow\; Z = \frac{2Z}{2} \qquad ; \qquad N = S - 2Z$$
+  3. **Khi đề CHỈ cho tổng số hạt $S$** (với nguyên tử bền $Z \le 82$):
+     $$\frac{S}{3{,}5} \le Z \le \frac{S}{3} \qquad \text{(Mẹo nhanh khi } Z \le 20\text{: lấy } Z \approx \text{phần nguyên của } \frac{S}{3}\text{, rồi } N = S - 2Z\text{)}$$
 
 #### Dạng 8: Bài tập Đồng vị & Nguyên tử khối trung bình ($\overline{A}$)
 - **Cách giải dễ nhớ:**
@@ -343,10 +342,10 @@
   2. **Ưu tiên 2 — Cùng hóa trị thì ion càng nhỏ $\Rightarrow$ hút càng chặt:** VD: $\text{NaF} > \text{NaCl} > \text{NaBr} > \text{NaI}$ (vì bán kính $\text{F}^- < \text{Cl}^- < \text{Br}^- < \text{I}^-$).
 
 #### Dạng 11: Năng lượng liên kết ($E_b$) & Tính biến thiên enthalpy $\Delta_r H^\circ_{298}$
-- **Cách giải 2 bước (Mẹo nhớ: "Đứt trước TRỪ Tạo sau"):**
+- **Cách giải 2 bước (Mẹo nhớ cấp 2–lớp 10: "Trước TRỪ Sau"):**
   1. Cân bằng phương trình và đếm đúng **số lượng từng loại liên kết** ở chất đầu (trước phản ứng) và sản phẩm (sau phản ứng).
   2. Áp dụng công thức:
-     $$\Delta_r H^\circ_{298} = \sum E_b(\text{chất đầu}) - \sum E_b(\text{sản phẩm})$$
+     $$\Delta_r H^\circ_{298} = \text{Tổng } E_b(\text{trước phản ứng}) - \text{Tổng } E_b(\text{sau phản ứng})$$
   - Kết quả **âm ($< 0$)**: phản ứng **tỏa nhiệt**; **dương ($> 0$)**: **thu nhiệt**. Liên kết có $E_b$ càng lớn càng **bền** (khó bị bẻ gãy).
 
 #### Dạng 12: Ngoại lệ Quy tắc Octet & Liên kết cho – nhận
@@ -362,17 +361,17 @@
   2. **"Có bao nhiêu nguyên tố có phân lớp ngoài cùng là $4s^1$?":** Có **3 nguyên tố**: $\text{K } ([\text{Ar}]4s^1)$, $\text{Cr } ([\text{Ar}]3d^5 4s^1)$, $\text{Cu } ([\text{Ar}]3d^{10} 4s^1)$.
   3. **"Có tối đa số $e$ ở lớp M, có $5e$ ở lớp N":** Lớp M ($n=3$) tối đa là **$18e$** ($3s^2 3p^6 3d^{10}$), lớp N có $4s^2 4p^3 \Rightarrow Z = 10 + 18 + 5 = \mathbf{33}$ ($\text{As}$).
   4. **Tổng số $e$ trên các phân lớp $p$ bằng $k$:** Lần lượt lấp $2p^6$ ($6e$) rồi $3p^{k-6}$ ($Z=14$ nếu $k=8$; $Z=17$ nếu $k=11$), hoặc nếu $k=17$ thì lấp $2p^6, 3p^6, 4p^5$ ($Z=35$).
-  5. **Hiệu tổng số $e$ trên phân lớp $p$ và $s$ ($\sum e_p - \sum e_s = k$):** Đặt cấu hình theo số lớp đề cho rồi tính $\sum e_s$ trước $\Rightarrow \sum e_p = \sum e_s + k$ *(VD: 2 lớp $e$, $\sum e_p - \sum e_s = 1 \Rightarrow 1s^2 2s^2 2p^x$ có $\sum e_s = 4 \Rightarrow \sum e_p = 5 \Rightarrow Z = 9$, $\text{F}$)*.
+  5. **Hiệu tổng số $e$ trên phân lớp $p$ và $s$ ($\text{Tổng } e_p - \text{Tổng } e_s = k$):** Đặt cấu hình theo số lớp đề cho rồi tính $\text{Tổng } e_s$ trước $\Rightarrow \text{Tổng } e_p = \text{Tổng } e_s + k$ *(VD: 2 lớp $e$, $\text{Tổng } e_p - \text{Tổng } e_s = 1 \Rightarrow 1s^2 2s^2 2p^x$ có $\text{Tổng } e_s = 4 \Rightarrow \text{Tổng } e_p = 5 \Rightarrow Z = 9$, $\text{F}$)*.
 
 #### Dạng 14: Bài toán tính toán cấp 2 – lớp 10 (`%m` Oxide/Hydride, Tỉ khối hơi, $n, C\%, C_M, V_{\text{khí}}$ ĐKC & Ion đa nguyên tử)
-- **1. Bộ công thức tính toán cơ bản cấp 2 – lớp 10 (phải thuộc lòng):**
-  - **Số mol ($n$):** $n = \dfrac{m}{M} \;\; ; \;\; n_{\text{khí (đkc)}} = \dfrac{V}{24{,}79}$ *(tuyệt đối **không** dùng $22{,}4$)* $\;\; ; \;\; n = C_M \cdot V_{\text{dd (L)}}$.
-  - **Nồng độ dung dịch:** $C\% = \dfrac{m_{\text{ct}}}{m_{\text{dd}}} \times 100\% \;\; ; \;\; C_M = \dfrac{n}{V_{\text{dd (L)}}}$ với $m_{\text{dd sau}} = \sum m_{\text{chất đầu}} - m_{\downarrow} - m_{\uparrow}$.
+- **1. Bộ công thức tính toán cơ bản cấp 2 – lớp 10 (thuộc lòng):**
+  - **Số mol ($n$):** $n = \dfrac{m}{M}$ · $n_{\text{khí (đkc)}} = \dfrac{V}{24{,}79}$ *(không dùng $22{,}4$)* · $n = C_M \cdot V_{\text{dd (L)}}$.
+  - **Nồng độ dung dịch:** $C\% = \dfrac{m_{\text{ct}}}{m_{\text{dd}}} \times 100\%$ · $C_M = \dfrac{n}{V_{\text{dd (L)}}}$ *(với $m_{\text{dd sau}} = \text{Tổng } m_{\text{đầu}} - m_{\downarrow} - m_{\uparrow}$)*.
   - **Tỉ khối hơi:** $d_{A/B} = \dfrac{M_A}{M_B} \Rightarrow M_A = M_B \cdot d_{A/B}$ *(với $\text{H}_2$: $M_A = 2 \cdot d_{A/\text{H}_2}$; với không khí: $M_A = 29 \cdot d_{A/\text{kk}}$)*.
-- **2. Tìm nguyên tố từ `%m` trong Oxide ($\text{R}_2\text{O}_n$) hoặc Hydride ($\text{RH}_{8-n}$) — Cách lập tỉ lệ cấp 2 (không cần nhớ công thức dài):**
-  - Biết $\%m_{\text{O}} \Rightarrow \%m_R = 100\% - \%m_{\text{O}}$, lập tỉ lệ khối lượng:
+- **2. Tìm nguyên tố từ `%m` trong Oxide ($\text{R}_2\text{O}_n$) hoặc Hydride ($\text{RH}_{8-n}$) — Quy tắc tỉ lệ thuận cấp 2:**
+  - Biết $\%m_{\text{O}} \Rightarrow \%m_R = 100\% - \%m_{\text{O}}$, lập tỉ lệ *khối lượng / phần trăm*:
     $$\frac{2M_R}{\%m_R} = \frac{16n}{\%m_{\text{O}}} \qquad \text{(với hydride } \text{RH}_{8-n}\text{: } \frac{M_R}{\%m_R} = \frac{8-n}{\%m_{\text{H}}}\text{)}$$
-  - Rút $M_R$ theo $n$ rồi thay hóa trị $n$ (hoặc bấm `SHIFT SOLVE`), tra BTH ra nguyên tố *(VD: $d_{\text{RO}_3/\text{H}_2} = 40 \Rightarrow M_{\text{RO}_3} = 2 \times 40 = 80 \Rightarrow M_R = 80 - 48 = 32 \Rightarrow \text{S}$)*.
+  - Rút $M_R$ theo $n$ rồi thử hóa trị $n = 1, 2, 3\dots$, tra BTH ra nguyên tố *(VD: $d_{\text{RO}_3/\text{H}_2} = 40 \Rightarrow M_{\text{RO}_3} = 2 \times 40 = 80 \Rightarrow M_R = 80 - 48 = 32 \Rightarrow \text{S}$)*.
 - **3. Bài toán hỗn hợp kim loại (như $\text{Al, Na, Mg, Zn}$) tác dụng với acid loãng ($\text{HCl}, \text{H}_2\text{SO}_4$ loãng):**
   - **Bước 1:** Tính $n_{\text{H}_2} = \dfrac{V_{\text{H}_2}}{24{,}79}$.
   - **Bước 2:** Viết phương trình hóa học theo **hóa trị cấp 2** (VD: $2\text{Na} + 2\text{HCl} \rightarrow 2\text{NaCl} + \text{H}_2$; $2\text{Al} + 6\text{HCl} \rightarrow 2\text{AlCl}_3 + 3\text{H}_2$), đặt số mol từng kim loại là $x, y$.
