@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 215" width="100%" font-family="Noto Sans, DejaVu Sans, sans-serif"><defs>
+  <marker id="arr-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+  </marker>
+  <marker id="arr-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+  </marker>
+  <marker id="arr-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+  </marker>
+  <style>
+    .ttl { font: 700 13px "Noto Sans", "DejaVu Sans", sans-serif; fill: #0f172a; }
+    .sub { font: 600 11.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #334155; }
+    .lbl { font: 700 12.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #0f172a; }
+    .lbl-b { font: 700 12px "Noto Sans", "DejaVu Sans", sans-serif; fill: #1d4ed8; }
+    .lbl-r { font: 700 12px "Noto Sans", "DejaVu Sans", sans-serif; fill: #dc2626; }
+    .lbl-g { font: 700 11.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #15803d; }
+    .sm { font: 500 10.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #475569; }
+    .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.2; rx: 8; }
+  </style>
+</defs><rect width="780" height="215" fill="#ffffff"/>
+  <!-- Panel 1: MB = 3MC -->
+  <rect class="panel" x="6" y="6" width="356" height="203"/>
+  <text class="ttl" x="184" y="28" text-anchor="middle">Chia đoạn thẳng: MB = 3MC</text>
+  <text class="sub" x="184" y="46" text-anchor="middle">AM&#x20D7; = (1/4)AB&#x20D7; + (3/4)AC&#x20D7;   (kiểm tra: 1/4 + 3/4 = 1)</text>
+  <line x1="126" y1="68" x2="54" y2="162" stroke="#1d4ed8" stroke-width="2.4" marker-end="url(#arr-b)"/>
+  <line x1="126" y1="68" x2="314" y2="162" stroke="#1d4ed8" stroke-width="2.4" marker-end="url(#arr-b)"/>
+  <line x1="54" y1="162" x2="314" y2="162" stroke="#0f172a" stroke-width="2.0"/>
+  <!-- 4 equal divisions on BC: x = 54, 119, 184, 249, 314 -->
+  <line x1="119" y1="156" x2="119" y2="168" stroke="#64748b" stroke-width="1.6"/>
+  <line x1="184" y1="156" x2="184" y2="168" stroke="#64748b" stroke-width="1.6"/>
+  <line x1="249" y1="156" x2="249" y2="168" stroke="#dc2626" stroke-width="2.4"/>
+  <line x1="126" y1="68" x2="249" y2="162" stroke="#dc2626" stroke-width="2.8" marker-end="url(#arr-r)"/>
+  <circle cx="126" cy="68" r="3.6" fill="#0f172a"/><text class="lbl" x="122" y="59">A</text>
+  <circle cx="54" cy="162" r="3.6" fill="#0f172a"/><text class="lbl" x="39" y="170">B</text>
+  <circle cx="314" cy="162" r="3.6" fill="#0f172a"/><text class="lbl" x="321" y="170">C</text>
+  <circle cx="249" cy="162" r="4.0" fill="#dc2626"/><text class="lbl-r" x="244" y="180">M</text>
+  <text class="sm" x="150" y="179" text-anchor="middle">3 phần (BM = 3/4 BC)</text>
+  <text class="sm" x="282" y="179" text-anchor="middle">1 phần</text>
+  <text class="sm" x="184" y="198" text-anchor="middle">BC chia 4 phần bằng nhau → BM&#x20D7; = (3/4)BC&#x20D7;</text>
+
+  <!-- Panel 2: Position of M by sign of k -->
+  <rect class="panel" x="378" y="6" width="396" height="203"/>
+  <text class="ttl" x="576" y="28" text-anchor="middle">Vị trí điểm M theo hệ số k: AM&#x20D7; = k · AB&#x20D7;</text>
+  <line x1="406" y1="108" x2="748" y2="108" stroke="#94a3b8" stroke-width="2.2"/>
+  <!-- Shaded regions -->
+  <rect x="406" y="99" width="108" height="18" fill="#fef3c7" rx="4"/>
+  <rect x="514" y="99" width="120" height="18" fill="#dcfce7" rx="4"/>
+  <rect x="634" y="99" width="114" height="18" fill="#fee2e2" rx="4"/>
+  <line x1="514" y1="108" x2="634" y2="108" stroke="#1d4ed8" stroke-width="3.2" marker-end="url(#arr-b)"/>
+  <circle cx="514" cy="108" r="4.6" fill="#0f172a"/><text class="lbl" x="509" y="92">A</text>
+  <circle cx="634" cy="108" r="4.6" fill="#0f172a"/><text class="lbl" x="629" y="92">B</text>
+  <!-- Sample M points -->
+  <circle cx="456" cy="108" r="4.2" fill="#b45309"/><text class="lbl" x="444" y="136" fill="#b45309">k &lt; 0</text>
+  <text class="sm" x="460" y="154" text-anchor="middle">Ngoài đoạn,</text>
+  <text class="sm" x="460" y="168" text-anchor="middle">về phía A</text>
+  <circle cx="586" cy="108" r="4.2" fill="#15803d"/><text class="lbl-g" x="550" y="136">0 &lt; k &lt; 1</text>
+  <text class="sm" x="574" y="154" text-anchor="middle">Nằm TRONG</text>
+  <text class="sm" x="574" y="168" text-anchor="middle">đoạn AB</text>
+  <circle cx="694" cy="108" r="4.2" fill="#dc2626"/><text class="lbl-r" x="676" y="136">k &gt; 1</text>
+  <text class="sm" x="692" y="154" text-anchor="middle">Ngoài đoạn,</text>
+  <text class="sm" x="692" y="168" text-anchor="middle">về phía B</text>
+  <text class="sm" x="576" y="198" text-anchor="middle">Ví dụ: AM&#x20D7; = (3/5)AB&#x20D7; → M nằm trong AB, cách A bằng 3/5 AB</text>
+</svg>

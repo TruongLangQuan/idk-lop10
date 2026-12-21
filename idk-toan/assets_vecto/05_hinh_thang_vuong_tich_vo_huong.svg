@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 215" width="100%" font-family="Noto Sans, DejaVu Sans, sans-serif"><defs>
+  <marker id="arr-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+  </marker>
+  <marker id="arr-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+  </marker>
+  <marker id="arr-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+  </marker>
+  <style>
+    .ttl { font: 700 13px "Noto Sans", "DejaVu Sans", sans-serif; fill: #0f172a; }
+    .sub { font: 600 11.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #334155; }
+    .lbl { font: 700 12.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #0f172a; }
+    .lbl-b { font: 700 12px "Noto Sans", "DejaVu Sans", sans-serif; fill: #1d4ed8; }
+    .lbl-r { font: 700 12px "Noto Sans", "DejaVu Sans", sans-serif; fill: #dc2626; }
+    .lbl-g { font: 700 11.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #15803d; }
+    .sm { font: 500 10.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #475569; }
+    .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.2; rx: 8; }
+  </style>
+</defs><rect width="720" height="215" fill="#ffffff"/>
+  <rect class="panel" x="6" y="6" width="708" height="203"/>
+  <text class="ttl" x="360" y="28" text-anchor="middle">Phương pháp "Chèn điểm vuông góc" — Đề 3 TL Câu 3 (AB = 2)</text>
+  <!-- Trapezoid A(100,174), B(100,72), C(310,72), D(210,174) -->
+  <polygon points="100,174 100,72 310,72 210,174" fill="#eff6ff" stroke="#0f172a" stroke-width="1.6"/>
+  <!-- Right angle marks -->
+  <polyline points="100,160 114,160 114,174" fill="none" stroke="#15803d" stroke-width="2"/>
+  <polyline points="100,86 114,86 114,72" fill="none" stroke="#15803d" stroke-width="2"/>
+  <!-- Vectors -->
+  <line x1="100" y1="174" x2="100" y2="72" stroke="#1d4ed8" stroke-width="3.2" marker-end="url(#arr-b)"/>
+  <line x1="310" y1="72" x2="210" y2="174" stroke="#dc2626" stroke-width="3.0" marker-end="url(#arr-r)"/>
+  <line x1="310" y1="72" x2="100" y2="72" stroke="#15803d" stroke-width="2.2" marker-end="url(#arr-g)"/>
+  <line x1="100" y1="174" x2="210" y2="174" stroke="#15803d" stroke-width="2.2" marker-end="url(#arr-g)"/>
+  <circle cx="100" cy="174" r="3.8" fill="#0f172a"/><text class="lbl" x="82" y="182">A</text>
+  <circle cx="100" cy="72" r="3.8" fill="#0f172a"/><text class="lbl" x="82" y="70">B</text>
+  <circle cx="310" cy="72" r="3.8" fill="#0f172a"/><text class="lbl" x="318" y="74">C</text>
+  <circle cx="210" cy="174" r="3.8" fill="#0f172a"/><text class="lbl" x="214" y="188">D</text>
+  <text class="lbl-b" x="50" y="128">AB&#x20D7;=2</text>
+  <text class="lbl-g" x="194" y="62">CB&#x20D7; ⊥ AB&#x20D7;</text>
+  <text class="lbl-g" x="130" y="192">AD&#x20D7; ⊥ AB&#x20D7;</text>
+  <text class="lbl-r" x="272" y="132">CD&#x20D7;</text>
+
+  <!-- Step box on right -->
+  <rect x="372" y="54" width="322" height="136" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text class="lbl" x="390" y="78">Tách CD&#x20D7; theo đường vuông góc:</text>
+  <text class="lbl-r" x="390" y="102">CD&#x20D7; = CB&#x20D7; + BA&#x20D7; + AD&#x20D7;</text>
+  <text class="sm" x="390" y="128">• AB&#x20D7; · CB&#x20D7; = 0   (vì AB ⊥ CB)</text>
+  <text class="sm" x="390" y="146">• AB&#x20D7; · AD&#x20D7; = 0   (vì AB ⊥ AD)</text>
+  <text class="lbl-b" x="390" y="172">⇒ AB&#x20D7; · CD&#x20D7; = AB&#x20D7; · BA&#x20D7; = −AB² = −4</text>
+</svg>

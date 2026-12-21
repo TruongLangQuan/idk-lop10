@@ -80,6 +80,10 @@ tags:
 
 ### Sơ đồ tư duy chọn cách giải trong 10 giây
 
+![Hình 1 — Ba quy tắc vectơ cơ bản: 3 điểm, hiệu (sau trừ trước), và hình bình hành](assets_vecto/01_quy_tac_co_ban.svg)
+
+![Hình 2 — Hệ thức trung điểm I của AB và trọng tâm G của tam giác ABC](assets_vecto/02_trung_diem_trong_tam.svg)
+
 | Đề bài yêu cầu gì? | Làm ngay bước 1 này! |
 | :--- | :--- |
 | **Chứng minh đẳng thức vectơ** (`VT = VP`) | Chèn điểm để biến **vế phức tạp → vế đơn giản**; gặp tổng $2$ điểm → thay bằng $2\overrightarrow{MI}$ (trung điểm); gặp tổng $3$ điểm → thay bằng $3\overrightarrow{MG}$ (trọng tâm). |
@@ -109,6 +113,8 @@ tags:
 
 > **Mẹo kiểm tra nhanh (mẹo điểm thuộc đường thẳng $BC$):** Nếu $M$ nằm trên đường thẳng $BC$ và $\overrightarrow{AM} = a\overrightarrow{AB} + b\overrightarrow{AC}$ thì **luôn có $a + b = 1$!** (Thử lại: $\frac{1}{4} + \frac{3}{4} = 1$, đúng!)
 
+![Hình 3 — Chia đoạn thẳng MB = 3MC và quy tắc xác định vị trí điểm M theo hệ số k](assets_vecto/03_chia_doan_thang.svg)
+
 ### Dạng 2: Tính độ dài tổng / hiệu vectơ & Bài toán cân bằng lực
 *(Xuất hiện ở: Đề 1 TLN C4 · Đề 2 TLN C2 · Đề 7 TL C2)*
 
@@ -130,6 +136,8 @@ tags:
 - Nhận xét: $AB \perp AD$ và $AB \perp CB$ nên $\overrightarrow{AB}\cdot\overrightarrow{AD} = 0$ và $\overrightarrow{AB}\cdot\overrightarrow{CB} = 0$.
 - Chèn $B$ và $A$ vào $\overrightarrow{CD}$: $\overrightarrow{CD} = \overrightarrow{CB} + \overrightarrow{BA} + \overrightarrow{AD}$.
 - Nhân vào: $\overrightarrow{AB}\cdot\overrightarrow{CD} = \overrightarrow{AB}\cdot\overrightarrow{CB} + \overrightarrow{AB}\cdot\overrightarrow{BA} + \overrightarrow{AB}\cdot\overrightarrow{AD} = 0 - AB^2 + 0 = -2^2 = -4$.
+
+![Hình 4 — Minh họa chèn điểm vuông góc trong hình thang vuông ABCD (Đề 3 TL Câu 3)](assets_vecto/05_hinh_thang_vuong_tich_vo_huong.svg)
 
 ---
 
@@ -189,6 +197,8 @@ tags:
 > 2. Xác định điểm $P$ sao cho $\overrightarrow{PA} + \overrightarrow{PB} + \overrightarrow{PC} + \overrightarrow{PD} = \vec{0}$ (tứ giác $ABCD$). *(Đáp án: $P$ là trung điểm đoạn nối trung điểm $AB$ và trung điểm $CD$.)*
 
 ### Dạng 7: Tìm tập hợp điểm (Quỹ tích lớp 10 — câu phân loại ngoài đề)
+
+![Hình 5 — Hai dạng quỹ tích lớp 10 thường gặp: đường tròn tâm I và đường trung trực AB](assets_vecto/06_quy_tich_tap_hop_diem.svg)
 | Phương trình độ dài thu gọn được | Tập hợp điểm $M$ (kết luận mẫu) |
 | :--- | :--- |
 | $\lvert \overrightarrow{MA} + \overrightarrow{MB} \rvert = k$ ($I$ trung điểm $AB$) | Rút thành $2MI = k \iff MI = \frac{k}{2}$ → **Đường tròn tâm $I$, bán kính $R = \frac{k}{2}$**. |
@@ -207,6 +217,8 @@ tags:
 ---
 
 ## 5. Checklist 6 Bẫy Sai Hay Gặp Nhất Trước Khi Nộp Bài
+
+![Hình 6 — Phân biệt góc đúng (chung gốc B) và bẫy sai ngược chiều (AB, BC) = 180° − B̂](assets_vecto/04_goc_hai_vecto_bay_sai.svg)
 
 1. **Quên đổi về chung gốc khi tính góc:** Góc $(\overrightarrow{AB}, \overrightarrow{BC})$ **KHÔNG** bằng $\widehat{B}$, mà bằng **`180° − B̂`**.
 2. **Ngược dấu quy tắc hiệu:** $\overrightarrow{OB} - \overrightarrow{OA} = \overrightarrow{AB}$ (**sau trừ trước**), rất nhiều bạn nhầm thành $\overrightarrow{BA}$.

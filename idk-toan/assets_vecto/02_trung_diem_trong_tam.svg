@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 225" width="100%" font-family="Noto Sans, DejaVu Sans, sans-serif"><defs>
+  <marker id="arr-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+  </marker>
+  <marker id="arr-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+  </marker>
+  <marker id="arr-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+  </marker>
+  <style>
+    .ttl { font: 700 13px "Noto Sans", "DejaVu Sans", sans-serif; fill: #0f172a; }
+    .sub { font: 600 11.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #334155; }
+    .lbl { font: 700 12.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #0f172a; }
+    .lbl-b { font: 700 12px "Noto Sans", "DejaVu Sans", sans-serif; fill: #1d4ed8; }
+    .lbl-r { font: 700 12px "Noto Sans", "DejaVu Sans", sans-serif; fill: #dc2626; }
+    .lbl-g { font: 700 11.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #15803d; }
+    .sm { font: 500 10.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #475569; }
+    .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.2; rx: 8; }
+  </style>
+</defs><rect width="780" height="225" fill="#ffffff"/>
+  <!-- Panel 1: Midpoint -->
+  <rect class="panel" x="6" y="6" width="376" height="213"/>
+  <text class="ttl" x="194" y="28" text-anchor="middle">Hệ thức Trung điểm I của AB</text>
+  <text class="sub" x="194" y="46" text-anchor="middle">MA&#x20D7; + MB&#x20D7; = 2 MI&#x20D7; (và IA&#x20D7; + IB&#x20D7; = 0&#x20D7;)</text>
+  <line x1="70" y1="168" x2="318" y2="168" stroke="#0f172a" stroke-width="2.0"/>
+  <!-- Equal ticks -->
+  <line x1="128" y1="161" x2="128" y2="175" stroke="#15803d" stroke-width="2.2"/>
+  <line x1="136" y1="161" x2="136" y2="175" stroke="#15803d" stroke-width="2.2"/>
+  <line x1="252" y1="161" x2="252" y2="175" stroke="#15803d" stroke-width="2.2"/>
+  <line x1="260" y1="161" x2="260" y2="175" stroke="#15803d" stroke-width="2.2"/>
+  <line x1="170" y1="74" x2="70" y2="168" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arr-b)"/>
+  <line x1="170" y1="74" x2="318" y2="168" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arr-b)"/>
+  <line x1="170" y1="74" x2="194" y2="168" stroke="#dc2626" stroke-width="3.0" marker-end="url(#arr-r)"/>
+  <circle cx="170" cy="74" r="3.8" fill="#0f172a"/><text class="lbl" x="165" y="64">M</text>
+  <circle cx="70" cy="168" r="3.8" fill="#0f172a"/><text class="lbl" x="54" y="182">A</text>
+  <circle cx="194" cy="168" r="4.0" fill="#dc2626"/><text class="lbl-r" x="190" y="188">I</text>
+  <circle cx="318" cy="168" r="3.8" fill="#0f172a"/><text class="lbl" x="322" y="182">B</text>
+  <text class="lbl-b" x="96" y="114">MA&#x20D7;</text>
+  <text class="lbl-b" x="256" y="114">MB&#x20D7;</text>
+  <text class="lbl-r" x="194" y="128">MI&#x20D7;</text>
+  <text class="sm" x="194" y="206" text-anchor="middle">Mẹo: gặp tổng 2 vectơ chung gốc M → thay bằng 2·MI&#x20D7;</text>
+
+  <!-- Panel 2: Centroid -->
+  <rect class="panel" x="398" y="6" width="376" height="213"/>
+  <text class="ttl" x="586" y="28" text-anchor="middle">Hệ thức Trọng tâm G của △ABC</text>
+  <text class="sub" x="586" y="46" text-anchor="middle">GA&#x20D7; + GB&#x20D7; + GC&#x20D7; = 0&#x20D7;  ·  AG = (2/3) AM</text>
+  <polygon points="580,68 456,174 714,174" fill="#eff6ff" stroke="#0f172a" stroke-width="1.8"/>
+  <!-- Median AM -->
+  <line x1="580" y1="68" x2="585" y2="174" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <!-- Centroid G = average of (580,68), (456,174), (714,174) = (583.3, 138.7) -->
+  <line x1="583" y1="139" x2="580" y2="68" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr-r)"/>
+  <line x1="583" y1="139" x2="456" y2="174" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr-r)"/>
+  <line x1="583" y1="139" x2="714" y2="174" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr-r)"/>
+  <circle cx="580" cy="68" r="3.6" fill="#0f172a"/><text class="lbl" x="576" y="59">A</text>
+  <circle cx="456" cy="174" r="3.6" fill="#0f172a"/><text class="lbl" x="441" y="182">B</text>
+  <circle cx="714" cy="174" r="3.6" fill="#0f172a"/><text class="lbl" x="720" y="182">C</text>
+  <circle cx="585" cy="174" r="3.4" fill="#15803d"/><text class="lbl-g" x="580" y="191">M</text>
+  <circle cx="583" cy="139" r="4.2" fill="#dc2626"/><text class="lbl-r" x="593" y="137">G</text>
+  <text class="sm" x="586" y="208" text-anchor="middle">Mẹo: với mọi M, MA&#x20D7; + MB&#x20D7; + MC&#x20D7; = 3·MG&#x20D7;</text>
+</svg>

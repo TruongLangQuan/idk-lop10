@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 225" width="100%" font-family="Noto Sans, DejaVu Sans, sans-serif"><defs>
+  <marker id="arr-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+  </marker>
+  <marker id="arr-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+  </marker>
+  <marker id="arr-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+  </marker>
+  <style>
+    .ttl { font: 700 13px "Noto Sans", "DejaVu Sans", sans-serif; fill: #0f172a; }
+    .sub { font: 600 11.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #334155; }
+    .lbl { font: 700 12.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #0f172a; }
+    .lbl-b { font: 700 12px "Noto Sans", "DejaVu Sans", sans-serif; fill: #1d4ed8; }
+    .lbl-r { font: 700 12px "Noto Sans", "DejaVu Sans", sans-serif; fill: #dc2626; }
+    .lbl-g { font: 700 11.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #15803d; }
+    .sm { font: 500 10.5px "Noto Sans", "DejaVu Sans", sans-serif; fill: #475569; }
+    .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.2; rx: 8; }
+  </style>
+</defs><rect width="780" height="225" fill="#ffffff"/>
+  <!-- Panel 1: Circle -->
+  <rect class="panel" x="6" y="6" width="376" height="213"/>
+  <text class="ttl" x="194" y="28" text-anchor="middle">Quỹ tích 1: |MA&#x20D7; + MB&#x20D7;| = k  (Đường tròn)</text>
+  <text class="sub" x="194" y="46" text-anchor="middle">2·MI = k  ⇔  MI = k/2   (I là trung điểm AB)</text>
+  <circle cx="194" cy="126" r="56" fill="#eff6ff" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="6,3"/>
+  <line x1="126" y1="126" x2="262" y2="126" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="194" y1="126" x2="236" y2="88" stroke="#1d4ed8" stroke-width="2.3" marker-end="url(#arr-b)"/>
+  <circle cx="126" cy="126" r="3.4" fill="#0f172a"/><text class="lbl" x="110" y="130">A</text>
+  <circle cx="262" cy="126" r="3.4" fill="#0f172a"/><text class="lbl" x="268" y="130">B</text>
+  <circle cx="194" cy="126" r="4.0" fill="#dc2626"/><text class="lbl-r" x="189" y="146">I</text>
+  <circle cx="236" cy="88" r="4.0" fill="#1d4ed8"/><text class="lbl-b" x="243" y="84">M</text>
+  <text class="sm" x="205" y="102">R = k/2</text>
+  <text class="sm" x="194" y="206" text-anchor="middle">Đường tròn tâm I, bán kính R = k/2</text>
+
+  <!-- Panel 2: Perpendicular bisector -->
+  <rect class="panel" x="398" y="6" width="376" height="213"/>
+  <text class="ttl" x="586" y="28" text-anchor="middle">Quỹ tích 2: |MA&#x20D7;| = |MB&#x20D7;|  (Trung trực)</text>
+  <text class="sub" x="586" y="46" text-anchor="middle">MA = MB   ⇔   M ∈ đường trung trực của AB</text>
+  <line x1="484" y1="146" x2="688" y2="146" stroke="#0f172a" stroke-width="2.0"/>
+  <line x1="586" y1="62" x2="586" y2="188" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,3"/>
+  <polyline points="586,134 598,134 598,146" fill="none" stroke="#15803d" stroke-width="1.8"/>
+  <line x1="586" y1="88" x2="484" y2="146" stroke="#1d4ed8" stroke-width="2.0"/>
+  <line x1="586" y1="88" x2="688" y2="146" stroke="#1d4ed8" stroke-width="2.0"/>
+  <circle cx="484" cy="146" r="3.6" fill="#0f172a"/><text class="lbl" x="468" y="152">A</text>
+  <circle cx="688" cy="146" r="3.6" fill="#0f172a"/><text class="lbl" x="694" y="152">B</text>
+  <circle cx="586" cy="146" r="3.6" fill="#15803d"/><text class="lbl-g" x="572" y="164">I</text>
+  <circle cx="586" cy="88" r="4.0" fill="#dc2626"/><text class="lbl-r" x="595" y="88">M</text>
+  <text class="sm" x="524" y="114">MA</text>
+  <text class="sm" x="636" y="114">MB</text>
+  <text class="sm" x="586" y="206" text-anchor="middle">Đường thẳng d vuông góc AB tại trung điểm I</text>
+</svg>
