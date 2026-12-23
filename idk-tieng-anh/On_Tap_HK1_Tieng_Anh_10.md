@@ -53,12 +53,55 @@ tags:
 - **`-ful`** = **có / tích cực** (*helpful* = giúp ích, *careful* = cẩn thận, *useful* = hữu ích).
 - **`-less`** = **không có / thiếu** (*helpless* = bất lực, *careless* = bất cẩn, *useless* = vô ích, *endless* = vô tận).
 
-#### Mẹo 4: Trọng Âm 2 Âm Tiết Dựa Vào Từ Loại (Chỉ Cần Nhìn Loại Từ!)
-- **Danh từ (N) & Tính từ (Adj) 2 âm tiết** ⇒ thường nhấn **âm 1**: *gadget, service, patient, local, robot, laptop, tablet, needy, endless, generous*.
-- **Động từ (V) 2 âm tiết** ⇒ thường nhấn **âm 2**: *apply, allow, install, support, deliver, collect, invent, maintain, design, avoid*.
-- **Vài ngoại lệ hay gặp:** *machine* (N âm 2), *remote* (Adj âm 2), *advice* (N âm 2), *offer / visit / enter* (V âm 1).
-- **Từ 3–4 âm tiết (nhìn đuôi):** Thấy đuôi **`-tion, -sion, -ic, -ical, -ity`** ⇒ nhấn **ngay trước đuôi đó** (*gener**a**tion, appli**ca**tion, do**na**tion, edu**ca**tional, com**mu**nity*).
-  - Chú ý cặp dễ nhầm trong đề cương: **`processor`** (nhấn âm 1) vs **`computer / equipment / importance`** (nhấn âm 2).
+#### Mẹo 4: Tìm Từ Có Trọng Âm Khác (NHÌN LÀ BIẾT NGAY **ÂM 1 / ÂM 2 / ÂM 3** — KHÔNG CẦN ĐỌC PHIÊN ÂM!)
+
+**Bảng tra siêu nhanh: Nhìn là biết nhấn Âm 1, Âm 2 hay Âm 3**
+| Nhấn âm mấy? | Dấu hiệu nhận biết ngay (theo số âm tiết + đuôi + từ loại) | Ví dụ Unit 4 & 5 |
+| :--- | :--- | :--- |
+| **NHẤN ÂM 1** | • **Từ 2 âm tiết** là **N / Adj** (không có tiền tố `a-, re-, de-, in-, con-, pro-`)<br>• **Từ 2 âm tiết** có đuôi **`-er, -or, -y, -al, -ful, -less, -ly, -et, -ow, -en`**<br>• **Từ 3 âm tiết** có đuôi **`-ate, -ize, -ise, -ify, -ous, -al, -ble, -age, -or`** (âm 3 từ cuối = **Âm 1**!)<br>• **Từ gốc ngắn + hậu tố vô hình** (`-ful, -less, -ly, -ment, -ness, -able`) | **2 âm:** **ga**dget, **ser**vice, **ro**bot, **lap**top, **tab**let, **lo**cal, **nee**dy, **do**nor, **of**fer<br>**3 âm:** **pro**cessor, **or**phanage, **be**nefit, **ge**nerous, **va**luable, **suit**able, **prac**tical, **in**ternet, **or**ganize |
+| **NHẤN ÂM 2** | • **Từ 2 âm tiết** là **Động từ (V)**<br>• **Từ 2 âm tiết** mở đầu bằng **`a-, ad-, al-, ap-, be-, com-, con-, de-, ex-, im-, in-, pre-, pro-, re-, sup-`**<br>• **Từ 3 âm tiết** có đuôi **`-tion, -sion, -ic, -ive, -ent, -ment, -nce`** (âm trước đuôi = **Âm 2**!)<br>• **Từ 4 âm tiết** có đuôi **`-ity, -ical, -ate, -ize, -ise, -ify, -phy, -gy`** (âm 3 từ cuối = **Âm 2**!) | **2 âm:** ap**ply**, al**low**, in**stall**, sup**port**, col**lect**, in**vent**, de**sign**, a**void**, re**mote**, ma**chine**<br>**3 âm:** do**na**tion, in**ven**tion, com**pu**ter, e**quip**ment, im**por**tance, ex**pe**riment, de**ve**lopment, con**ve**nience, a**vai**lable, cre**a**tive, e**lec**tric<br>**4 âm:** com**mu**nity, par**ti**cipate, com**mu**nicate, tech**no**logy, pho**to**graphy |
+| **NHẤN ÂM 3** | • **Từ 3 âm tiết** có đuôi **`-ee, -eer, -ese, -ique, -ette`** (nhấn chính đuôi = **Âm 3**!)<br>• **Từ 4 âm tiết** có đuôi **`-tion, -sion, -ic, -ian, -ial`** (âm trước đuôi = **Âm 3**!)<br>• **Từ 5 âm tiết** có đuôi **`-ity, -ical, -ate, -ize, -ify`** (âm 3 từ cuối = **Âm 3**!) | **3 âm:** volun**teer**, engi**neer**, Vietna**mese**, Japan**ese**, ciga**rette**<br>**4 âm:** appli**ca**tion, gene**ra**tion, elec**tro**nic, eco**no**mic<br>**5 âm:** edu**ca**tional, oppor**tu**nity, uni**ver**sity |
+
+> **Công thức vàng nhớ trong 3 giây (từ 3–5 âm tiết):**
+> - Đuôi **`-tion / -sion / -ic / -ian / -ial`** (1 âm) → **TỔNG SỐ ÂM − 1** (vd: *do-na-tion* 3 âm → 3−1 = **âm 2**; *ap-pli-ca-tion* 4 âm → 4−1 = **âm 3**; *e-lec-tro-nic* 4 âm → 4−1 = **âm 3**).
+> - Đuôi **`-ity / -ical / -ate / -ize / -ise / -ify / -cy / -ty / -phy / -gy`** → **TỔNG SỐ ÂM − 2** (vd: *or-ga-nize* 3 âm → 3−2 = **âm 1**; *com-mu-ni-ty* 4 âm → 4−2 = **âm 2**; *op-por-tu-ni-ty* 5 âm → 5−2 = **âm 3**).
+> - Đuôi **`-ee / -eer / -ese / -ique / -ette`** → **CHÍNH TỔNG SỐ ÂM** (vd: *vo-lun-teer* 3 âm → **âm 3**).
+
+**Bước 0 — Mẹo đếm số âm tiết bằng mắt (chỉ đếm nguyên âm `a, e, i, o, u, y`):**
+- Mỗi **nhóm nguyên âm đứng liền nhau** (`ea, oo, ie, ou, ai, oi`) tính là **1 âm tiết**.
+- **Trừ 1 âm** nếu chữ **`e`** đứng **cuối từ** và trước đó không phải `-le` (*make, donate, remote, device* = **2 âm**, *complete* = **2 âm**; nhưng *table, apple, simple* vẫn là **2 âm**).
+- *Ví dụ:* `ro-bot` (2 âm) · `lap-top` (2 âm) · `de-vice` (2 âm) · `pro-ces-sor` (3 âm) · `com-pu-ter` (3 âm) · `do-na-tion` (3 âm) · `e-du-ca-tio-nal` (5 âm).
+
+**A. Từ 2 âm tiết (chia 3 mẹo nhìn nhanh):**
+| Cách nhìn | Quy tắc nhấn âm | Ví dụ Unit 4 & Unit 5 (âm **in đậm** là âm nhấn) |
+| :--- | :--- | :--- |
+| **1. Theo từ loại** | **Danh từ (N) & Tính từ (Adj)** ⇒ thường nhấn **âm 1**<br>**Động từ (V)** ⇒ thường nhấn **âm 2** | **N/Adj (1):** **ga**dget, **ser**vice, **pa**tient, **lo**cal, **ro**bot, **lap**top, **tab**let, **nee**dy, **end**less, **use**ful, **care**ful<br>**V (2):** ap**ply**, al**low**, in**stall**, sup**port**, de**li**ver, col**lect**, in**vent**, de**sign**, a**void**, up**grade**, con**duct** |
+| **2. Theo chữ ĐẦU từ** *(mẹo cực nhạy khi quên từ loại!)* | Thấy mở đầu bằng **`a-, ad-, al-, ap-, be-, com-, con-, de-, di-, ex-, im-, in-, ob-, per-, pre-, pro-, re-, sub-, sup-`** (tiền tố 1 âm) ⇒ đẩy nhấn sang **âm 2** | a**void**, ad**vice**, al**low**, ap**ply**, be**come**, com**plete**, con**duct**, de**cide**, de**sign**, ex**cite**, im**prove**, in**vent**, pre**pare**, pro**vide**, re**mote**, sup**port** |
+| **3. Theo đuôi cuối** | Thấy đuôi **`-er, -or, -y, -al, -ful, -less, -ly, -en, -ow, -et, -ic`** (từ 2 âm) ⇒ nhấn **âm 1**<br>Thấy đuôi **`-ee, -eer, -ese, -oo, -oon, -ette, -ique`** ⇒ nhấn **chính đuôi đó (âm 2)** | **Âm 1:** **do**nor, **of**fer, **en**ter, **hap**py, **lo**cal, **use**ful, **tab**let, **fol**low, **ba**sic<br>**Âm 2:** de**gree**, refu**gee**, sham**poo**, bal**loon**, u**nique** |
+
+> **Ngoại lệ 2 âm tiết cực hay ra thi (học thuộc 10 từ này là ăn chắc!):**
+> - **N/Adj nhưng nhấn âm 2:** ma**chine**, re**mote**, ad**vice**, ho**tel**, po**lice**, a**lone**, e**nough**, di**rect**
+> - **V nhưng nhấn âm 1:** **of**fer, **vi**sit, **en**ter, **o**pen, **lis**ten, **an**swer, **fol**low, **bor**row, **hap**pen, **stu**dy
+> - **Cặp cùng chữ khác từ loại:** **pre**sent (N/Adj: món quà/hiện tại) vs pre**sent** (V: trình bày); **re**cord (N: kỷ lục) vs re**cord** (V: ghi âm); **pro**ject (N: dự án) vs pro**ject** (V: chiếu); **in**crease (N) vs in**crease** (V).
+
+**B. Từ 3 âm tiết trở lên (chỉ cần nhìn đuôi chữ cuối!):**
+| Nhóm đuôi chữ cuối | Quy tắc đếm ngược từ CUỐI lên | Ví dụ (âm **in đậm** là âm được nhấn) |
+| :--- | :--- | :--- |
+| **`-tion, -sion, -ic, -ical, -ian, -ial, -ious, -eous, -ity, -ive` (từ 3+ âm)** | Nhấn **NGAY TRƯỚC** đuôi đó (âm 2 từ cuối lên) | do**na**tion, in**ven**tion, appli**ca**tion, gene**ra**tion, edu**ca**tional, com**mu**nity, opportu**ni**ty, responsi**bi**lity, cre**a**tive, e**lec**tric |
+| **`-ate, -ize, -ise, -ify, -cy, -ty, -phy, -gy, -meter`** | Nhấn **CÁCH ĐUÔI 1 ÂM** (âm **3** từ cuối lên!) | **or**ganize, par**ti**cipate, com**mu**nicate, **ge**nerous, **de**licacy, tech**no**logy, pho**to**graphy, ki**lo**meter |
+| **`-ee, -eer, -ese, -ique, -ette`** | Nhấn **CHÍNH ĐUÔI ĐÓ** (âm cuối cùng!) | volun**teer**, engi**neer**, Vietna**mese**, Japan**ese**, ciga**rette** |
+| **Đuôi "vô hình" (KHÔNG làm đổi trọng âm)** | **`un-, in-, im-, dis-, re-`** và **`-ful, -less, -ly, -ment, -ness, -er, -or, -ing, -ed, -able, -ous`** ⇒ **CHE đầu/đuôi đi**, xét từ gốc! | de**ve**lopment ← de**ve**lop (2); **help**ful ← **help** (1); **val**uable ← **val**ue (1); **com**fortable ← **com**fort (1); un**hap**py ← **hap**py (1) |
+
+**C. Quy trình 10 giây làm câu "Tìm từ có trọng âm khác" (kể cả gặp từ lạ!):**
+1. **Bước 1 — Đếm số âm tiết cả 4 đáp án:** Nếu có từ 2 âm lẫn 3 âm, ưu tiên xét nhóm đuôi trước.
+2. **Bước 2 — Soi đuôi đặc biệt (nhóm B) trước tiên:** Thấy `-tion/-sion/-ic/-ity` → khoanh âm ngay trước nó; thấy `-ate/-ize/-cy/-gy` → đếm ngược âm 3 từ cuối; thấy `-ee/-eer/-ese` → nhấn chính cuối.
+3. **Bước 3 — Nếu không có đuôi đặc biệt, CHE tiền tố/hậu tố "vô hình"** rồi nhìn chữ còn lại.
+4. **Bước 4 — Nếu là từ 2 âm tiết:** Xét **Từ loại** (N/Adj → 1, V → 2) + kiểm tra **danh sách ngoại lệ** bên trên + mẹo chữ đầu từ (`a-, de-, in-, re-, con-, pro-, sup-` → 2).
+
+**D. Cặp từ Unit 4 & Unit 5 dễ bị gài bẫy nhất trong đề:**
+- **Âm 1:** **pro**cessor, **or**phanage, **be**nefit, **ge**nerous, **va**luable, **suit**able, **prac**tical, **in**ternet, **ser**vice, **ga**dget, **or**ganize
+- **Âm 2:** com**pu**ter, e**quip**ment, im**por**tance, ex**pe**riment, de**ve**lopment, con**ve**nience, com**mu**nity, a**vai**lable
+- **Âm 3 / Cuối:** elec**tro**nic, volun**teer**, engi**neer**, appli**ca**tion, gene**ra**tion, edu**ca**tional
 
 ---
 
